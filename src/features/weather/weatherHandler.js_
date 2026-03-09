@@ -1,0 +1,26 @@
+import { extractLocation } from "../utils/locationExtractor.js";
+import { getWeatherSummary } from "./weatherService.js";
+
+function detectWeatherMode(msg) {
+  const s = String(msg || "").toLowerCase();
+  if (/(내일)/i.test(s)) return "tomorrow";
+  if (/(주말|이번 ?주말)/i.test(s)) return "weekend";
+  if (/(현재|지금)/i.test(s)) return "current";
+  return "current";
+}
+
+export async function handleWeatherMessage(msg) {
+  const rawLoc = extractLocation(msg) || "";
+  const loc = rawLoc.replace(/(현재|내일|주말|날씨|어때|알려줘|\?)/g, "").trim() || "서울";
+  const mode = detectWeatherMode(msg);
+
+  const r = await getWeatherSummary(loc, process.env, mode);
+
+  if (!r.ok) {
+    if (r.error === "MISSING_KEYS")
+      return "날씨 API 키 설정이 필요해요. WEATHER_API_KEY를 확인해 주세요.";
+    return `요청하신 지역("${loc}")을 찾지 못했어요. 예) 전북 부안 / 전라북도 부안군 / 서울 성수동 처럼 말해 주세요.`;
+  }
+
+  return r.text;
+}

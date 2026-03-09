@@ -1,0 +1,747 @@
+0 verbose cli /volume1/@appstore/Node.js_v22/usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/volume1/Terry_assistant/.npmrc
+5 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/etc/npmrc
+6 verbose title npm install pm2
+7 verbose argv "install" "--global" "pm2"
+8 verbose logfile logs-max:10 dir:/volume1/Terry_assistant/.npm-cache/_logs/2026-02-24T14_01_48_901Z-
+9 verbose logfile /volume1/Terry_assistant/.npm-cache/_logs/2026-02-24T14_01_48_901Z-debug-0.log
+10 silly packumentCache heap:350224384 maxSize:87556096 maxEntrySize:43778048
+11 silly logfile done cleaning log files
+12 silly idealTree buildDeps
+13 silly fetch manifest pm2@*
+14 silly packumentCache full:https://registry.npmjs.org/pm2 cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/pm2 556ms (cache miss)
+16 silly packumentCache full:https://registry.npmjs.org/pm2 set size:undefined disposed:false
+17 silly placeDep ROOT pm2@6.0.14 OK for:  want: *
+18 silly fetch manifest @pm2/agent@~2.1.1
+19 silly packumentCache full:https://registry.npmjs.org/@pm2%2fagent cache-miss
+20 silly fetch manifest @pm2/js-api@~0.8.0
+21 silly packumentCache full:https://registry.npmjs.org/@pm2%2fjs-api cache-miss
+22 silly fetch manifest @pm2/io@~6.1.0
+23 silly packumentCache full:https://registry.npmjs.org/@pm2%2fio cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@pm2%2fagent 227ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/@pm2%2fagent set size:undefined disposed:false
+26 silly fetch manifest @pm2/pm2-version-check@^1.0.4
+27 silly packumentCache full:https://registry.npmjs.org/@pm2%2fpm2-version-check cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@pm2%2fjs-api 260ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@pm2%2fjs-api set size:undefined disposed:false
+30 silly fetch manifest ansis@4.0.0-node10
+31 silly packumentCache full:https://registry.npmjs.org/ansis cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@pm2%2fio 289ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@pm2%2fio set size:undefined disposed:false
+34 silly fetch manifest async@3.2.6
+35 silly packumentCache full:https://registry.npmjs.org/async cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@pm2%2fpm2-version-check 108ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@pm2%2fpm2-version-check set size:undefined disposed:false
+38 silly fetch manifest @pm2/blessed@0.1.81
+39 silly packumentCache full:https://registry.npmjs.org/@pm2%2fblessed cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/async 78ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/async set size:undefined disposed:false
+42 silly fetch manifest chokidar@3.6.0
+43 silly packumentCache full:https://registry.npmjs.org/chokidar cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/chokidar 104ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/chokidar set size:undefined disposed:false
+46 silly fetch manifest cli-tableau@2.0.1
+47 silly packumentCache full:https://registry.npmjs.org/cli-tableau cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/ansis 275ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/ansis set size:undefined disposed:false
+50 silly fetch manifest commander@2.15.1
+51 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/cli-tableau 63ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/cli-tableau set size:undefined disposed:false
+54 silly fetch manifest croner@4.1.97
+55 silly packumentCache full:https://registry.npmjs.org/croner cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/commander 81ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/commander set size:undefined disposed:false
+58 silly fetch manifest dayjs@1.11.15
+59 silly packumentCache full:https://registry.npmjs.org/dayjs cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/croner 122ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/croner set size:undefined disposed:false
+62 silly fetch manifest debug@4.4.3
+63 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+64 http cache https://registry.npmjs.org/debug 51ms (cache hit)
+65 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+66 silly fetch manifest enquirer@2.3.6
+67 silly packumentCache full:https://registry.npmjs.org/enquirer cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/dayjs 155ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/dayjs set size:undefined disposed:false
+70 silly fetch manifest eventemitter2@5.0.1
+71 silly packumentCache full:https://registry.npmjs.org/eventemitter2 cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@pm2%2fblessed 541ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/@pm2%2fblessed set size:undefined disposed:false
+74 silly fetch manifest fclone@1.0.11
+75 silly packumentCache full:https://registry.npmjs.org/fclone cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/enquirer 114ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/enquirer set size:undefined disposed:false
+78 silly fetch manifest mkdirp@1.0.4
+79 silly packumentCache full:https://registry.npmjs.org/mkdirp cache-miss
+80 http fetch GET 200 https://registry.npmjs.org/fclone 78ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/fclone set size:undefined disposed:false
+82 silly fetch manifest needle@2.4.0
+83 silly packumentCache full:https://registry.npmjs.org/needle cache-miss
+84 http cache https://registry.npmjs.org/mkdirp 37ms (cache hit)
+85 silly packumentCache full:https://registry.npmjs.org/mkdirp set size:116455 disposed:false
+86 silly fetch manifest pidusage@3.0.2
+87 silly packumentCache full:https://registry.npmjs.org/pidusage cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/needle 65ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/needle set size:undefined disposed:false
+90 silly fetch manifest pm2-axon@~4.0.1
+91 silly packumentCache full:https://registry.npmjs.org/pm2-axon cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/pidusage 84ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/pidusage set size:undefined disposed:false
+94 silly fetch manifest pm2-axon-rpc@~0.7.1
+95 silly packumentCache full:https://registry.npmjs.org/pm2-axon-rpc cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/eventemitter2 260ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/eventemitter2 set size:undefined disposed:false
+98 silly fetch manifest pm2-deploy@~1.0.2
+99 silly packumentCache full:https://registry.npmjs.org/pm2-deploy cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/pm2-axon 72ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/pm2-axon set size:undefined disposed:false
+102 silly fetch manifest pm2-multimeter@^0.1.2
+103 silly packumentCache full:https://registry.npmjs.org/pm2-multimeter cache-miss
+104 http fetch GET 200 https://registry.npmjs.org/pm2-deploy 58ms (cache miss)
+105 silly packumentCache full:https://registry.npmjs.org/pm2-deploy set size:undefined disposed:false
+106 silly fetch manifest promptly@2.2.0
+107 silly packumentCache full:https://registry.npmjs.org/promptly cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/pm2-axon-rpc 97ms (cache miss)
+109 silly packumentCache full:https://registry.npmjs.org/pm2-axon-rpc set size:undefined disposed:false
+110 silly fetch manifest semver@7.7.2
+111 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+112 http fetch GET 200 https://registry.npmjs.org/pm2-multimeter 62ms (cache miss)
+113 silly packumentCache full:https://registry.npmjs.org/pm2-multimeter set size:undefined disposed:false
+114 silly fetch manifest source-map-support@0.5.21
+115 silly packumentCache full:https://registry.npmjs.org/source-map-support cache-miss
+116 http fetch GET 200 https://registry.npmjs.org/promptly 77ms (cache miss)
+117 silly packumentCache full:https://registry.npmjs.org/promptly set size:undefined disposed:false
+118 silly fetch manifest sprintf-js@1.1.2
+119 silly packumentCache full:https://registry.npmjs.org/sprintf-js cache-miss
+120 http fetch GET 200 https://registry.npmjs.org/semver 84ms (cache miss)
+121 silly packumentCache full:https://registry.npmjs.org/semver set size:undefined disposed:false
+122 silly fetch manifest vizion@~2.2.1
+123 silly packumentCache full:https://registry.npmjs.org/vizion cache-miss
+124 http fetch GET 200 https://registry.npmjs.org/source-map-support 104ms (cache miss)
+125 silly packumentCache full:https://registry.npmjs.org/source-map-support set size:undefined disposed:false
+126 silly fetch manifest js-yaml@4.1.1
+127 silly packumentCache full:https://registry.npmjs.org/js-yaml cache-miss
+128 http cache https://registry.npmjs.org/sprintf-js 63ms (cache hit)
+129 silly packumentCache full:https://registry.npmjs.org/sprintf-js set size:20495 disposed:false
+130 silly fetch manifest pm2-sysmonit@^1.2.8
+131 silly packumentCache full:https://registry.npmjs.org/pm2-sysmonit cache-miss
+132 http fetch GET 200 https://registry.npmjs.org/vizion 55ms (cache miss)
+133 silly packumentCache full:https://registry.npmjs.org/vizion set size:undefined disposed:false
+134 http fetch GET 200 https://registry.npmjs.org/js-yaml 69ms (cache miss)
+135 silly packumentCache full:https://registry.npmjs.org/js-yaml set size:undefined disposed:false
+136 http fetch GET 200 https://registry.npmjs.org/pm2-sysmonit 60ms (cache miss)
+137 silly packumentCache full:https://registry.npmjs.org/pm2-sysmonit set size:undefined disposed:false
+138 silly placeDep node_modules/pm2 @pm2/agent@2.1.1 OK for: pm2@6.0.14 want: ~2.1.1
+139 silly placeDep node_modules/pm2 @pm2/blessed@0.1.81 OK for: pm2@6.0.14 want: 0.1.81
+140 silly placeDep node_modules/pm2 @pm2/io@6.1.0 OK for: pm2@6.0.14 want: ~6.1.0
+141 silly placeDep node_modules/pm2 @pm2/js-api@0.8.0 OK for: pm2@6.0.14 want: ~0.8.0
+142 silly placeDep node_modules/pm2 @pm2/pm2-version-check@1.0.4 OK for: pm2@6.0.14 want: ^1.0.4
+143 silly placeDep node_modules/pm2 ansis@4.0.0-node10 OK for: pm2@6.0.14 want: 4.0.0-node10
+144 silly placeDep node_modules/pm2 async@3.2.6 OK for: pm2@6.0.14 want: 3.2.6
+145 silly placeDep node_modules/pm2 chokidar@3.6.0 OK for: pm2@6.0.14 want: 3.6.0
+146 silly placeDep node_modules/pm2 cli-tableau@2.0.1 OK for: pm2@6.0.14 want: 2.0.1
+147 silly placeDep node_modules/pm2 commander@2.15.1 OK for: pm2@6.0.14 want: 2.15.1
+148 silly placeDep node_modules/pm2 croner@4.1.97 OK for: pm2@6.0.14 want: 4.1.97
+149 silly placeDep node_modules/pm2 dayjs@1.11.15 OK for: pm2@6.0.14 want: 1.11.15
+150 silly placeDep node_modules/pm2 debug@4.4.3 OK for: pm2@6.0.14 want: 4.4.3
+151 silly placeDep node_modules/pm2 enquirer@2.3.6 OK for: pm2@6.0.14 want: 2.3.6
+152 silly placeDep node_modules/pm2 eventemitter2@5.0.1 OK for: pm2@6.0.14 want: 5.0.1
+153 silly placeDep node_modules/pm2 fclone@1.0.11 OK for: pm2@6.0.14 want: 1.0.11
+154 silly placeDep node_modules/pm2 js-yaml@4.1.1 OK for: pm2@6.0.14 want: 4.1.1
+155 silly placeDep node_modules/pm2 mkdirp@1.0.4 OK for: pm2@6.0.14 want: 1.0.4
+156 silly placeDep node_modules/pm2 needle@2.4.0 OK for: pm2@6.0.14 want: 2.4.0
+157 silly placeDep node_modules/pm2 pidusage@3.0.2 OK for: pm2@6.0.14 want: 3.0.2
+158 silly placeDep node_modules/pm2 pm2-axon@4.0.1 OK for: pm2@6.0.14 want: ~4.0.1
+159 silly placeDep node_modules/pm2 pm2-axon-rpc@0.7.1 OK for: pm2@6.0.14 want: ~0.7.1
+160 silly placeDep node_modules/pm2 pm2-deploy@1.0.2 OK for: pm2@6.0.14 want: ~1.0.2
+161 silly placeDep node_modules/pm2 pm2-multimeter@0.1.2 OK for: pm2@6.0.14 want: ^0.1.2
+162 silly placeDep node_modules/pm2 pm2-sysmonit@1.2.8 OK for: pm2@6.0.14 want: ^1.2.8
+163 silly placeDep node_modules/pm2 promptly@2.2.0 OK for: pm2@6.0.14 want: 2.2.0
+164 silly placeDep node_modules/pm2 semver@7.7.2 OK for: pm2@6.0.14 want: 7.7.2
+165 silly placeDep node_modules/pm2 source-map-support@0.5.21 OK for: pm2@6.0.14 want: 0.5.21
+166 silly placeDep node_modules/pm2 sprintf-js@1.1.2 OK for: pm2@6.0.14 want: 1.1.2
+167 silly placeDep node_modules/pm2 vizion@2.2.1 OK for: pm2@6.0.14 want: ~2.2.1
+168 silly fetch manifest async@~3.2.0
+169 silly packumentCache full:https://registry.npmjs.org/async cache-miss
+170 silly fetch manifest chalk@~3.0.0
+171 silly packumentCache full:https://registry.npmjs.org/chalk cache-miss
+172 silly fetch manifest dayjs@~1.8.24
+173 silly packumentCache full:https://registry.npmjs.org/dayjs cache-miss
+174 http cache https://registry.npmjs.org/async 29ms (cache hit)
+175 silly packumentCache full:https://registry.npmjs.org/async set size:230496 disposed:false
+176 silly fetch manifest debug@~4.3.1
+177 silly packumentCache full:https://registry.npmjs.org/debug cache-hit
+178 silly fetch manifest eventemitter2@~5.0.1
+179 silly packumentCache full:https://registry.npmjs.org/eventemitter2 cache-miss
+180 http cache https://registry.npmjs.org/dayjs 55ms (cache hit)
+181 silly packumentCache full:https://registry.npmjs.org/dayjs set size:483478 disposed:false
+182 silly fetch manifest fast-json-patch@^3.1.0
+183 silly packumentCache full:https://registry.npmjs.org/fast-json-patch cache-miss
+184 http cache https://registry.npmjs.org/eventemitter2 70ms (cache hit)
+185 silly packumentCache full:https://registry.npmjs.org/eventemitter2 set size:172525 disposed:false
+186 silly fetch manifest fclone@~1.0.11
+187 silly packumentCache full:https://registry.npmjs.org/fclone cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/chalk 144ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/chalk set size:undefined disposed:false
+190 silly fetch manifest pm2-axon-rpc@~0.7.0
+191 silly packumentCache full:https://registry.npmjs.org/pm2-axon-rpc cache-miss
+192 http cache https://registry.npmjs.org/fclone 37ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/fclone set size:19653 disposed:false
+194 silly fetch manifest proxy-agent@~6.4.0
+195 silly packumentCache full:https://registry.npmjs.org/proxy-agent cache-miss
+196 http cache https://registry.npmjs.org/pm2-axon-rpc 35ms (cache hit)
+197 silly packumentCache full:https://registry.npmjs.org/pm2-axon-rpc set size:41743 disposed:false
+198 silly fetch manifest semver@~7.5.0
+199 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+200 http fetch GET 200 https://registry.npmjs.org/fast-json-patch 112ms (cache miss)
+201 silly packumentCache full:https://registry.npmjs.org/fast-json-patch set size:undefined disposed:false
+202 silly fetch manifest ws@~7.5.10
+203 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+204 http cache https://registry.npmjs.org/semver 65ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/semver set size:229678 disposed:false
+206 silly fetch manifest async@~2.6.1
+207 silly packumentCache full:https://registry.npmjs.org/async cache-hit
+208 silly fetch manifest eventemitter2@^6.3.1
+209 silly packumentCache full:https://registry.npmjs.org/eventemitter2 cache-hit
+210 silly fetch manifest require-in-the-middle@^5.0.0
+211 silly packumentCache full:https://registry.npmjs.org/require-in-the-middle cache-miss
+212 http fetch GET 200 https://registry.npmjs.org/proxy-agent 131ms (cache miss)
+213 silly packumentCache full:https://registry.npmjs.org/proxy-agent set size:undefined disposed:false
+214 silly fetch manifest semver@~7.5.4
+215 silly packumentCache full:https://registry.npmjs.org/semver cache-hit
+216 silly fetch manifest shimmer@^1.2.0
+217 silly packumentCache full:https://registry.npmjs.org/shimmer cache-miss
+218 http cache https://registry.npmjs.org/ws 126ms (cache hit)
+219 silly packumentCache full:https://registry.npmjs.org/ws set size:413307 disposed:false
+220 silly fetch manifest signal-exit@^3.0.3
+221 silly packumentCache full:https://registry.npmjs.org/signal-exit cache-miss
+222 http fetch GET 200 https://registry.npmjs.org/shimmer 77ms (cache miss)
+223 silly packumentCache full:https://registry.npmjs.org/shimmer set size:undefined disposed:false
+224 silly fetch manifest tslib@1.9.3
+225 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+226 http fetch GET 200 https://registry.npmjs.org/require-in-the-middle 112ms (cache miss)
+227 silly packumentCache full:https://registry.npmjs.org/require-in-the-middle set size:undefined disposed:false
+228 silly fetch manifest async@^2.6.3
+229 silly packumentCache full:https://registry.npmjs.org/async cache-hit
+230 silly fetch manifest extrareqp2@^1.0.0
+231 silly packumentCache full:https://registry.npmjs.org/extrareqp2 cache-miss
+232 http fetch GET 200 https://registry.npmjs.org/signal-exit 79ms (cache miss)
+233 silly packumentCache full:https://registry.npmjs.org/signal-exit set size:undefined disposed:false
+234 silly fetch manifest ws@^7.0.0
+235 silly packumentCache full:https://registry.npmjs.org/ws cache-hit
+236 silly fetch manifest debug@^4.3.1
+237 silly packumentCache full:https://registry.npmjs.org/debug cache-hit
+238 silly fetch manifest braces@~3.0.2
+239 silly packumentCache full:https://registry.npmjs.org/braces cache-miss
+240 http fetch GET 200 https://registry.npmjs.org/tslib 92ms (cache miss)
+241 silly packumentCache full:https://registry.npmjs.org/tslib set size:undefined disposed:false
+242 silly fetch manifest is-glob@~4.0.1
+243 silly packumentCache full:https://registry.npmjs.org/is-glob cache-miss
+244 http fetch GET 200 https://registry.npmjs.org/extrareqp2 88ms (cache miss)
+245 silly packumentCache full:https://registry.npmjs.org/extrareqp2 set size:undefined disposed:false
+246 silly fetch manifest anymatch@~3.1.2
+247 silly packumentCache full:https://registry.npmjs.org/anymatch cache-miss
+248 http fetch GET 200 https://registry.npmjs.org/braces 62ms (cache miss)
+249 silly packumentCache full:https://registry.npmjs.org/braces set size:undefined disposed:false
+250 silly fetch manifest readdirp@~3.6.0
+251 silly packumentCache full:https://registry.npmjs.org/readdirp cache-miss
+252 http fetch GET 200 https://registry.npmjs.org/is-glob 64ms (cache miss)
+253 silly packumentCache full:https://registry.npmjs.org/is-glob set size:undefined disposed:false
+254 silly fetch manifest glob-parent@~5.1.2
+255 silly packumentCache full:https://registry.npmjs.org/glob-parent cache-miss
+256 http fetch GET 200 https://registry.npmjs.org/anymatch 64ms (cache miss)
+257 silly packumentCache full:https://registry.npmjs.org/anymatch set size:undefined disposed:false
+258 silly fetch manifest is-binary-path@~2.1.0
+259 silly packumentCache full:https://registry.npmjs.org/is-binary-path cache-miss
+260 http fetch GET 200 https://registry.npmjs.org/glob-parent 45ms (cache miss)
+261 silly packumentCache full:https://registry.npmjs.org/glob-parent set size:undefined disposed:false
+262 silly fetch manifest normalize-path@~3.0.0
+263 silly packumentCache full:https://registry.npmjs.org/normalize-path cache-miss
+264 http fetch GET 200 https://registry.npmjs.org/readdirp 76ms (cache miss)
+265 silly packumentCache full:https://registry.npmjs.org/readdirp set size:undefined disposed:false
+266 silly fetch manifest fsevents@~2.3.2
+267 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+268 http fetch GET 200 https://registry.npmjs.org/is-binary-path 95ms (cache miss)
+269 silly packumentCache full:https://registry.npmjs.org/is-binary-path set size:undefined disposed:false
+270 silly fetch manifest chalk@3.0.0
+271 silly packumentCache full:https://registry.npmjs.org/chalk cache-miss
+272 http fetch GET 200 https://registry.npmjs.org/normalize-path 66ms (cache miss)
+273 silly packumentCache full:https://registry.npmjs.org/normalize-path set size:undefined disposed:false
+274 silly fetch manifest ms@^2.1.3
+275 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+276 http cache https://registry.npmjs.org/chalk 26ms (cache hit)
+277 silly packumentCache full:https://registry.npmjs.org/chalk set size:117861 disposed:false
+278 silly fetch manifest ansi-colors@^4.1.1
+279 silly packumentCache full:https://registry.npmjs.org/ansi-colors cache-miss
+280 http fetch GET 200 https://registry.npmjs.org/fsevents 90ms (cache miss)
+281 silly packumentCache full:https://registry.npmjs.org/fsevents set size:undefined disposed:false
+282 silly fetch manifest argparse@^2.0.1
+283 silly packumentCache full:https://registry.npmjs.org/argparse cache-miss
+284 http cache https://registry.npmjs.org/ms 66ms (cache hit)
+285 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+286 silly fetch manifest debug@^3.2.6
+287 silly packumentCache full:https://registry.npmjs.org/debug cache-hit
+288 silly fetch manifest iconv-lite@^0.4.4
+289 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+290 http cache https://registry.npmjs.org/argparse 46ms (cache hit)
+291 silly packumentCache full:https://registry.npmjs.org/argparse set size:49266 disposed:false
+292 silly fetch manifest sax@^1.2.4
+293 silly packumentCache full:https://registry.npmjs.org/sax cache-miss
+294 http fetch GET 200 https://registry.npmjs.org/ansi-colors 80ms (cache miss)
+295 silly packumentCache full:https://registry.npmjs.org/ansi-colors set size:undefined disposed:false
+296 silly fetch manifest safe-buffer@^5.2.1
+297 silly packumentCache full:https://registry.npmjs.org/safe-buffer cache-miss
+298 http cache https://registry.npmjs.org/iconv-lite 65ms (cache hit)
+299 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:120557 disposed:false
+300 silly fetch manifest amp@~0.3.1
+301 silly packumentCache full:https://registry.npmjs.org/amp cache-miss
+302 http fetch GET 200 https://registry.npmjs.org/sax 70ms (cache miss)
+303 silly packumentCache full:https://registry.npmjs.org/sax set size:undefined disposed:false
+304 silly fetch manifest amp-message@~0.1.1
+305 silly packumentCache full:https://registry.npmjs.org/amp-message cache-miss
+306 http cache https://registry.npmjs.org/safe-buffer 64ms (cache hit)
+307 silly packumentCache full:https://registry.npmjs.org/safe-buffer set size:41183 disposed:false
+308 silly fetch manifest escape-string-regexp@^4.0.0
+309 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp cache-miss
+310 http fetch GET 200 https://registry.npmjs.org/amp 138ms (cache miss)
+311 silly packumentCache full:https://registry.npmjs.org/amp set size:undefined disposed:false
+312 silly fetch manifest run-series@^1.1.8
+313 silly packumentCache full:https://registry.npmjs.org/run-series cache-miss
+314 http cache https://registry.npmjs.org/escape-string-regexp 150ms (cache hit)
+315 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp set size:22244 disposed:false
+316 silly fetch manifest tv4@^1.3.0
+317 silly packumentCache full:https://registry.npmjs.org/tv4 cache-miss
+318 http fetch GET 200 https://registry.npmjs.org/amp-message 177ms (cache miss)
+319 silly packumentCache full:https://registry.npmjs.org/amp-message set size:undefined disposed:false
+320 silly fetch manifest charm@~0.1.1
+321 silly packumentCache full:https://registry.npmjs.org/charm cache-miss
+322 http fetch GET 200 https://registry.npmjs.org/tv4 60ms (cache miss)
+323 silly packumentCache full:https://registry.npmjs.org/tv4 set size:undefined disposed:false
+324 silly fetch manifest pidusage@^2.0.21
+325 silly packumentCache full:https://registry.npmjs.org/pidusage cache-miss
+326 http cache https://registry.npmjs.org/pidusage 9ms (cache hit)
+327 silly packumentCache full:https://registry.npmjs.org/pidusage set size:111034 disposed:false
+328 silly fetch manifest systeminformation@^5.7
+329 silly packumentCache full:https://registry.npmjs.org/systeminformation cache-miss
+330 http fetch GET 200 https://registry.npmjs.org/charm 84ms (cache miss)
+331 silly packumentCache full:https://registry.npmjs.org/charm set size:undefined disposed:false
+332 silly fetch manifest tx2@~1.0.4
+333 silly packumentCache full:https://registry.npmjs.org/tx2 cache-miss
+334 http fetch GET 200 https://registry.npmjs.org/tx2 55ms (cache miss)
+335 silly packumentCache full:https://registry.npmjs.org/tx2 set size:undefined disposed:false
+336 silly fetch manifest read@^1.0.4
+337 silly packumentCache full:https://registry.npmjs.org/read cache-miss
+338 http fetch GET 200 https://registry.npmjs.org/read 47ms (cache miss)
+339 silly packumentCache full:https://registry.npmjs.org/read set size:undefined disposed:false
+340 silly fetch manifest buffer-from@^1.0.0
+341 silly packumentCache full:https://registry.npmjs.org/buffer-from cache-miss
+342 http cache https://registry.npmjs.org/buffer-from 52ms (cache hit)
+343 silly packumentCache full:https://registry.npmjs.org/buffer-from set size:15463 disposed:false
+344 silly fetch manifest source-map@^0.6.0
+345 silly packumentCache full:https://registry.npmjs.org/source-map cache-miss
+346 http fetch GET 200 https://registry.npmjs.org/run-series 371ms (cache miss)
+347 silly packumentCache full:https://registry.npmjs.org/run-series set size:undefined disposed:false
+348 silly fetch manifest git-node-fs@^1.0.0
+349 silly packumentCache full:https://registry.npmjs.org/git-node-fs cache-miss
+350 http fetch GET 200 https://registry.npmjs.org/source-map 81ms (cache miss)
+351 silly packumentCache full:https://registry.npmjs.org/source-map set size:undefined disposed:false
+352 silly fetch manifest ini@^1.3.5
+353 silly packumentCache full:https://registry.npmjs.org/ini cache-miss
+354 http fetch GET 200 https://registry.npmjs.org/systeminformation 290ms (cache miss)
+355 silly packumentCache full:https://registry.npmjs.org/systeminformation set size:undefined disposed:false
+356 silly fetch manifest js-git@^0.7.8
+357 silly packumentCache full:https://registry.npmjs.org/js-git cache-miss
+358 http fetch GET 200 https://registry.npmjs.org/git-node-fs 180ms (cache miss)
+359 silly packumentCache full:https://registry.npmjs.org/git-node-fs set size:undefined disposed:false
+360 http fetch GET 200 https://registry.npmjs.org/js-git 84ms (cache miss)
+361 silly packumentCache full:https://registry.npmjs.org/js-git set size:undefined disposed:false
+362 http fetch GET 200 https://registry.npmjs.org/ini 198ms (cache miss)
+363 silly packumentCache full:https://registry.npmjs.org/ini set size:undefined disposed:false
+364 silly fetch manifest bufferutil@^4.0.1
+365 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+366 http cache https://registry.npmjs.org/bufferutil 10ms (cache hit)
+367 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:52763 disposed:false
+368 silly fetch manifest utf-8-validate@^5.0.2
+369 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+370 http cache https://registry.npmjs.org/utf-8-validate 19ms (cache hit)
+371 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:77148 disposed:false
+372 silly placeDep node_modules/pm2 chalk@3.0.0 OK for: @pm2/agent@2.1.1 want: ~3.0.0
+373 silly placeDep node_modules/pm2/node_modules/@pm2/agent dayjs@1.8.36 OK for: @pm2/agent@2.1.1 want: ~1.8.24
+374 silly placeDep node_modules/pm2/node_modules/@pm2/agent debug@4.3.7 OK for: @pm2/agent@2.1.1 want: ~4.3.1
+375 silly placeDep node_modules/pm2 fast-json-patch@3.1.1 OK for: @pm2/agent@2.1.1 want: ^3.1.0
+376 silly placeDep node_modules/pm2 proxy-agent@6.4.0 OK for: @pm2/agent@2.1.1 want: ~6.4.0
+377 silly placeDep node_modules/pm2/node_modules/@pm2/agent semver@7.5.4 OK for: @pm2/agent@2.1.1 want: ~7.5.0
+378 silly placeDep node_modules/pm2 ws@7.5.10 OK for: @pm2/agent@2.1.1 want: ~7.5.10
+379 silly fetch manifest ansi-styles@^4.1.0
+380 silly packumentCache full:https://registry.npmjs.org/ansi-styles cache-miss
+381 silly fetch manifest supports-color@^7.1.0
+382 silly packumentCache full:https://registry.npmjs.org/supports-color cache-miss
+383 silly fetch manifest lru-cache@^7.14.1
+384 silly packumentCache full:https://registry.npmjs.org/lru-cache cache-miss
+385 http fetch GET 200 https://registry.npmjs.org/ansi-styles 42ms (cache miss)
+386 silly packumentCache full:https://registry.npmjs.org/ansi-styles set size:undefined disposed:false
+387 silly fetch manifest agent-base@^7.0.2
+388 silly packumentCache full:https://registry.npmjs.org/agent-base cache-miss
+389 http fetch GET 200 https://registry.npmjs.org/supports-color 89ms (cache miss)
+390 silly packumentCache full:https://registry.npmjs.org/supports-color set size:undefined disposed:false
+391 silly fetch manifest proxy-from-env@^1.1.0
+392 silly packumentCache full:https://registry.npmjs.org/proxy-from-env cache-miss
+393 http fetch GET 200 https://registry.npmjs.org/lru-cache 115ms (cache miss)
+394 silly packumentCache full:https://registry.npmjs.org/lru-cache set size:undefined disposed:false
+395 silly fetch manifest pac-proxy-agent@^7.0.1
+396 silly packumentCache full:https://registry.npmjs.org/pac-proxy-agent cache-miss
+397 http fetch GET 200 https://registry.npmjs.org/agent-base 122ms (cache miss)
+398 silly packumentCache full:https://registry.npmjs.org/agent-base set size:undefined disposed:false
+399 silly fetch manifest http-proxy-agent@^7.0.1
+400 silly packumentCache full:https://registry.npmjs.org/http-proxy-agent cache-miss
+401 http cache https://registry.npmjs.org/proxy-from-env 90ms (cache hit)
+402 silly packumentCache full:https://registry.npmjs.org/proxy-from-env set size:18911 disposed:false
+403 silly fetch manifest https-proxy-agent@^7.0.3
+404 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent cache-miss
+405 http fetch GET 200 https://registry.npmjs.org/pac-proxy-agent 53ms (cache miss)
+406 silly packumentCache full:https://registry.npmjs.org/pac-proxy-agent set size:undefined disposed:false
+407 silly fetch manifest socks-proxy-agent@^8.0.2
+408 silly packumentCache full:https://registry.npmjs.org/socks-proxy-agent cache-miss
+409 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent 51ms (cache miss)
+410 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent set size:undefined disposed:false
+411 silly fetch manifest lru-cache@^6.0.0
+412 silly packumentCache full:https://registry.npmjs.org/lru-cache cache-miss
+413 http fetch GET 200 https://registry.npmjs.org/http-proxy-agent 79ms (cache miss)
+414 silly packumentCache full:https://registry.npmjs.org/http-proxy-agent set size:undefined disposed:false
+415 http cache https://registry.npmjs.org/lru-cache 36ms (cache hit)
+416 silly packumentCache full:https://registry.npmjs.org/lru-cache set size:413591 disposed:false
+417 http fetch GET 200 https://registry.npmjs.org/socks-proxy-agent 94ms (cache miss)
+418 silly packumentCache full:https://registry.npmjs.org/socks-proxy-agent set size:undefined disposed:false
+419 silly placeDep node_modules/pm2/node_modules/@pm2/io async@2.6.4 OK for: @pm2/io@6.1.0 want: ~2.6.1
+420 silly placeDep node_modules/pm2/node_modules/@pm2/io debug@4.3.7 OK for: @pm2/io@6.1.0 want: ~4.3.1
+421 silly placeDep node_modules/pm2/node_modules/@pm2/io eventemitter2@6.4.9 OK for: @pm2/io@6.1.0 want: ^6.3.1
+422 silly placeDep node_modules/pm2 require-in-the-middle@5.2.0 OK for: @pm2/io@6.1.0 want: ^5.0.0
+423 silly placeDep node_modules/pm2/node_modules/@pm2/io semver@7.5.4 OK for: @pm2/io@6.1.0 want: ~7.5.4
+424 silly placeDep node_modules/pm2 shimmer@1.2.1 OK for: @pm2/io@6.1.0 want: ^1.2.0
+425 silly placeDep node_modules/pm2 signal-exit@3.0.7 OK for: @pm2/io@6.1.0 want: ^3.0.3
+426 silly placeDep node_modules/pm2 tslib@1.9.3 OK for: @pm2/io@6.1.0 want: 1.9.3
+427 silly fetch manifest lodash@^4.17.14
+428 silly packumentCache full:https://registry.npmjs.org/lodash cache-miss
+429 silly fetch manifest resolve@^1.22.1
+430 silly packumentCache full:https://registry.npmjs.org/resolve cache-miss
+431 silly fetch manifest module-details-from-path@^1.0.3
+432 silly packumentCache full:https://registry.npmjs.org/module-details-from-path cache-miss
+433 http fetch GET 200 https://registry.npmjs.org/module-details-from-path 74ms (cache miss)
+434 silly packumentCache full:https://registry.npmjs.org/module-details-from-path set size:undefined disposed:false
+435 http fetch GET 200 https://registry.npmjs.org/resolve 83ms (cache miss)
+436 silly packumentCache full:https://registry.npmjs.org/resolve set size:undefined disposed:false
+437 http fetch GET 200 https://registry.npmjs.org/lodash 99ms (cache miss)
+438 silly packumentCache full:https://registry.npmjs.org/lodash set size:undefined disposed:false
+439 silly placeDep node_modules/pm2/node_modules/@pm2/js-api async@2.6.4 OK for: @pm2/js-api@0.8.0 want: ^2.6.3
+440 silly placeDep node_modules/pm2/node_modules/@pm2/js-api debug@4.3.7 OK for: @pm2/js-api@0.8.0 want: ~4.3.1
+441 silly placeDep node_modules/pm2/node_modules/@pm2/js-api eventemitter2@6.4.9 OK for: @pm2/js-api@0.8.0 want: ^6.3.1
+442 silly placeDep node_modules/pm2 extrareqp2@1.0.0 OK for: @pm2/js-api@0.8.0 want: ^1.0.0
+443 silly fetch manifest follow-redirects@^1.14.0
+444 silly packumentCache full:https://registry.npmjs.org/follow-redirects cache-miss
+445 http cache https://registry.npmjs.org/follow-redirects 24ms (cache hit)
+446 silly packumentCache full:https://registry.npmjs.org/follow-redirects set size:186700 disposed:false
+447 silly placeDep node_modules/pm2 ansi-styles@4.3.0 OK for: chalk@3.0.0 want: ^4.1.0
+448 silly placeDep node_modules/pm2 supports-color@7.2.0 OK for: chalk@3.0.0 want: ^7.1.0
+449 silly fetch manifest color-convert@^2.0.1
+450 silly packumentCache full:https://registry.npmjs.org/color-convert cache-miss
+451 silly fetch manifest has-flag@^4.0.0
+452 silly packumentCache full:https://registry.npmjs.org/has-flag cache-miss
+453 http fetch GET 200 https://registry.npmjs.org/has-flag 47ms (cache miss)
+454 silly packumentCache full:https://registry.npmjs.org/has-flag set size:undefined disposed:false
+455 http fetch GET 200 https://registry.npmjs.org/color-convert 53ms (cache miss)
+456 silly packumentCache full:https://registry.npmjs.org/color-convert set size:undefined disposed:false
+457 silly placeDep node_modules/pm2 color-convert@2.0.1 OK for: ansi-styles@4.3.0 want: ^2.0.1
+458 silly fetch manifest color-name@~1.1.4
+459 silly packumentCache full:https://registry.npmjs.org/color-name cache-miss
+460 http fetch GET 200 https://registry.npmjs.org/color-name 46ms (cache miss)
+461 silly packumentCache full:https://registry.npmjs.org/color-name set size:undefined disposed:false
+462 silly placeDep node_modules/pm2 anymatch@3.1.3 OK for: chokidar@3.6.0 want: ~3.1.2
+463 silly placeDep node_modules/pm2 braces@3.0.3 OK for: chokidar@3.6.0 want: ~3.0.2
+464 silly placeDep node_modules/pm2 fsevents@2.3.3 OK for: chokidar@3.6.0 want: ~2.3.2
+465 silly placeDep node_modules/pm2 glob-parent@5.1.2 OK for: chokidar@3.6.0 want: ~5.1.2
+466 silly placeDep node_modules/pm2 is-binary-path@2.1.0 OK for: chokidar@3.6.0 want: ~2.1.0
+467 silly placeDep node_modules/pm2 is-glob@4.0.3 OK for: chokidar@3.6.0 want: ~4.0.1
+468 silly placeDep node_modules/pm2 normalize-path@3.0.0 OK for: chokidar@3.6.0 want: ~3.0.0
+469 silly placeDep node_modules/pm2 readdirp@3.6.0 OK for: chokidar@3.6.0 want: ~3.6.0
+470 silly fetch manifest picomatch@^2.0.4
+471 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+472 silly fetch manifest normalize-path@^3.0.0
+473 silly packumentCache full:https://registry.npmjs.org/normalize-path cache-miss
+474 silly fetch manifest fill-range@^7.1.1
+475 silly packumentCache full:https://registry.npmjs.org/fill-range cache-miss
+476 http cache https://registry.npmjs.org/normalize-path 16ms (cache hit)
+477 silly packumentCache full:https://registry.npmjs.org/normalize-path set size:28713 disposed:false
+478 silly fetch manifest is-glob@^4.0.1
+479 silly packumentCache full:https://registry.npmjs.org/is-glob cache-miss
+480 http cache https://registry.npmjs.org/is-glob 16ms (cache hit)
+481 silly packumentCache full:https://registry.npmjs.org/is-glob set size:40530 disposed:false
+482 silly fetch manifest binary-extensions@^2.0.0
+483 silly packumentCache full:https://registry.npmjs.org/binary-extensions cache-miss
+484 http fetch GET 200 https://registry.npmjs.org/picomatch 73ms (cache miss)
+485 silly packumentCache full:https://registry.npmjs.org/picomatch set size:undefined disposed:false
+486 silly fetch manifest is-extglob@^2.1.1
+487 silly packumentCache full:https://registry.npmjs.org/is-extglob cache-miss
+488 http fetch GET 200 https://registry.npmjs.org/fill-range 101ms (cache miss)
+489 silly packumentCache full:https://registry.npmjs.org/fill-range set size:undefined disposed:false
+490 silly fetch manifest picomatch@^2.2.1
+491 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+492 http fetch GET 200 https://registry.npmjs.org/binary-extensions 74ms (cache miss)
+493 silly packumentCache full:https://registry.npmjs.org/binary-extensions set size:undefined disposed:false
+494 http cache https://registry.npmjs.org/picomatch 22ms (cache hit)
+495 silly packumentCache full:https://registry.npmjs.org/picomatch set size:118818 disposed:false
+496 http fetch GET 200 https://registry.npmjs.org/is-extglob 60ms (cache miss)
+497 silly packumentCache full:https://registry.npmjs.org/is-extglob set size:undefined disposed:false
+498 silly placeDep node_modules/pm2 picomatch@2.3.1 OK for: anymatch@3.1.3 want: ^2.0.4
+499 silly placeDep node_modules/pm2 fill-range@7.1.1 OK for: braces@3.0.3 want: ^7.1.1
+500 silly fetch manifest to-regex-range@^5.0.1
+501 silly packumentCache full:https://registry.npmjs.org/to-regex-range cache-miss
+502 http fetch GET 200 https://registry.npmjs.org/to-regex-range 66ms (cache miss)
+503 silly packumentCache full:https://registry.npmjs.org/to-regex-range set size:undefined disposed:false
+504 silly placeDep node_modules/pm2 color-name@1.1.4 OK for: color-convert@2.0.1 want: ~1.1.4
+505 silly placeDep node_modules/pm2 ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+506 silly placeDep node_modules/pm2 ansi-colors@4.1.3 OK for: enquirer@2.3.6 want: ^4.1.1
+507 silly placeDep node_modules/pm2 follow-redirects@1.15.11 OK for: extrareqp2@1.0.0 want: ^1.14.0
+508 silly placeDep node_modules/pm2 to-regex-range@5.0.1 OK for: fill-range@7.1.1 want: ^5.0.1
+509 silly fetch manifest is-number@^7.0.0
+510 silly packumentCache full:https://registry.npmjs.org/is-number cache-miss
+511 http fetch GET 200 https://registry.npmjs.org/is-number 43ms (cache miss)
+512 silly packumentCache full:https://registry.npmjs.org/is-number set size:undefined disposed:false
+513 silly placeDep node_modules/pm2 binary-extensions@2.3.0 OK for: is-binary-path@2.1.0 want: ^2.0.0
+514 silly placeDep node_modules/pm2 is-extglob@2.1.1 OK for: is-glob@4.0.3 want: ^2.1.1
+515 silly placeDep node_modules/pm2 argparse@2.0.1 OK for: js-yaml@4.1.1 want: ^2.0.1
+516 silly placeDep node_modules/pm2/node_modules/needle debug@3.2.7 OK for: needle@2.4.0 want: ^3.2.6
+517 silly placeDep node_modules/pm2 iconv-lite@0.4.24 OK for: needle@2.4.0 want: ^0.4.4
+518 silly placeDep node_modules/pm2 sax@1.4.4 OK for: needle@2.4.0 want: ^1.2.4
+519 silly fetch manifest safer-buffer@>= 2.1.2 < 3
+520 silly packumentCache full:https://registry.npmjs.org/safer-buffer cache-miss
+521 http cache https://registry.npmjs.org/safer-buffer 11ms (cache hit)
+522 silly packumentCache full:https://registry.npmjs.org/safer-buffer set size:18521 disposed:false
+523 silly placeDep node_modules/pm2 safer-buffer@2.1.2 OK for: iconv-lite@0.4.24 want: >= 2.1.2 < 3
+524 silly placeDep node_modules/pm2 safe-buffer@5.2.1 OK for: pidusage@3.0.2 want: ^5.2.1
+525 silly placeDep node_modules/pm2 amp@0.3.1 OK for: pm2-axon@4.0.1 want: ~0.3.1
+526 silly placeDep node_modules/pm2 amp-message@0.1.2 OK for: pm2-axon@4.0.1 want: ~0.1.1
+527 silly placeDep node_modules/pm2 escape-string-regexp@4.0.0 OK for: pm2-axon@4.0.1 want: ^4.0.0
+528 silly placeDep node_modules/pm2 run-series@1.1.9 OK for: pm2-deploy@1.0.2 want: ^1.1.8
+529 silly placeDep node_modules/pm2 tv4@1.3.0 OK for: pm2-deploy@1.0.2 want: ^1.3.0
+530 silly placeDep node_modules/pm2 charm@0.1.2 OK for: pm2-multimeter@0.1.2 want: ~0.1.1
+531 silly placeDep node_modules/pm2/node_modules/pm2-sysmonit pidusage@2.0.21 OK for: pm2-sysmonit@1.2.8 want: ^2.0.21
+532 silly placeDep node_modules/pm2 systeminformation@5.31.1 OK for: pm2-sysmonit@1.2.8 want: ^5.7
+533 silly placeDep node_modules/pm2 tx2@1.0.5 OK for: pm2-sysmonit@1.2.8 want: ~1.0.4
+534 silly fetch manifest json-stringify-safe@^5.0.1
+535 silly packumentCache full:https://registry.npmjs.org/json-stringify-safe cache-miss
+536 http fetch GET 200 https://registry.npmjs.org/json-stringify-safe 38ms (cache miss)
+537 silly packumentCache full:https://registry.npmjs.org/json-stringify-safe set size:undefined disposed:false
+538 silly placeDep node_modules/pm2 read@1.0.7 OK for: promptly@2.2.0 want: ^1.0.4
+539 silly fetch manifest mute-stream@~0.0.4
+540 silly packumentCache full:https://registry.npmjs.org/mute-stream cache-miss
+541 http fetch GET 200 https://registry.npmjs.org/mute-stream 55ms (cache miss)
+542 silly packumentCache full:https://registry.npmjs.org/mute-stream set size:undefined disposed:false
+543 silly placeDep node_modules/pm2 agent-base@7.1.4 OK for: proxy-agent@6.4.0 want: ^7.0.2
+544 silly placeDep node_modules/pm2 http-proxy-agent@7.0.2 OK for: proxy-agent@6.4.0 want: ^7.0.1
+545 silly placeDep node_modules/pm2 https-proxy-agent@7.0.6 OK for: proxy-agent@6.4.0 want: ^7.0.3
+546 silly placeDep node_modules/pm2 lru-cache@7.18.3 OK for: proxy-agent@6.4.0 want: ^7.14.1
+547 silly placeDep node_modules/pm2 pac-proxy-agent@7.2.0 OK for: proxy-agent@6.4.0 want: ^7.0.1
+548 silly placeDep node_modules/pm2 proxy-from-env@1.1.0 OK for: proxy-agent@6.4.0 want: ^1.1.0
+549 silly placeDep node_modules/pm2 socks-proxy-agent@8.0.5 OK for: proxy-agent@6.4.0 want: ^8.0.2
+550 silly fetch manifest @tootallnate/quickjs-emscripten@^0.23.0
+551 silly packumentCache full:https://registry.npmjs.org/@tootallnate%2fquickjs-emscripten cache-miss
+552 silly fetch manifest get-uri@^6.0.1
+553 silly packumentCache full:https://registry.npmjs.org/get-uri cache-miss
+554 silly fetch manifest pac-resolver@^7.0.1
+555 silly packumentCache full:https://registry.npmjs.org/pac-resolver cache-miss
+556 http fetch GET 200 https://registry.npmjs.org/get-uri 46ms (cache miss)
+557 silly packumentCache full:https://registry.npmjs.org/get-uri set size:undefined disposed:false
+558 silly fetch manifest socks-proxy-agent@^8.0.5
+559 silly packumentCache full:https://registry.npmjs.org/socks-proxy-agent cache-miss
+560 http cache https://registry.npmjs.org/socks-proxy-agent 26ms (cache hit)
+561 silly packumentCache full:https://registry.npmjs.org/socks-proxy-agent set size:96838 disposed:false
+562 silly fetch manifest socks@^2.8.3
+563 silly packumentCache full:https://registry.npmjs.org/socks cache-miss
+564 http fetch GET 200 https://registry.npmjs.org/@tootallnate%2fquickjs-emscripten 88ms (cache miss)
+565 silly packumentCache full:https://registry.npmjs.org/@tootallnate%2fquickjs-emscripten set size:undefined disposed:false
+566 http fetch GET 200 https://registry.npmjs.org/pac-resolver 92ms (cache miss)
+567 silly packumentCache full:https://registry.npmjs.org/pac-resolver set size:undefined disposed:false
+568 http fetch GET 200 https://registry.npmjs.org/socks 50ms (cache miss)
+569 silly packumentCache full:https://registry.npmjs.org/socks set size:undefined disposed:false
+570 silly placeDep node_modules/pm2 @tootallnate/quickjs-emscripten@0.23.0 OK for: pac-proxy-agent@7.2.0 want: ^0.23.0
+571 silly placeDep node_modules/pm2 get-uri@6.0.5 OK for: pac-proxy-agent@7.2.0 want: ^6.0.1
+572 silly placeDep node_modules/pm2 pac-resolver@7.0.1 OK for: pac-proxy-agent@7.2.0 want: ^7.0.1
+573 silly fetch manifest basic-ftp@^5.0.2
+574 silly packumentCache full:https://registry.npmjs.org/basic-ftp cache-miss
+575 silly fetch manifest data-uri-to-buffer@^6.0.2
+576 silly packumentCache full:https://registry.npmjs.org/data-uri-to-buffer cache-miss
+577 silly fetch manifest degenerator@^5.0.0
+578 silly packumentCache full:https://registry.npmjs.org/degenerator cache-miss
+579 http fetch GET 200 https://registry.npmjs.org/data-uri-to-buffer 77ms (cache miss)
+580 silly packumentCache full:https://registry.npmjs.org/data-uri-to-buffer set size:undefined disposed:false
+581 silly fetch manifest netmask@^2.0.2
+582 silly packumentCache full:https://registry.npmjs.org/netmask cache-miss
+583 http fetch GET 200 https://registry.npmjs.org/degenerator 87ms (cache miss)
+584 silly packumentCache full:https://registry.npmjs.org/degenerator set size:undefined disposed:false
+585 http fetch GET 200 https://registry.npmjs.org/basic-ftp 98ms (cache miss)
+586 silly packumentCache full:https://registry.npmjs.org/basic-ftp set size:undefined disposed:false
+587 http fetch GET 200 https://registry.npmjs.org/netmask 47ms (cache miss)
+588 silly packumentCache full:https://registry.npmjs.org/netmask set size:undefined disposed:false
+589 silly placeDep node_modules/pm2 basic-ftp@5.2.0 OK for: get-uri@6.0.5 want: ^5.0.2
+590 silly placeDep node_modules/pm2 data-uri-to-buffer@6.0.2 OK for: get-uri@6.0.5 want: ^6.0.2
+591 silly placeDep node_modules/pm2 degenerator@5.0.1 OK for: pac-resolver@7.0.1 want: ^5.0.0
+592 silly placeDep node_modules/pm2 netmask@2.0.2 OK for: pac-resolver@7.0.1 want: ^2.0.2
+593 silly fetch manifest ast-types@^0.13.4
+594 silly packumentCache full:https://registry.npmjs.org/ast-types cache-miss
+595 silly fetch manifest escodegen@^2.1.0
+596 silly packumentCache full:https://registry.npmjs.org/escodegen cache-miss
+597 silly fetch manifest esprima@^4.0.1
+598 silly packumentCache full:https://registry.npmjs.org/esprima cache-miss
+599 http fetch GET 200 https://registry.npmjs.org/esprima 78ms (cache miss)
+600 silly packumentCache full:https://registry.npmjs.org/esprima set size:undefined disposed:false
+601 http fetch GET 200 https://registry.npmjs.org/escodegen 90ms (cache miss)
+602 silly packumentCache full:https://registry.npmjs.org/escodegen set size:undefined disposed:false
+603 http fetch GET 200 https://registry.npmjs.org/ast-types 103ms (cache miss)
+604 silly packumentCache full:https://registry.npmjs.org/ast-types set size:undefined disposed:false
+605 silly placeDep node_modules/pm2 ast-types@0.13.4 OK for: degenerator@5.0.1 want: ^0.13.4
+606 silly placeDep node_modules/pm2 escodegen@2.1.0 OK for: degenerator@5.0.1 want: ^2.1.0
+607 silly placeDep node_modules/pm2 esprima@4.0.1 OK for: degenerator@5.0.1 want: ^4.0.1
+608 silly fetch manifest tslib@^2.0.1
+609 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+610 silly fetch manifest estraverse@^5.2.0
+611 silly packumentCache full:https://registry.npmjs.org/estraverse cache-miss
+612 silly fetch manifest esutils@^2.0.2
+613 silly packumentCache full:https://registry.npmjs.org/esutils cache-miss
+614 http cache https://registry.npmjs.org/tslib 20ms (cache hit)
+615 silly packumentCache full:https://registry.npmjs.org/tslib set size:108760 disposed:false
+616 silly fetch manifest source-map@~0.6.1
+617 silly packumentCache full:https://registry.npmjs.org/source-map cache-miss
+618 http cache https://registry.npmjs.org/source-map 15ms (cache hit)
+619 silly packumentCache full:https://registry.npmjs.org/source-map set size:226141 disposed:false
+620 http fetch GET 200 https://registry.npmjs.org/esutils 69ms (cache miss)
+621 silly packumentCache full:https://registry.npmjs.org/esutils set size:undefined disposed:false
+622 http fetch GET 200 https://registry.npmjs.org/estraverse 75ms (cache miss)
+623 silly packumentCache full:https://registry.npmjs.org/estraverse set size:undefined disposed:false
+624 silly placeDep node_modules/pm2/node_modules/ast-types tslib@2.8.1 OK for: ast-types@0.13.4 want: ^2.0.1
+625 silly placeDep node_modules/pm2 estraverse@5.3.0 OK for: escodegen@2.1.0 want: ^5.2.0
+626 silly placeDep node_modules/pm2 esutils@2.0.3 OK for: escodegen@2.1.0 want: ^2.0.2
+627 silly placeDep node_modules/pm2 source-map@0.6.1 OK for: escodegen@2.1.0 want: ~0.6.1
+628 silly placeDep node_modules/pm2 mute-stream@0.0.8 OK for: read@1.0.7 want: ~0.0.4
+629 silly placeDep node_modules/pm2 module-details-from-path@1.0.4 OK for: require-in-the-middle@5.2.0 want: ^1.0.3
+630 silly placeDep node_modules/pm2 resolve@1.22.11 OK for: require-in-the-middle@5.2.0 want: ^1.22.1
+631 silly fetch manifest path-parse@^1.0.7
+632 silly packumentCache full:https://registry.npmjs.org/path-parse cache-miss
+633 silly fetch manifest is-core-module@^2.16.1
+634 silly packumentCache full:https://registry.npmjs.org/is-core-module cache-miss
+635 silly fetch manifest supports-preserve-symlinks-flag@^1.0.0
+636 silly packumentCache full:https://registry.npmjs.org/supports-preserve-symlinks-flag cache-miss
+637 http fetch GET 200 https://registry.npmjs.org/supports-preserve-symlinks-flag 61ms (cache miss)
+638 silly packumentCache full:https://registry.npmjs.org/supports-preserve-symlinks-flag set size:undefined disposed:false
+639 http fetch GET 200 https://registry.npmjs.org/is-core-module 75ms (cache miss)
+640 silly packumentCache full:https://registry.npmjs.org/is-core-module set size:undefined disposed:false
+641 http fetch GET 200 https://registry.npmjs.org/path-parse 85ms (cache miss)
+642 silly packumentCache full:https://registry.npmjs.org/path-parse set size:undefined disposed:false
+643 silly placeDep node_modules/pm2 is-core-module@2.16.1 OK for: resolve@1.22.11 want: ^2.16.1
+644 silly placeDep node_modules/pm2 path-parse@1.0.7 OK for: resolve@1.22.11 want: ^1.0.7
+645 silly placeDep node_modules/pm2 supports-preserve-symlinks-flag@1.0.0 OK for: resolve@1.22.11 want: ^1.0.0
+646 silly fetch manifest hasown@^2.0.2
+647 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+648 http cache https://registry.npmjs.org/hasown 20ms (cache hit)
+649 silly packumentCache full:https://registry.npmjs.org/hasown set size:12476 disposed:false
+650 silly placeDep node_modules/pm2 hasown@2.0.2 OK for: is-core-module@2.16.1 want: ^2.0.2
+651 silly fetch manifest function-bind@^1.1.2
+652 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+653 http cache https://registry.npmjs.org/function-bind 15ms (cache hit)
+654 silly packumentCache full:https://registry.npmjs.org/function-bind set size:15733 disposed:false
+655 silly placeDep node_modules/pm2 function-bind@1.1.2 OK for: hasown@2.0.2 want: ^1.1.2
+656 silly placeDep node_modules/pm2 socks@2.8.7 OK for: socks-proxy-agent@8.0.5 want: ^2.8.3
+657 silly fetch manifest ip-address@^10.0.1
+658 silly packumentCache full:https://registry.npmjs.org/ip-address cache-miss
+659 silly fetch manifest smart-buffer@^4.2.0
+660 silly packumentCache full:https://registry.npmjs.org/smart-buffer cache-miss
+661 http fetch GET 200 https://registry.npmjs.org/ip-address 49ms (cache miss)
+662 silly packumentCache full:https://registry.npmjs.org/ip-address set size:undefined disposed:false
+663 http fetch GET 200 https://registry.npmjs.org/smart-buffer 63ms (cache miss)
+664 silly packumentCache full:https://registry.npmjs.org/smart-buffer set size:undefined disposed:false
+665 silly placeDep node_modules/pm2 ip-address@10.1.0 OK for: socks@2.8.7 want: ^10.0.1
+666 silly placeDep node_modules/pm2 smart-buffer@4.2.0 OK for: socks@2.8.7 want: ^4.2.0
+667 silly placeDep node_modules/pm2 buffer-from@1.1.2 OK for: source-map-support@0.5.21 want: ^1.0.0
+668 silly placeDep node_modules/pm2 has-flag@4.0.0 OK for: supports-color@7.2.0 want: ^4.0.0
+669 silly placeDep node_modules/pm2 is-number@7.0.0 OK for: to-regex-range@5.0.1 want: ^7.0.0
+670 silly placeDep node_modules/pm2 json-stringify-safe@5.0.1 OK for: tx2@1.0.5 want: ^5.0.1
+671 silly placeDep node_modules/pm2/node_modules/vizion async@2.6.4 OK for: vizion@2.2.1 want: ^2.6.3
+672 silly placeDep node_modules/pm2 git-node-fs@1.0.0 OK for: vizion@2.2.1 want: ^1.0.0
+673 silly placeDep node_modules/pm2 ini@1.3.8 OK for: vizion@2.2.1 want: ^1.3.5
+674 silly placeDep node_modules/pm2 js-git@0.7.8 OK for: vizion@2.2.1 want: ^0.7.8
+675 silly fetch manifest bodec@^0.1.0
+676 silly packumentCache full:https://registry.npmjs.org/bodec cache-miss
+677 silly fetch manifest culvert@^0.1.2
+678 silly packumentCache full:https://registry.npmjs.org/culvert cache-miss
+679 silly fetch manifest git-sha1@^0.1.2
+680 silly packumentCache full:https://registry.npmjs.org/git-sha1 cache-miss
+681 http fetch GET 200 https://registry.npmjs.org/git-sha1 61ms (cache miss)
+682 silly packumentCache full:https://registry.npmjs.org/git-sha1 set size:undefined disposed:false
+683 silly fetch manifest pako@^0.2.5
+684 silly packumentCache full:https://registry.npmjs.org/pako cache-miss
+685 http fetch GET 200 https://registry.npmjs.org/culvert 71ms (cache miss)
+686 silly packumentCache full:https://registry.npmjs.org/culvert set size:undefined disposed:false
+687 http fetch GET 200 https://registry.npmjs.org/bodec 74ms (cache miss)
+688 silly packumentCache full:https://registry.npmjs.org/bodec set size:undefined disposed:false
+689 http cache https://registry.npmjs.org/pako 17ms (cache hit)
+690 silly packumentCache full:https://registry.npmjs.org/pako set size:74234 disposed:false
+691 silly placeDep node_modules/pm2 bodec@0.1.0 OK for: js-git@0.7.8 want: ^0.1.0
+692 silly placeDep node_modules/pm2 culvert@0.1.2 OK for: js-git@0.7.8 want: ^0.1.2
+693 silly placeDep node_modules/pm2 git-sha1@0.1.2 OK for: js-git@0.7.8 want: ^0.1.2
+694 silly placeDep node_modules/pm2 pako@0.2.9 OK for: js-git@0.7.8 want: ^0.2.5
+695 silly placeDep node_modules/pm2/node_modules/@pm2/agent lru-cache@6.0.0 OK for: semver@7.5.4 want: ^6.0.0
+696 silly fetch manifest yallist@^4.0.0
+697 silly packumentCache full:https://registry.npmjs.org/yallist cache-miss
+698 http fetch GET 200 https://registry.npmjs.org/yallist 43ms (cache miss)
+699 silly packumentCache full:https://registry.npmjs.org/yallist set size:undefined disposed:false
+700 silly placeDep node_modules/pm2 yallist@4.0.0 OK for: lru-cache@6.0.0 want: ^4.0.0
+701 silly placeDep node_modules/pm2 lodash@4.17.23 OK for: async@2.6.4 want: ^4.17.14
+702 silly placeDep node_modules/pm2/node_modules/@pm2/io lru-cache@6.0.0 OK for: semver@7.5.4 want: ^6.0.0
+703 silly reify moves {}
+704 verbose stack Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/pm2'
+704 verbose stack     at async mkdir (node:internal/fs/promises:860:10)
+704 verbose stack     at async /volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:624:20
+704 verbose stack     at async Promise.allSettled (index 0)
+704 verbose stack     at async [reifyPackages] (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:325:11)
+704 verbose stack     at async Arborist.reify (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:142:5)
+704 verbose stack     at async Install.exec (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/commands/install.js:150:5)
+704 verbose stack     at async Npm.exec (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/npm.js:207:9)
+704 verbose stack     at async module.exports (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/cli/entry.js:74:5)
+705 error code EACCES
+706 error syscall mkdir
+707 error path /usr/local/lib/node_modules/pm2
+708 error errno -13
+709 error Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/pm2'
+709 error     at async mkdir (node:internal/fs/promises:860:10)
+709 error     at async /volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:624:20
+709 error     at async Promise.allSettled (index 0)
+709 error     at async [reifyPackages] (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:325:11)
+709 error     at async Arborist.reify (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:142:5)
+709 error     at async Install.exec (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/commands/install.js:150:5)
+709 error     at async Npm.exec (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/npm.js:207:9)
+709 error     at async module.exports (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/cli/entry.js:74:5) {
+709 error   errno: -13,
+709 error   code: 'EACCES',
+709 error   syscall: 'mkdir',
+709 error   path: '/usr/local/lib/node_modules/pm2'
+709 error }
+710 error
+710 error The operation was rejected by your operating system.
+710 error It is likely you do not have the permissions to access this file as the current user
+710 error
+710 error If you believe this might be a permissions issue, please double-check the
+710 error permissions of the file and its containing directories, or try running
+710 error the command again as root/Administrator.
+711 silly unfinished npm timer reify 1771941710221
+712 silly unfinished npm timer reify:createSparse 1771941716767
+713 verbose cwd /volume1/Terry_assistant
+714 verbose os Linux 4.4.302+
+715 verbose node v22.19.0
+716 verbose npm  v10.9.3
+717 verbose exit -13
+718 verbose code -13
+719 error A complete log of this run can be found in: /volume1/Terry_assistant/.npm-cache/_logs/2026-02-24T14_01_48_901Z-debug-0.log

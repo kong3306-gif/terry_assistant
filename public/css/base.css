@@ -1,0 +1,64 @@
+/* =========================
+   BASE (공통 기본 설정)
+========================= */
+
+/* 전역 변수 */
+:root {
+  --ctl-height: 48px;
+  --ctl-radius: 10px;
+  --border-gray: #dcdcdc;
+  --primary: #4285f4;
+}
+
+/* 전체 박스사이징 통일 */
+* {
+  box-sizing: border-box;
+}
+
+/* 기본 html/body */
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 기본 배경 */
+body {
+  margin: 0;
+  background: #f2f3f5;
+}
+
+/* 로그인 페이지일 때 채팅 숨김 */
+body.login-page #chat-container {
+  display: none;
+}
+
+:root {
+  --primary: linear-gradient(135deg, #4e7cff, #5a8dff);
+}
+
+.chat-header {
+  background: var(--primary);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.chat-input-container {
+  background: #ffffff;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.04);
+}
+
+body {
+  background: linear-gradient(
+    to bottom,
+    #eef2f8 0%,
+    #dfe6f1 100%
+  );
+}
+
+.message.assistant .message-content {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}

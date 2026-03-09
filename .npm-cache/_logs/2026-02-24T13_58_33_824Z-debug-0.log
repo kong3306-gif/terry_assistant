@@ -1,0 +1,2107 @@
+0 verbose cli /volume1/@appstore/Node.js_v22/usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/volume1/Terry_assistant/.npmrc
+5 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/etc/npmrc
+6 verbose title npm install
+7 verbose argv "install"
+8 verbose logfile logs-max:10 dir:/volume1/Terry_assistant/.npm-cache/_logs/2026-02-24T13_58_33_824Z-
+9 verbose logfile /volume1/Terry_assistant/.npm-cache/_logs/2026-02-24T13_58_33_824Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:350224384 maxSize:87556096 maxEntrySize:43778048
+12 silly idealTree buildDeps
+13 silly fetch manifest axios@^1.13.5
+14 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/npm 519ms
+16 http fetch GET 200 https://registry.npmjs.org/axios 432ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/axios set size:undefined disposed:false
+18 silly fetch manifest cheerio@^1.2.0
+19 silly packumentCache full:https://registry.npmjs.org/cheerio cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/cheerio 56ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/cheerio set size:undefined disposed:false
+22 silly fetch manifest dotenv@^17.3.1
+23 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/dotenv 63ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/dotenv set size:undefined disposed:false
+26 silly fetch manifest express@^5.2.1
+27 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/express 82ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/express set size:undefined disposed:false
+30 silly fetch manifest mammoth@^1.11.0
+31 silly packumentCache full:https://registry.npmjs.org/mammoth cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/mammoth 57ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/mammoth set size:undefined disposed:false
+34 silly fetch manifest multer@^2.0.2
+35 silly packumentCache full:https://registry.npmjs.org/multer cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/multer 57ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/multer set size:undefined disposed:false
+38 silly fetch manifest openai@^6.22.0
+39 silly packumentCache full:https://registry.npmjs.org/openai cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/openai 199ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/openai set size:undefined disposed:false
+42 silly fetch manifest ws@^8.18.0
+43 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/ws 74ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+46 silly fetch manifest bufferutil@^4.0.1
+47 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/bufferutil 61ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:undefined disposed:false
+50 silly fetch manifest utf-8-validate@>=5.0.2
+51 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 41ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:undefined disposed:false
+54 silly fetch manifest zod@^3.25 || ^4.0
+55 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/zod 156ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/zod set size:undefined disposed:false
+58 silly fetch manifest pdf-parse@^1.1.1
+59 silly packumentCache full:https://registry.npmjs.org/pdf-parse cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/pdf-parse 50ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/pdf-parse set size:undefined disposed:false
+62 silly fetch manifest pdfjs-dist@^5.4.624
+63 silly packumentCache full:https://registry.npmjs.org/pdfjs-dist cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/pdfjs-dist 113ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/pdfjs-dist set size:undefined disposed:false
+66 silly fetch manifest socket.io@^4.8.3
+67 silly packumentCache full:https://registry.npmjs.org/socket.io cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/socket.io 50ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/socket.io set size:undefined disposed:false
+70 silly fetch manifest yahoo-finance2@^3.13.0
+71 silly packumentCache full:https://registry.npmjs.org/yahoo-finance2 cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/yahoo-finance2 213ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/yahoo-finance2 set size:undefined disposed:false
+74 silly placeDep ROOT axios@1.13.5 OK for: terry_assistant@1.0.0 want: ^1.13.5
+75 silly placeDep ROOT cheerio@1.2.0 OK for: terry_assistant@1.0.0 want: ^1.2.0
+76 silly placeDep ROOT dotenv@17.3.1 OK for: terry_assistant@1.0.0 want: ^17.3.1
+77 silly placeDep ROOT express@5.2.1 OK for: terry_assistant@1.0.0 want: ^5.2.1
+78 silly placeDep ROOT mammoth@1.11.0 OK for: terry_assistant@1.0.0 want: ^1.11.0
+79 silly placeDep ROOT multer@2.0.2 OK for: terry_assistant@1.0.0 want: ^2.0.2
+80 silly placeDep ROOT openai@6.24.0 OK for: terry_assistant@1.0.0 want: ^6.22.0
+81 silly placeDep ROOT pdf-parse@1.1.4 OK for: terry_assistant@1.0.0 want: ^1.1.1
+82 silly placeDep ROOT pdfjs-dist@5.4.624 OK for: terry_assistant@1.0.0 want: ^5.4.624
+83 silly placeDep ROOT socket.io@4.8.3 OK for: terry_assistant@1.0.0 want: ^4.8.3
+84 silly placeDep ROOT yahoo-finance2@3.13.0 OK for: terry_assistant@1.0.0 want: ^3.13.0
+85 silly fetch manifest form-data@^4.0.5
+86 silly packumentCache full:https://registry.npmjs.org/form-data cache-miss
+87 silly fetch manifest proxy-from-env@^1.1.0
+88 silly packumentCache full:https://registry.npmjs.org/proxy-from-env cache-miss
+89 silly fetch manifest follow-redirects@^1.15.11
+90 silly packumentCache full:https://registry.npmjs.org/follow-redirects cache-miss
+91 http fetch GET 200 https://registry.npmjs.org/proxy-from-env 77ms (cache miss)
+92 silly packumentCache full:https://registry.npmjs.org/proxy-from-env set size:undefined disposed:false
+93 silly fetch manifest parse5@^7.3.0
+94 silly packumentCache full:https://registry.npmjs.org/parse5 cache-miss
+95 http fetch GET 200 https://registry.npmjs.org/form-data 92ms (cache miss)
+96 silly packumentCache full:https://registry.npmjs.org/form-data set size:undefined disposed:false
+97 silly fetch manifest undici@^7.19.0
+98 silly packumentCache full:https://registry.npmjs.org/undici cache-miss
+99 http fetch GET 200 https://registry.npmjs.org/parse5 72ms (cache miss)
+100 silly packumentCache full:https://registry.npmjs.org/parse5 set size:undefined disposed:false
+101 silly fetch manifest domutils@^3.2.2
+102 silly packumentCache full:https://registry.npmjs.org/domutils cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/follow-redirects 238ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/follow-redirects set size:undefined disposed:false
+105 silly fetch manifest domhandler@^5.0.3
+106 silly packumentCache full:https://registry.npmjs.org/domhandler cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/domutils 98ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/domutils set size:undefined disposed:false
+109 silly fetch manifest htmlparser2@^10.1.0
+110 silly packumentCache full:https://registry.npmjs.org/htmlparser2 cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/domhandler 62ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/domhandler set size:undefined disposed:false
+113 silly fetch manifest cheerio-select@^2.1.0
+114 silly packumentCache full:https://registry.npmjs.org/cheerio-select cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/htmlparser2 67ms (cache miss)
+116 silly packumentCache full:https://registry.npmjs.org/htmlparser2 set size:undefined disposed:false
+117 silly fetch manifest dom-serializer@^2.0.0
+118 silly packumentCache full:https://registry.npmjs.org/dom-serializer cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/undici 288ms (cache miss)
+120 silly packumentCache full:https://registry.npmjs.org/undici set size:undefined disposed:false
+121 silly fetch manifest whatwg-mimetype@^4.0.0
+122 silly packumentCache full:https://registry.npmjs.org/whatwg-mimetype cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/cheerio-select 137ms (cache miss)
+124 silly packumentCache full:https://registry.npmjs.org/cheerio-select set size:undefined disposed:false
+125 silly fetch manifest encoding-sniffer@^0.2.1
+126 silly packumentCache full:https://registry.npmjs.org/encoding-sniffer cache-miss
+127 http fetch GET 200 https://registry.npmjs.org/dom-serializer 114ms (cache miss)
+128 silly packumentCache full:https://registry.npmjs.org/dom-serializer set size:undefined disposed:false
+129 silly fetch manifest parse5-parser-stream@^7.1.2
+130 silly packumentCache full:https://registry.npmjs.org/parse5-parser-stream cache-miss
+131 http fetch GET 200 https://registry.npmjs.org/whatwg-mimetype 50ms (cache miss)
+132 silly packumentCache full:https://registry.npmjs.org/whatwg-mimetype set size:undefined disposed:false
+133 silly fetch manifest parse5-htmlparser2-tree-adapter@^7.1.0
+134 silly packumentCache full:https://registry.npmjs.org/parse5-htmlparser2-tree-adapter cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/parse5-parser-stream 52ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/parse5-parser-stream set size:undefined disposed:false
+137 silly fetch manifest qs@^6.14.0
+138 silly packumentCache full:https://registry.npmjs.org/qs cache-miss
+139 http fetch GET 200 https://registry.npmjs.org/encoding-sniffer 70ms (cache miss)
+140 silly packumentCache full:https://registry.npmjs.org/encoding-sniffer set size:undefined disposed:false
+141 silly fetch manifest depd@^2.0.0
+142 silly packumentCache full:https://registry.npmjs.org/depd cache-miss
+143 http fetch GET 200 https://registry.npmjs.org/parse5-htmlparser2-tree-adapter 60ms (cache miss)
+144 silly packumentCache full:https://registry.npmjs.org/parse5-htmlparser2-tree-adapter set size:undefined disposed:false
+145 silly fetch manifest etag@^1.8.1
+146 silly packumentCache full:https://registry.npmjs.org/etag cache-miss
+147 http fetch GET 200 https://registry.npmjs.org/depd 70ms (cache miss)
+148 silly packumentCache full:https://registry.npmjs.org/depd set size:undefined disposed:false
+149 silly fetch manifest once@^1.4.0
+150 silly packumentCache full:https://registry.npmjs.org/once cache-miss
+151 http fetch GET 200 https://registry.npmjs.org/etag 69ms (cache miss)
+152 silly packumentCache full:https://registry.npmjs.org/etag set size:undefined disposed:false
+153 silly fetch manifest send@^1.1.0
+154 silly packumentCache full:https://registry.npmjs.org/send cache-miss
+155 http fetch GET 200 https://registry.npmjs.org/qs 108ms (cache miss)
+156 silly packumentCache full:https://registry.npmjs.org/qs set size:undefined disposed:false
+157 silly fetch manifest vary@^1.1.2
+158 silly packumentCache full:https://registry.npmjs.org/vary cache-miss
+159 http fetch GET 200 https://registry.npmjs.org/once 108ms (cache miss)
+160 silly packumentCache full:https://registry.npmjs.org/once set size:undefined disposed:false
+161 silly fetch manifest debug@^4.4.0
+162 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+163 http fetch GET 200 https://registry.npmjs.org/vary 74ms (cache miss)
+164 silly packumentCache full:https://registry.npmjs.org/vary set size:undefined disposed:false
+165 silly fetch manifest fresh@^2.0.0
+166 silly packumentCache full:https://registry.npmjs.org/fresh cache-miss
+167 http fetch GET 200 https://registry.npmjs.org/send 110ms (cache miss)
+168 silly packumentCache full:https://registry.npmjs.org/send set size:undefined disposed:false
+169 silly fetch manifest cookie@^0.7.1
+170 silly packumentCache full:https://registry.npmjs.org/cookie cache-miss
+171 http fetch GET 200 https://registry.npmjs.org/fresh 46ms (cache miss)
+172 silly packumentCache full:https://registry.npmjs.org/fresh set size:undefined disposed:false
+173 silly fetch manifest router@^2.2.0
+174 silly packumentCache full:https://registry.npmjs.org/router cache-miss
+175 http fetch GET 200 https://registry.npmjs.org/debug 78ms (cache miss)
+176 silly packumentCache full:https://registry.npmjs.org/debug set size:undefined disposed:false
+177 silly fetch manifest accepts@^2.0.0
+178 silly packumentCache full:https://registry.npmjs.org/accepts cache-miss
+179 http fetch GET 200 https://registry.npmjs.org/cookie 71ms (cache miss)
+180 silly packumentCache full:https://registry.npmjs.org/cookie set size:undefined disposed:false
+181 silly fetch manifest type-is@^2.0.1
+182 silly packumentCache full:https://registry.npmjs.org/type-is cache-miss
+183 http fetch GET 200 https://registry.npmjs.org/accepts 38ms (cache miss)
+184 silly packumentCache full:https://registry.npmjs.org/accepts set size:undefined disposed:false
+185 silly fetch manifest parseurl@^1.3.3
+186 silly packumentCache full:https://registry.npmjs.org/parseurl cache-miss
+187 http fetch GET 200 https://registry.npmjs.org/type-is 224ms (cache miss)
+188 silly packumentCache full:https://registry.npmjs.org/type-is set size:undefined disposed:false
+189 silly fetch manifest statuses@^2.0.1
+190 silly packumentCache full:https://registry.npmjs.org/statuses cache-miss
+191 http fetch GET 200 https://registry.npmjs.org/router 280ms (cache miss)
+192 silly packumentCache full:https://registry.npmjs.org/router set size:undefined disposed:false
+193 silly fetch manifest encodeurl@^2.0.0
+194 silly packumentCache full:https://registry.npmjs.org/encodeurl cache-miss
+195 http fetch GET 200 https://registry.npmjs.org/parseurl 215ms (cache miss)
+196 silly packumentCache full:https://registry.npmjs.org/parseurl set size:undefined disposed:false
+197 silly fetch manifest mime-types@^3.0.0
+198 silly packumentCache full:https://registry.npmjs.org/mime-types cache-miss
+199 http fetch GET 200 https://registry.npmjs.org/statuses 42ms (cache miss)
+200 silly packumentCache full:https://registry.npmjs.org/statuses set size:undefined disposed:false
+201 silly fetch manifest proxy-addr@^2.0.7
+202 silly packumentCache full:https://registry.npmjs.org/proxy-addr cache-miss
+203 http fetch GET 200 https://registry.npmjs.org/encodeurl 49ms (cache miss)
+204 silly packumentCache full:https://registry.npmjs.org/encodeurl set size:undefined disposed:false
+205 silly fetch manifest body-parser@^2.2.1
+206 silly packumentCache full:https://registry.npmjs.org/body-parser cache-miss
+207 http fetch GET 200 https://registry.npmjs.org/proxy-addr 65ms (cache miss)
+208 silly packumentCache full:https://registry.npmjs.org/proxy-addr set size:undefined disposed:false
+209 silly fetch manifest escape-html@^1.0.3
+210 silly packumentCache full:https://registry.npmjs.org/escape-html cache-miss
+211 http fetch GET 200 https://registry.npmjs.org/mime-types 110ms (cache miss)
+212 silly packumentCache full:https://registry.npmjs.org/mime-types set size:undefined disposed:false
+213 silly fetch manifest http-errors@^2.0.0
+214 silly packumentCache full:https://registry.npmjs.org/http-errors cache-miss
+215 http fetch GET 200 https://registry.npmjs.org/body-parser 82ms (cache miss)
+216 silly packumentCache full:https://registry.npmjs.org/body-parser set size:undefined disposed:false
+217 silly fetch manifest on-finished@^2.4.1
+218 silly packumentCache full:https://registry.npmjs.org/on-finished cache-miss
+219 http fetch GET 200 https://registry.npmjs.org/escape-html 68ms (cache miss)
+220 silly packumentCache full:https://registry.npmjs.org/escape-html set size:undefined disposed:false
+221 silly fetch manifest content-type@^1.0.5
+222 silly packumentCache full:https://registry.npmjs.org/content-type cache-miss
+223 http fetch GET 200 https://registry.npmjs.org/http-errors 66ms (cache miss)
+224 silly packumentCache full:https://registry.npmjs.org/http-errors set size:undefined disposed:false
+225 silly fetch manifest finalhandler@^2.1.0
+226 silly packumentCache full:https://registry.npmjs.org/finalhandler cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/on-finished 57ms (cache miss)
+228 silly packumentCache full:https://registry.npmjs.org/on-finished set size:undefined disposed:false
+229 silly fetch manifest range-parser@^1.2.1
+230 silly packumentCache full:https://registry.npmjs.org/range-parser cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/content-type 54ms (cache miss)
+232 silly packumentCache full:https://registry.npmjs.org/content-type set size:undefined disposed:false
+233 silly fetch manifest serve-static@^2.2.0
+234 silly packumentCache full:https://registry.npmjs.org/serve-static cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/finalhandler 59ms (cache miss)
+236 silly packumentCache full:https://registry.npmjs.org/finalhandler set size:undefined disposed:false
+237 silly fetch manifest cookie-signature@^1.2.1
+238 silly packumentCache full:https://registry.npmjs.org/cookie-signature cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/range-parser 61ms (cache miss)
+240 silly packumentCache full:https://registry.npmjs.org/range-parser set size:undefined disposed:false
+241 silly fetch manifest merge-descriptors@^2.0.0
+242 silly packumentCache full:https://registry.npmjs.org/merge-descriptors cache-miss
+243 http fetch GET 200 https://registry.npmjs.org/serve-static 76ms (cache miss)
+244 silly packumentCache full:https://registry.npmjs.org/serve-static set size:undefined disposed:false
+245 silly fetch manifest content-disposition@^1.0.0
+246 silly packumentCache full:https://registry.npmjs.org/content-disposition cache-miss
+247 http fetch GET 200 https://registry.npmjs.org/merge-descriptors 56ms (cache miss)
+248 silly packumentCache full:https://registry.npmjs.org/merge-descriptors set size:undefined disposed:false
+249 silly fetch manifest @xmldom/xmldom@^0.8.6
+250 silly packumentCache full:https://registry.npmjs.org/@xmldom%2fxmldom cache-miss
+251 http fetch GET 200 https://registry.npmjs.org/cookie-signature 72ms (cache miss)
+252 silly packumentCache full:https://registry.npmjs.org/cookie-signature set size:undefined disposed:false
+253 silly fetch manifest argparse@~1.0.3
+254 silly packumentCache full:https://registry.npmjs.org/argparse cache-miss
+255 http fetch GET 200 https://registry.npmjs.org/content-disposition 53ms (cache miss)
+256 silly packumentCache full:https://registry.npmjs.org/content-disposition set size:undefined disposed:false
+257 silly fetch manifest base64-js@^1.5.1
+258 silly packumentCache full:https://registry.npmjs.org/base64-js cache-miss
+259 http fetch GET 200 https://registry.npmjs.org/argparse 70ms (cache miss)
+260 silly packumentCache full:https://registry.npmjs.org/argparse set size:undefined disposed:false
+261 silly fetch manifest bluebird@~3.4.0
+262 silly packumentCache full:https://registry.npmjs.org/bluebird cache-miss
+263 http fetch GET 200 https://registry.npmjs.org/@xmldom%2fxmldom 99ms (cache miss)
+264 silly packumentCache full:https://registry.npmjs.org/@xmldom%2fxmldom set size:undefined disposed:false
+265 silly fetch manifest dingbat-to-unicode@^1.0.1
+266 silly packumentCache full:https://registry.npmjs.org/dingbat-to-unicode cache-miss
+267 http fetch GET 200 https://registry.npmjs.org/base64-js 72ms (cache miss)
+268 silly packumentCache full:https://registry.npmjs.org/base64-js set size:undefined disposed:false
+269 silly fetch manifest jszip@^3.7.1
+270 silly packumentCache full:https://registry.npmjs.org/jszip cache-miss
+271 http fetch GET 200 https://registry.npmjs.org/jszip 42ms (cache miss)
+272 silly packumentCache full:https://registry.npmjs.org/jszip set size:undefined disposed:false
+273 silly fetch manifest lop@^0.4.2
+274 silly packumentCache full:https://registry.npmjs.org/lop cache-miss
+275 http fetch GET 200 https://registry.npmjs.org/bluebird 156ms (cache miss)
+276 silly packumentCache full:https://registry.npmjs.org/bluebird set size:undefined disposed:false
+277 silly fetch manifest path-is-absolute@^1.0.0
+278 silly packumentCache full:https://registry.npmjs.org/path-is-absolute cache-miss
+279 http fetch GET 200 https://registry.npmjs.org/path-is-absolute 35ms (cache miss)
+280 silly packumentCache full:https://registry.npmjs.org/path-is-absolute set size:undefined disposed:false
+281 silly fetch manifest underscore@^1.13.1
+282 silly packumentCache full:https://registry.npmjs.org/underscore cache-miss
+283 http fetch GET 200 https://registry.npmjs.org/dingbat-to-unicode 235ms (cache miss)
+284 silly packumentCache full:https://registry.npmjs.org/dingbat-to-unicode set size:undefined disposed:false
+285 silly fetch manifest xmlbuilder@^10.0.0
+286 silly packumentCache full:https://registry.npmjs.org/xmlbuilder cache-miss
+287 http fetch GET 200 https://registry.npmjs.org/lop 214ms (cache miss)
+288 silly packumentCache full:https://registry.npmjs.org/lop set size:undefined disposed:false
+289 silly fetch manifest append-field@^1.0.0
+290 silly packumentCache full:https://registry.npmjs.org/append-field cache-miss
+291 http fetch GET 200 https://registry.npmjs.org/xmlbuilder 53ms (cache miss)
+292 silly packumentCache full:https://registry.npmjs.org/xmlbuilder set size:undefined disposed:false
+293 silly fetch manifest busboy@^1.6.0
+294 silly packumentCache full:https://registry.npmjs.org/busboy cache-miss
+295 http fetch GET 200 https://registry.npmjs.org/append-field 38ms (cache miss)
+296 silly packumentCache full:https://registry.npmjs.org/append-field set size:undefined disposed:false
+297 silly fetch manifest concat-stream@^2.0.0
+298 silly packumentCache full:https://registry.npmjs.org/concat-stream cache-miss
+299 http fetch GET 200 https://registry.npmjs.org/busboy 43ms (cache miss)
+300 silly packumentCache full:https://registry.npmjs.org/busboy set size:undefined disposed:false
+301 silly fetch manifest mkdirp@^0.5.6
+302 silly packumentCache full:https://registry.npmjs.org/mkdirp cache-miss
+303 http fetch GET 200 https://registry.npmjs.org/concat-stream 47ms (cache miss)
+304 silly packumentCache full:https://registry.npmjs.org/concat-stream set size:undefined disposed:false
+305 silly fetch manifest object-assign@^4.1.1
+306 silly packumentCache full:https://registry.npmjs.org/object-assign cache-miss
+307 http fetch GET 200 https://registry.npmjs.org/object-assign 69ms (cache miss)
+308 silly packumentCache full:https://registry.npmjs.org/object-assign set size:undefined disposed:false
+309 silly fetch manifest type-is@^1.6.18
+310 silly packumentCache full:https://registry.npmjs.org/type-is cache-miss
+311 http fetch GET 200 https://registry.npmjs.org/mkdirp 101ms (cache miss)
+312 silly packumentCache full:https://registry.npmjs.org/mkdirp set size:undefined disposed:false
+313 silly fetch manifest xtend@^4.0.2
+314 silly packumentCache full:https://registry.npmjs.org/xtend cache-miss
+315 http fetch GET 200 https://registry.npmjs.org/underscore 271ms (cache miss)
+316 silly packumentCache full:https://registry.npmjs.org/underscore set size:undefined disposed:false
+317 silly fetch manifest node-ensure@^0.0.0
+318 silly packumentCache full:https://registry.npmjs.org/node-ensure cache-miss
+319 http cache https://registry.npmjs.org/type-is 70ms (cache hit)
+320 silly packumentCache full:https://registry.npmjs.org/type-is set size:86196 disposed:false
+321 silly fetch manifest @napi-rs/canvas@^0.1.88
+322 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas cache-miss
+323 http fetch GET 200 https://registry.npmjs.org/xtend 76ms (cache miss)
+324 silly packumentCache full:https://registry.npmjs.org/xtend set size:undefined disposed:false
+325 silly fetch manifest node-readable-to-web-readable-stream@^0.4.2
+326 silly packumentCache full:https://registry.npmjs.org/node-readable-to-web-readable-stream cache-miss
+327 http fetch GET 200 https://registry.npmjs.org/node-readable-to-web-readable-stream 38ms (cache miss)
+328 silly packumentCache full:https://registry.npmjs.org/node-readable-to-web-readable-stream set size:undefined disposed:false
+329 silly fetch manifest accepts@~1.3.4
+330 silly packumentCache full:https://registry.npmjs.org/accepts cache-miss
+331 http cache https://registry.npmjs.org/accepts 27ms (cache hit)
+332 silly packumentCache full:https://registry.npmjs.org/accepts set size:77054 disposed:false
+333 silly fetch manifest base64id@~2.0.0
+334 silly packumentCache full:https://registry.npmjs.org/base64id cache-miss
+335 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas 110ms (cache miss)
+336 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas set size:undefined disposed:false
+337 silly fetch manifest cors@~2.8.5
+338 silly packumentCache full:https://registry.npmjs.org/cors cache-miss
+339 http fetch GET 200 https://registry.npmjs.org/base64id 64ms (cache miss)
+340 silly packumentCache full:https://registry.npmjs.org/base64id set size:undefined disposed:false
+341 silly fetch manifest debug@~4.4.1
+342 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+343 http cache https://registry.npmjs.org/debug 19ms (cache hit)
+344 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+345 silly fetch manifest engine.io@~6.6.0
+346 silly packumentCache full:https://registry.npmjs.org/engine.io cache-miss
+347 http fetch GET 200 https://registry.npmjs.org/cors 67ms (cache miss)
+348 silly packumentCache full:https://registry.npmjs.org/cors set size:undefined disposed:false
+349 silly fetch manifest socket.io-adapter@~2.5.2
+350 silly packumentCache full:https://registry.npmjs.org/socket.io-adapter cache-miss
+351 http fetch GET 200 https://registry.npmjs.org/socket.io-adapter 41ms (cache miss)
+352 silly packumentCache full:https://registry.npmjs.org/socket.io-adapter set size:undefined disposed:false
+353 silly fetch manifest socket.io-parser@~4.2.4
+354 silly packumentCache full:https://registry.npmjs.org/socket.io-parser cache-miss
+355 http fetch GET 200 https://registry.npmjs.org/socket.io-parser 42ms (cache miss)
+356 silly packumentCache full:https://registry.npmjs.org/socket.io-parser set size:undefined disposed:false
+357 silly fetch manifest json-schema@^0.4.0
+358 silly packumentCache full:https://registry.npmjs.org/json-schema cache-miss
+359 http fetch GET 200 https://registry.npmjs.org/json-schema 38ms (cache miss)
+360 silly packumentCache full:https://registry.npmjs.org/json-schema set size:undefined disposed:false
+361 silly fetch manifest tough-cookie@npm:tough-cookie@^5.1.1
+362 silly packumentCache full:https://registry.npmjs.org/tough-cookie cache-miss
+363 http fetch GET 200 https://registry.npmjs.org/tough-cookie 42ms (cache miss)
+364 silly packumentCache full:https://registry.npmjs.org/tough-cookie set size:undefined disposed:false
+365 silly fetch manifest @deno/shim-deno@~0.18.0
+366 silly packumentCache full:https://registry.npmjs.org/@deno%2fshim-deno cache-miss
+367 http fetch GET 200 https://registry.npmjs.org/node-ensure 736ms (cache miss)
+368 silly packumentCache full:https://registry.npmjs.org/node-ensure set size:undefined disposed:false
+369 silly fetch manifest fetch-mock-cache@npm:fetch-mock-cache@^2.1.3
+370 silly packumentCache full:https://registry.npmjs.org/fetch-mock-cache cache-miss
+371 http fetch GET 200 https://registry.npmjs.org/engine.io 532ms (cache miss)
+372 silly packumentCache full:https://registry.npmjs.org/engine.io set size:undefined disposed:false
+373 silly fetch manifest tough-cookie-file-store@npm:tough-cookie-file-store@^2.0.3
+374 silly packumentCache full:https://registry.npmjs.org/tough-cookie-file-store cache-miss
+375 http fetch GET 200 https://registry.npmjs.org/fetch-mock-cache 200ms (cache miss)
+376 silly packumentCache full:https://registry.npmjs.org/fetch-mock-cache set size:undefined disposed:false
+377 http fetch GET 200 https://registry.npmjs.org/tough-cookie-file-store 203ms (cache miss)
+378 silly packumentCache full:https://registry.npmjs.org/tough-cookie-file-store set size:undefined disposed:false
+379 http fetch GET 200 https://registry.npmjs.org/@deno%2fshim-deno 951ms (cache miss)
+380 silly packumentCache full:https://registry.npmjs.org/@deno%2fshim-deno set size:undefined disposed:false
+381 silly placeDep ROOT follow-redirects@1.15.11 OK for: axios@1.13.5 want: ^1.15.11
+382 silly placeDep ROOT form-data@4.0.5 OK for: axios@1.13.5 want: ^4.0.5
+383 silly placeDep ROOT proxy-from-env@1.1.0 OK for: axios@1.13.5 want: ^1.1.0
+384 silly fetch manifest asynckit@^0.4.0
+385 silly packumentCache full:https://registry.npmjs.org/asynckit cache-miss
+386 silly fetch manifest combined-stream@^1.0.8
+387 silly packumentCache full:https://registry.npmjs.org/combined-stream cache-miss
+388 silly fetch manifest es-set-tostringtag@^2.1.0
+389 silly packumentCache full:https://registry.npmjs.org/es-set-tostringtag cache-miss
+390 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag 58ms (cache miss)
+391 silly packumentCache full:https://registry.npmjs.org/es-set-tostringtag set size:undefined disposed:false
+392 silly fetch manifest hasown@^2.0.2
+393 silly packumentCache full:https://registry.npmjs.org/hasown cache-miss
+394 http fetch GET 200 https://registry.npmjs.org/asynckit 71ms (cache miss)
+395 silly packumentCache full:https://registry.npmjs.org/asynckit set size:undefined disposed:false
+396 silly fetch manifest mime-types@^2.1.12
+397 silly packumentCache full:https://registry.npmjs.org/mime-types cache-miss
+398 http fetch GET 200 https://registry.npmjs.org/combined-stream 75ms (cache miss)
+399 silly packumentCache full:https://registry.npmjs.org/combined-stream set size:undefined disposed:false
+400 http cache https://registry.npmjs.org/mime-types 14ms (cache hit)
+401 silly packumentCache full:https://registry.npmjs.org/mime-types set size:139110 disposed:false
+402 http fetch GET 200 https://registry.npmjs.org/hasown 47ms (cache miss)
+403 silly packumentCache full:https://registry.npmjs.org/hasown set size:undefined disposed:false
+404 silly placeDep ROOT cheerio-select@2.1.0 OK for: cheerio@1.2.0 want: ^2.1.0
+405 silly placeDep ROOT dom-serializer@2.0.0 OK for: cheerio@1.2.0 want: ^2.0.0
+406 silly placeDep ROOT domhandler@5.0.3 OK for: cheerio@1.2.0 want: ^5.0.3
+407 silly placeDep ROOT domutils@3.2.2 OK for: cheerio@1.2.0 want: ^3.2.2
+408 silly placeDep ROOT encoding-sniffer@0.2.1 OK for: cheerio@1.2.0 want: ^0.2.1
+409 silly placeDep ROOT htmlparser2@10.1.0 OK for: cheerio@1.2.0 want: ^10.1.0
+410 silly placeDep ROOT parse5@7.3.0 OK for: cheerio@1.2.0 want: ^7.3.0
+411 silly placeDep ROOT parse5-htmlparser2-tree-adapter@7.1.0 OK for: cheerio@1.2.0 want: ^7.1.0
+412 silly placeDep ROOT parse5-parser-stream@7.1.2 OK for: cheerio@1.2.0 want: ^7.1.2
+413 silly placeDep ROOT undici@7.22.0 OK for: cheerio@1.2.0 want: ^7.19.0
+414 silly placeDep ROOT whatwg-mimetype@4.0.0 OK for: cheerio@1.2.0 want: ^4.0.0
+415 silly fetch manifest boolbase@^1.0.0
+416 silly packumentCache full:https://registry.npmjs.org/boolbase cache-miss
+417 silly fetch manifest css-what@^6.1.0
+418 silly packumentCache full:https://registry.npmjs.org/css-what cache-miss
+419 silly fetch manifest domutils@^3.0.1
+420 silly packumentCache full:https://registry.npmjs.org/domutils cache-miss
+421 http cache https://registry.npmjs.org/domutils 21ms (cache hit)
+422 silly packumentCache full:https://registry.npmjs.org/domutils set size:102772 disposed:false
+423 silly fetch manifest css-select@^5.1.0
+424 silly packumentCache full:https://registry.npmjs.org/css-select cache-miss
+425 http fetch GET 200 https://registry.npmjs.org/boolbase 78ms (cache miss)
+426 silly packumentCache full:https://registry.npmjs.org/boolbase set size:undefined disposed:false
+427 silly fetch manifest domelementtype@^2.3.0
+428 silly packumentCache full:https://registry.npmjs.org/domelementtype cache-miss
+429 http fetch GET 200 https://registry.npmjs.org/css-what 87ms (cache miss)
+430 silly packumentCache full:https://registry.npmjs.org/css-what set size:undefined disposed:false
+431 silly fetch manifest entities@^4.2.0
+432 silly packumentCache full:https://registry.npmjs.org/entities cache-miss
+433 http fetch GET 200 https://registry.npmjs.org/css-select 75ms (cache miss)
+434 silly packumentCache full:https://registry.npmjs.org/css-select set size:undefined disposed:false
+435 silly fetch manifest domhandler@^5.0.2
+436 silly packumentCache full:https://registry.npmjs.org/domhandler cache-miss
+437 http cache https://registry.npmjs.org/domhandler 40ms (cache hit)
+438 silly packumentCache full:https://registry.npmjs.org/domhandler set size:73300 disposed:false
+439 silly fetch manifest domelementtype@^2.3.0
+440 silly packumentCache full:https://registry.npmjs.org/domelementtype cache-miss
+441 http fetch GET 200 https://registry.npmjs.org/domelementtype 86ms (cache miss)
+442 silly packumentCache full:https://registry.npmjs.org/domelementtype set size:undefined disposed:false
+443 silly fetch manifest iconv-lite@^0.6.3
+444 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+445 http fetch GET 200 https://registry.npmjs.org/entities 81ms (cache miss)
+446 silly packumentCache full:https://registry.npmjs.org/entities set size:undefined disposed:false
+447 silly fetch manifest whatwg-encoding@^3.1.1
+448 silly packumentCache full:https://registry.npmjs.org/whatwg-encoding cache-miss
+449 http fetch GET 200 https://registry.npmjs.org/domelementtype 93ms (cache miss)
+450 silly packumentCache full:https://registry.npmjs.org/domelementtype set size:undefined disposed:false
+451 silly fetch manifest entities@^7.0.1
+452 silly packumentCache full:https://registry.npmjs.org/entities cache-miss
+453 http fetch GET 200 https://registry.npmjs.org/whatwg-encoding 75ms (cache miss)
+454 silly packumentCache full:https://registry.npmjs.org/whatwg-encoding set size:undefined disposed:false
+455 silly fetch manifest entities@^6.0.0
+456 silly packumentCache full:https://registry.npmjs.org/entities cache-miss
+457 http fetch GET 200 https://registry.npmjs.org/iconv-lite 100ms (cache miss)
+458 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:undefined disposed:false
+459 http cache https://registry.npmjs.org/entities 33ms (cache hit)
+460 silly packumentCache full:https://registry.npmjs.org/entities set size:99036 disposed:false
+461 http cache https://registry.npmjs.org/entities 35ms (cache hit)
+462 silly packumentCache full:https://registry.npmjs.org/entities set size:99036 disposed:false
+463 silly packumentCache full:https://registry.npmjs.org/entities dispose
+464 silly placeDep ROOT boolbase@1.0.0 OK for: cheerio-select@2.1.0 want: ^1.0.0
+465 silly placeDep ROOT css-select@5.2.2 OK for: cheerio-select@2.1.0 want: ^5.1.0
+466 silly placeDep ROOT css-what@6.2.2 OK for: cheerio-select@2.1.0 want: ^6.1.0
+467 silly placeDep ROOT domelementtype@2.3.0 OK for: cheerio-select@2.1.0 want: ^2.3.0
+468 silly fetch manifest nth-check@^2.0.1
+469 silly packumentCache full:https://registry.npmjs.org/nth-check cache-miss
+470 http fetch GET 200 https://registry.npmjs.org/nth-check 35ms (cache miss)
+471 silly packumentCache full:https://registry.npmjs.org/nth-check set size:undefined disposed:false
+472 silly placeDep ROOT nth-check@2.1.1 OK for: css-select@5.2.2 want: ^2.0.1
+473 silly placeDep ROOT entities@4.5.0 OK for: dom-serializer@2.0.0 want: ^4.2.0
+474 silly placeDep ROOT iconv-lite@0.6.3 OK for: encoding-sniffer@0.2.1 want: ^0.6.3
+475 silly placeDep ROOT whatwg-encoding@3.1.1 OK for: encoding-sniffer@0.2.1 want: ^3.1.1
+476 silly fetch manifest safer-buffer@>= 2.1.2 < 3.0.0
+477 silly packumentCache full:https://registry.npmjs.org/safer-buffer cache-miss
+478 http fetch GET 200 https://registry.npmjs.org/safer-buffer 44ms (cache miss)
+479 silly packumentCache full:https://registry.npmjs.org/safer-buffer set size:undefined disposed:false
+480 silly placeDep ROOT accepts@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+481 silly placeDep ROOT body-parser@2.2.2 OK for: express@5.2.1 want: ^2.2.1
+482 silly placeDep ROOT content-disposition@1.0.1 OK for: express@5.2.1 want: ^1.0.0
+483 silly placeDep ROOT content-type@1.0.5 OK for: express@5.2.1 want: ^1.0.5
+484 silly placeDep ROOT cookie@0.7.2 OK for: express@5.2.1 want: ^0.7.1
+485 silly placeDep ROOT cookie-signature@1.2.2 OK for: express@5.2.1 want: ^1.2.1
+486 silly placeDep ROOT debug@4.4.3 OK for: express@5.2.1 want: ^4.4.0
+487 silly placeDep ROOT depd@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+488 silly placeDep ROOT encodeurl@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+489 silly placeDep ROOT escape-html@1.0.3 OK for: express@5.2.1 want: ^1.0.3
+490 silly placeDep ROOT etag@1.8.1 OK for: express@5.2.1 want: ^1.8.1
+491 silly placeDep ROOT finalhandler@2.1.1 OK for: express@5.2.1 want: ^2.1.0
+492 silly placeDep ROOT fresh@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+493 silly placeDep ROOT http-errors@2.0.1 OK for: express@5.2.1 want: ^2.0.0
+494 silly placeDep ROOT merge-descriptors@2.0.0 OK for: express@5.2.1 want: ^2.0.0
+495 silly placeDep ROOT mime-types@3.0.2 OK for: express@5.2.1 want: ^3.0.0
+496 silly placeDep ROOT on-finished@2.4.1 OK for: express@5.2.1 want: ^2.4.1
+497 silly placeDep ROOT once@1.4.0 OK for: express@5.2.1 want: ^1.4.0
+498 silly placeDep ROOT parseurl@1.3.3 OK for: express@5.2.1 want: ^1.3.3
+499 silly placeDep ROOT proxy-addr@2.0.7 OK for: express@5.2.1 want: ^2.0.7
+500 silly placeDep ROOT qs@6.15.0 OK for: express@5.2.1 want: ^6.14.0
+501 silly placeDep ROOT range-parser@1.2.1 OK for: express@5.2.1 want: ^1.2.1
+502 silly placeDep ROOT router@2.2.0 OK for: express@5.2.1 want: ^2.2.0
+503 silly placeDep ROOT send@1.2.1 OK for: express@5.2.1 want: ^1.1.0
+504 silly placeDep ROOT serve-static@2.2.1 OK for: express@5.2.1 want: ^2.2.0
+505 silly placeDep ROOT statuses@2.0.2 OK for: express@5.2.1 want: ^2.0.1
+506 silly placeDep ROOT type-is@2.0.1 OK for: express@5.2.1 want: ^2.0.1
+507 silly placeDep ROOT vary@1.1.2 OK for: express@5.2.1 want: ^1.1.2
+508 silly fetch manifest negotiator@^1.0.0
+509 silly packumentCache full:https://registry.npmjs.org/negotiator cache-miss
+510 silly fetch manifest bytes@^3.1.2
+511 silly packumentCache full:https://registry.npmjs.org/bytes cache-miss
+512 silly fetch manifest debug@^4.4.3
+513 silly packumentCache full:https://registry.npmjs.org/debug cache-hit
+514 silly fetch manifest iconv-lite@^0.7.0
+515 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+516 http cache https://registry.npmjs.org/iconv-lite 18ms (cache hit)
+517 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:120557 disposed:false
+518 silly fetch manifest qs@^6.14.1
+519 silly packumentCache full:https://registry.npmjs.org/qs cache-miss
+520 http cache https://registry.npmjs.org/qs 36ms (cache hit)
+521 silly packumentCache full:https://registry.npmjs.org/qs set size:350258 disposed:false
+522 silly fetch manifest raw-body@^3.0.1
+523 silly packumentCache full:https://registry.npmjs.org/raw-body cache-miss
+524 http fetch GET 200 https://registry.npmjs.org/negotiator 95ms (cache miss)
+525 silly packumentCache full:https://registry.npmjs.org/negotiator set size:undefined disposed:false
+526 silly fetch manifest ms@^2.1.3
+527 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+528 http fetch GET 200 https://registry.npmjs.org/bytes 102ms (cache miss)
+529 silly packumentCache full:https://registry.npmjs.org/bytes set size:undefined disposed:false
+530 silly fetch manifest inherits@~2.0.4
+531 silly packumentCache full:https://registry.npmjs.org/inherits cache-miss
+532 http fetch GET 200 https://registry.npmjs.org/raw-body 76ms (cache miss)
+533 silly packumentCache full:https://registry.npmjs.org/raw-body set size:undefined disposed:false
+534 silly fetch manifest setprototypeof@~1.2.0
+535 silly packumentCache full:https://registry.npmjs.org/setprototypeof cache-miss
+536 http fetch GET 200 https://registry.npmjs.org/inherits 71ms (cache miss)
+537 silly packumentCache full:https://registry.npmjs.org/inherits set size:undefined disposed:false
+538 silly fetch manifest statuses@~2.0.2
+539 silly packumentCache full:https://registry.npmjs.org/statuses cache-miss
+540 http fetch GET 200 https://registry.npmjs.org/ms 88ms (cache miss)
+541 silly packumentCache full:https://registry.npmjs.org/ms set size:undefined disposed:false
+542 silly fetch manifest toidentifier@~1.0.1
+543 silly packumentCache full:https://registry.npmjs.org/toidentifier cache-miss
+544 http cache https://registry.npmjs.org/statuses 29ms (cache hit)
+545 silly packumentCache full:https://registry.npmjs.org/statuses set size:37117 disposed:false
+546 silly fetch manifest mime-db@^1.54.0
+547 silly packumentCache full:https://registry.npmjs.org/mime-db cache-miss
+548 http fetch GET 200 https://registry.npmjs.org/setprototypeof 59ms (cache miss)
+549 silly packumentCache full:https://registry.npmjs.org/setprototypeof set size:undefined disposed:false
+550 silly fetch manifest ee-first@1.1.1
+551 silly packumentCache full:https://registry.npmjs.org/ee-first cache-miss
+552 http fetch GET 200 https://registry.npmjs.org/toidentifier 62ms (cache miss)
+553 silly packumentCache full:https://registry.npmjs.org/toidentifier set size:undefined disposed:false
+554 silly fetch manifest wrappy@1
+555 silly packumentCache full:https://registry.npmjs.org/wrappy cache-miss
+556 http fetch GET 200 https://registry.npmjs.org/ee-first 45ms (cache miss)
+557 silly packumentCache full:https://registry.npmjs.org/ee-first set size:undefined disposed:false
+558 silly fetch manifest forwarded@0.2.0
+559 silly packumentCache full:https://registry.npmjs.org/forwarded cache-miss
+560 http fetch GET 200 https://registry.npmjs.org/mime-db 71ms (cache miss)
+561 silly packumentCache full:https://registry.npmjs.org/mime-db set size:undefined disposed:false
+562 silly fetch manifest ipaddr.js@1.9.1
+563 silly packumentCache full:https://registry.npmjs.org/ipaddr.js cache-miss
+564 http fetch GET 200 https://registry.npmjs.org/wrappy 59ms (cache miss)
+565 silly packumentCache full:https://registry.npmjs.org/wrappy set size:undefined disposed:false
+566 silly fetch manifest side-channel@^1.1.0
+567 silly packumentCache full:https://registry.npmjs.org/side-channel cache-miss
+568 http fetch GET 200 https://registry.npmjs.org/forwarded 49ms (cache miss)
+569 silly packumentCache full:https://registry.npmjs.org/forwarded set size:undefined disposed:false
+570 silly fetch manifest is-promise@^4.0.0
+571 silly packumentCache full:https://registry.npmjs.org/is-promise cache-miss
+572 http fetch GET 200 https://registry.npmjs.org/side-channel 64ms (cache miss)
+573 silly packumentCache full:https://registry.npmjs.org/side-channel set size:undefined disposed:false
+574 silly fetch manifest path-to-regexp@^8.0.0
+575 silly packumentCache full:https://registry.npmjs.org/path-to-regexp cache-miss
+576 http fetch GET 200 https://registry.npmjs.org/is-promise 60ms (cache miss)
+577 silly packumentCache full:https://registry.npmjs.org/is-promise set size:undefined disposed:false
+578 silly fetch manifest statuses@^2.0.2
+579 silly packumentCache full:https://registry.npmjs.org/statuses cache-hit
+580 silly fetch manifest media-typer@^1.1.0
+581 silly packumentCache full:https://registry.npmjs.org/media-typer cache-miss
+582 http fetch GET 200 https://registry.npmjs.org/media-typer 48ms (cache miss)
+583 silly packumentCache full:https://registry.npmjs.org/media-typer set size:undefined disposed:false
+584 http fetch GET 200 https://registry.npmjs.org/path-to-regexp 64ms (cache miss)
+585 silly packumentCache full:https://registry.npmjs.org/path-to-regexp set size:undefined disposed:false
+586 http fetch GET 200 https://registry.npmjs.org/ipaddr.js 235ms (cache miss)
+587 silly packumentCache full:https://registry.npmjs.org/ipaddr.js set size:undefined disposed:false
+588 silly placeDep ROOT negotiator@1.0.0 OK for: accepts@2.0.0 want: ^1.0.0
+589 silly placeDep ROOT bytes@3.1.2 OK for: body-parser@2.2.2 want: ^3.1.2
+590 silly placeDep node_modules/body-parser iconv-lite@0.7.2 OK for: body-parser@2.2.2 want: ^0.7.0
+591 silly placeDep ROOT raw-body@3.0.2 OK for: body-parser@2.2.2 want: ^3.0.1
+592 silly fetch manifest unpipe@~1.0.0
+593 silly packumentCache full:https://registry.npmjs.org/unpipe cache-miss
+594 silly fetch manifest iconv-lite@~0.7.0
+595 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-hit
+596 http fetch GET 200 https://registry.npmjs.org/unpipe 38ms (cache miss)
+597 silly packumentCache full:https://registry.npmjs.org/unpipe set size:undefined disposed:false
+598 silly placeDep ROOT ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+599 silly placeDep ROOT asynckit@0.4.0 OK for: form-data@4.0.5 want: ^0.4.0
+600 silly placeDep ROOT combined-stream@1.0.8 OK for: form-data@4.0.5 want: ^1.0.8
+601 silly placeDep ROOT es-set-tostringtag@2.1.0 OK for: form-data@4.0.5 want: ^2.1.0
+602 silly placeDep ROOT hasown@2.0.2 OK for: form-data@4.0.5 want: ^2.0.2
+603 silly placeDep node_modules/form-data mime-types@2.1.35 OK for: form-data@4.0.5 want: ^2.1.12
+604 silly fetch manifest delayed-stream@~1.0.0
+605 silly packumentCache full:https://registry.npmjs.org/delayed-stream cache-miss
+606 silly fetch manifest es-errors@^1.3.0
+607 silly packumentCache full:https://registry.npmjs.org/es-errors cache-miss
+608 silly fetch manifest get-intrinsic@^1.2.6
+609 silly packumentCache full:https://registry.npmjs.org/get-intrinsic cache-miss
+610 http fetch GET 200 https://registry.npmjs.org/delayed-stream 56ms (cache miss)
+611 silly packumentCache full:https://registry.npmjs.org/delayed-stream set size:undefined disposed:false
+612 silly fetch manifest has-tostringtag@^1.0.2
+613 silly packumentCache full:https://registry.npmjs.org/has-tostringtag cache-miss
+614 http fetch GET 200 https://registry.npmjs.org/es-errors 61ms (cache miss)
+615 silly packumentCache full:https://registry.npmjs.org/es-errors set size:undefined disposed:false
+616 silly fetch manifest function-bind@^1.1.2
+617 silly packumentCache full:https://registry.npmjs.org/function-bind cache-miss
+618 http fetch GET 200 https://registry.npmjs.org/get-intrinsic 67ms (cache miss)
+619 silly packumentCache full:https://registry.npmjs.org/get-intrinsic set size:undefined disposed:false
+620 silly fetch manifest mime-db@1.52.0
+621 silly packumentCache full:https://registry.npmjs.org/mime-db cache-miss
+622 http cache https://registry.npmjs.org/mime-db 20ms (cache hit)
+623 silly packumentCache full:https://registry.npmjs.org/mime-db set size:164953 disposed:false
+624 http fetch GET 200 https://registry.npmjs.org/has-tostringtag 48ms (cache miss)
+625 silly packumentCache full:https://registry.npmjs.org/has-tostringtag set size:undefined disposed:false
+626 http fetch GET 200 https://registry.npmjs.org/function-bind 55ms (cache miss)
+627 silly packumentCache full:https://registry.npmjs.org/function-bind set size:undefined disposed:false
+628 silly placeDep ROOT delayed-stream@1.0.0 OK for: combined-stream@1.0.8 want: ~1.0.0
+629 silly placeDep ROOT es-errors@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.3.0
+630 silly placeDep ROOT get-intrinsic@1.3.0 OK for: es-set-tostringtag@2.1.0 want: ^1.2.6
+631 silly placeDep ROOT has-tostringtag@1.0.2 OK for: es-set-tostringtag@2.1.0 want: ^1.0.2
+632 silly fetch manifest gopd@^1.2.0
+633 silly packumentCache full:https://registry.npmjs.org/gopd cache-miss
+634 silly fetch manifest get-proto@^1.0.1
+635 silly packumentCache full:https://registry.npmjs.org/get-proto cache-miss
+636 silly fetch manifest has-symbols@^1.1.0
+637 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+638 http fetch GET 200 https://registry.npmjs.org/get-proto 58ms (cache miss)
+639 silly packumentCache full:https://registry.npmjs.org/get-proto set size:undefined disposed:false
+640 silly fetch manifest es-object-atoms@^1.1.1
+641 silly packumentCache full:https://registry.npmjs.org/es-object-atoms cache-miss
+642 http fetch GET 200 https://registry.npmjs.org/has-symbols 66ms (cache miss)
+643 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:undefined disposed:false
+644 silly fetch manifest math-intrinsics@^1.1.0
+645 silly packumentCache full:https://registry.npmjs.org/math-intrinsics cache-miss
+646 http fetch GET 200 https://registry.npmjs.org/gopd 79ms (cache miss)
+647 silly packumentCache full:https://registry.npmjs.org/gopd set size:undefined disposed:false
+648 silly fetch manifest es-define-property@^1.0.1
+649 silly packumentCache full:https://registry.npmjs.org/es-define-property cache-miss
+650 http fetch GET 200 https://registry.npmjs.org/es-object-atoms 33ms (cache miss)
+651 silly packumentCache full:https://registry.npmjs.org/es-object-atoms set size:undefined disposed:false
+652 silly fetch manifest call-bind-apply-helpers@^1.0.2
+653 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers cache-miss
+654 http fetch GET 200 https://registry.npmjs.org/math-intrinsics 49ms (cache miss)
+655 silly packumentCache full:https://registry.npmjs.org/math-intrinsics set size:undefined disposed:false
+656 silly fetch manifest has-symbols@^1.0.3
+657 silly packumentCache full:https://registry.npmjs.org/has-symbols cache-miss
+658 http fetch GET 200 https://registry.npmjs.org/es-define-property 46ms (cache miss)
+659 silly packumentCache full:https://registry.npmjs.org/es-define-property set size:undefined disposed:false
+660 http cache https://registry.npmjs.org/has-symbols 18ms (cache hit)
+661 silly packumentCache full:https://registry.npmjs.org/has-symbols set size:21550 disposed:false
+662 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers 47ms (cache miss)
+663 silly packumentCache full:https://registry.npmjs.org/call-bind-apply-helpers set size:undefined disposed:false
+664 silly placeDep ROOT call-bind-apply-helpers@1.0.2 OK for: get-intrinsic@1.3.0 want: ^1.0.2
+665 silly placeDep ROOT es-define-property@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+666 silly placeDep ROOT es-object-atoms@1.1.1 OK for: get-intrinsic@1.3.0 want: ^1.1.1
+667 silly placeDep ROOT function-bind@1.1.2 OK for: get-intrinsic@1.3.0 want: ^1.1.2
+668 silly placeDep ROOT get-proto@1.0.1 OK for: get-intrinsic@1.3.0 want: ^1.0.1
+669 silly placeDep ROOT gopd@1.2.0 OK for: get-intrinsic@1.3.0 want: ^1.2.0
+670 silly placeDep ROOT has-symbols@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+671 silly placeDep ROOT math-intrinsics@1.1.0 OK for: get-intrinsic@1.3.0 want: ^1.1.0
+672 silly fetch manifest dunder-proto@^1.0.1
+673 silly packumentCache full:https://registry.npmjs.org/dunder-proto cache-miss
+674 http fetch GET 200 https://registry.npmjs.org/dunder-proto 55ms (cache miss)
+675 silly packumentCache full:https://registry.npmjs.org/dunder-proto set size:undefined disposed:false
+676 silly placeDep ROOT dunder-proto@1.0.1 OK for: get-proto@1.0.1 want: ^1.0.1
+677 silly placeDep node_modules/htmlparser2 entities@7.0.1 OK for: htmlparser2@10.1.0 want: ^7.0.1
+678 silly placeDep ROOT inherits@2.0.4 OK for: http-errors@2.0.1 want: ~2.0.4
+679 silly placeDep ROOT setprototypeof@1.2.0 OK for: http-errors@2.0.1 want: ~1.2.0
+680 silly placeDep ROOT toidentifier@1.0.1 OK for: http-errors@2.0.1 want: ~1.0.1
+681 silly placeDep ROOT safer-buffer@2.1.2 OK for: iconv-lite@0.6.3 want: >= 2.1.2 < 3.0.0
+682 silly placeDep ROOT @xmldom/xmldom@0.8.11 OK for: mammoth@1.11.0 want: ^0.8.6
+683 silly placeDep ROOT argparse@1.0.10 OK for: mammoth@1.11.0 want: ~1.0.3
+684 silly placeDep ROOT base64-js@1.5.1 OK for: mammoth@1.11.0 want: ^1.5.1
+685 silly placeDep ROOT bluebird@3.4.7 OK for: mammoth@1.11.0 want: ~3.4.0
+686 silly placeDep ROOT dingbat-to-unicode@1.0.1 OK for: mammoth@1.11.0 want: ^1.0.1
+687 silly placeDep ROOT jszip@3.10.1 OK for: mammoth@1.11.0 want: ^3.7.1
+688 silly placeDep ROOT lop@0.4.2 OK for: mammoth@1.11.0 want: ^0.4.2
+689 silly placeDep ROOT path-is-absolute@1.0.1 OK for: mammoth@1.11.0 want: ^1.0.0
+690 silly placeDep ROOT underscore@1.13.8 OK for: mammoth@1.11.0 want: ^1.13.1
+691 silly placeDep ROOT xmlbuilder@10.1.1 OK for: mammoth@1.11.0 want: ^10.0.0
+692 silly fetch manifest sprintf-js@~1.0.2
+693 silly packumentCache full:https://registry.npmjs.org/sprintf-js cache-miss
+694 silly fetch manifest lie@~3.3.0
+695 silly packumentCache full:https://registry.npmjs.org/lie cache-miss
+696 silly fetch manifest pako@~1.0.2
+697 silly packumentCache full:https://registry.npmjs.org/pako cache-miss
+698 http fetch GET 200 https://registry.npmjs.org/sprintf-js 63ms (cache miss)
+699 silly packumentCache full:https://registry.npmjs.org/sprintf-js set size:undefined disposed:false
+700 silly fetch manifest setimmediate@^1.0.5
+701 silly packumentCache full:https://registry.npmjs.org/setimmediate cache-miss
+702 http fetch GET 200 https://registry.npmjs.org/lie 72ms (cache miss)
+703 silly packumentCache full:https://registry.npmjs.org/lie set size:undefined disposed:false
+704 silly fetch manifest readable-stream@~2.3.6
+705 silly packumentCache full:https://registry.npmjs.org/readable-stream cache-miss
+706 http fetch GET 200 https://registry.npmjs.org/pako 85ms (cache miss)
+707 silly packumentCache full:https://registry.npmjs.org/pako set size:undefined disposed:false
+708 silly fetch manifest duck@^0.1.12
+709 silly packumentCache full:https://registry.npmjs.org/duck cache-miss
+710 http fetch GET 200 https://registry.npmjs.org/setimmediate 56ms (cache miss)
+711 silly packumentCache full:https://registry.npmjs.org/setimmediate set size:undefined disposed:false
+712 silly fetch manifest option@~0.2.1
+713 silly packumentCache full:https://registry.npmjs.org/option cache-miss
+714 http fetch GET 200 https://registry.npmjs.org/readable-stream 60ms (cache miss)
+715 silly packumentCache full:https://registry.npmjs.org/readable-stream set size:undefined disposed:false
+716 http fetch GET 200 https://registry.npmjs.org/duck 211ms (cache miss)
+717 silly packumentCache full:https://registry.npmjs.org/duck set size:undefined disposed:false
+718 http fetch GET 200 https://registry.npmjs.org/option 239ms (cache miss)
+719 silly packumentCache full:https://registry.npmjs.org/option set size:undefined disposed:false
+720 silly placeDep ROOT sprintf-js@1.0.3 OK for: argparse@1.0.10 want: ~1.0.2
+721 silly placeDep ROOT lie@3.3.0 OK for: jszip@3.10.1 want: ~3.3.0
+722 silly placeDep ROOT pako@1.0.11 OK for: jszip@3.10.1 want: ~1.0.2
+723 silly placeDep ROOT readable-stream@2.3.8 OK for: jszip@3.10.1 want: ~2.3.6
+724 silly placeDep ROOT setimmediate@1.0.5 OK for: jszip@3.10.1 want: ^1.0.5
+725 silly fetch manifest immediate@~3.0.5
+726 silly packumentCache full:https://registry.npmjs.org/immediate cache-miss
+727 silly fetch manifest isarray@~1.0.0
+728 silly packumentCache full:https://registry.npmjs.org/isarray cache-miss
+729 silly fetch manifest safe-buffer@~5.1.1
+730 silly packumentCache full:https://registry.npmjs.org/safe-buffer cache-miss
+731 http fetch GET 200 https://registry.npmjs.org/safe-buffer 57ms (cache miss)
+732 silly packumentCache full:https://registry.npmjs.org/safe-buffer set size:undefined disposed:false
+733 silly fetch manifest core-util-is@~1.0.0
+734 silly packumentCache full:https://registry.npmjs.org/core-util-is cache-miss
+735 http fetch GET 200 https://registry.npmjs.org/immediate 67ms (cache miss)
+736 silly packumentCache full:https://registry.npmjs.org/immediate set size:undefined disposed:false
+737 silly fetch manifest string_decoder@~1.1.1
+738 silly packumentCache full:https://registry.npmjs.org/string_decoder cache-miss
+739 http fetch GET 200 https://registry.npmjs.org/isarray 76ms (cache miss)
+740 silly packumentCache full:https://registry.npmjs.org/isarray set size:undefined disposed:false
+741 silly fetch manifest util-deprecate@~1.0.1
+742 silly packumentCache full:https://registry.npmjs.org/util-deprecate cache-miss
+743 http fetch GET 200 https://registry.npmjs.org/core-util-is 69ms (cache miss)
+744 silly packumentCache full:https://registry.npmjs.org/core-util-is set size:undefined disposed:false
+745 silly fetch manifest process-nextick-args@~2.0.0
+746 silly packumentCache full:https://registry.npmjs.org/process-nextick-args cache-miss
+747 http fetch GET 200 https://registry.npmjs.org/util-deprecate 57ms (cache miss)
+748 silly packumentCache full:https://registry.npmjs.org/util-deprecate set size:undefined disposed:false
+749 http fetch GET 200 https://registry.npmjs.org/string_decoder 69ms (cache miss)
+750 silly packumentCache full:https://registry.npmjs.org/string_decoder set size:undefined disposed:false
+751 http fetch GET 200 https://registry.npmjs.org/process-nextick-args 43ms (cache miss)
+752 silly packumentCache full:https://registry.npmjs.org/process-nextick-args set size:undefined disposed:false
+753 silly placeDep ROOT immediate@3.0.6 OK for: lie@3.3.0 want: ~3.0.5
+754 silly placeDep ROOT duck@0.1.12 OK for: lop@0.4.2 want: ^0.1.12
+755 silly placeDep ROOT option@0.2.4 OK for: lop@0.4.2 want: ~0.2.1
+756 silly placeDep ROOT mime-db@1.54.0 OK for: mime-types@3.0.2 want: ^1.54.0
+757 silly placeDep ROOT append-field@1.0.0 OK for: multer@2.0.2 want: ^1.0.0
+758 silly placeDep ROOT busboy@1.6.0 OK for: multer@2.0.2 want: ^1.6.0
+759 silly placeDep ROOT concat-stream@2.0.0 OK for: multer@2.0.2 want: ^2.0.0
+760 silly placeDep ROOT mkdirp@0.5.6 OK for: multer@2.0.2 want: ^0.5.6
+761 silly placeDep ROOT object-assign@4.1.1 OK for: multer@2.0.2 want: ^4.1.1
+762 silly placeDep node_modules/multer type-is@1.6.18 OK for: multer@2.0.2 want: ^1.6.18
+763 silly placeDep ROOT xtend@4.0.2 OK for: multer@2.0.2 want: ^4.0.2
+764 silly fetch manifest streamsearch@^1.1.0
+765 silly packumentCache full:https://registry.npmjs.org/streamsearch cache-miss
+766 silly fetch manifest buffer-from@^1.0.0
+767 silly packumentCache full:https://registry.npmjs.org/buffer-from cache-miss
+768 silly fetch manifest readable-stream@^3.0.2
+769 silly packumentCache full:https://registry.npmjs.org/readable-stream cache-miss
+770 http cache https://registry.npmjs.org/readable-stream 21ms (cache hit)
+771 silly packumentCache full:https://registry.npmjs.org/readable-stream set size:261096 disposed:false
+772 silly fetch manifest typedarray@^0.0.6
+773 silly packumentCache full:https://registry.npmjs.org/typedarray cache-miss
+774 http fetch GET 200 https://registry.npmjs.org/streamsearch 55ms (cache miss)
+775 silly packumentCache full:https://registry.npmjs.org/streamsearch set size:undefined disposed:false
+776 silly fetch manifest minimist@^1.2.6
+777 silly packumentCache full:https://registry.npmjs.org/minimist cache-miss
+778 http fetch GET 200 https://registry.npmjs.org/typedarray 38ms (cache miss)
+779 silly packumentCache full:https://registry.npmjs.org/typedarray set size:undefined disposed:false
+780 silly fetch manifest mime-types@~2.1.24
+781 silly packumentCache full:https://registry.npmjs.org/mime-types cache-hit
+782 silly fetch manifest media-typer@0.3.0
+783 silly packumentCache full:https://registry.npmjs.org/media-typer cache-miss
+784 http cache https://registry.npmjs.org/media-typer 18ms (cache hit)
+785 silly packumentCache full:https://registry.npmjs.org/media-typer set size:20873 disposed:false
+786 http fetch GET 200 https://registry.npmjs.org/minimist 52ms (cache miss)
+787 silly packumentCache full:https://registry.npmjs.org/minimist set size:undefined disposed:false
+788 http fetch GET 200 https://registry.npmjs.org/buffer-from 259ms (cache miss)
+789 silly packumentCache full:https://registry.npmjs.org/buffer-from set size:undefined disposed:false
+790 silly placeDep ROOT streamsearch@1.1.0 OK for: busboy@1.6.0 want: ^1.1.0
+791 silly placeDep ROOT buffer-from@1.1.2 OK for: concat-stream@2.0.0 want: ^1.0.0
+792 silly placeDep node_modules/concat-stream readable-stream@3.6.2 OK for: concat-stream@2.0.0 want: ^3.0.2
+793 silly placeDep ROOT typedarray@0.0.6 OK for: concat-stream@2.0.0 want: ^0.0.6
+794 silly fetch manifest string_decoder@^1.1.1
+795 silly packumentCache full:https://registry.npmjs.org/string_decoder cache-miss
+796 silly fetch manifest util-deprecate@^1.0.1
+797 silly packumentCache full:https://registry.npmjs.org/util-deprecate cache-miss
+798 http cache https://registry.npmjs.org/string_decoder 12ms (cache hit)
+799 silly packumentCache full:https://registry.npmjs.org/string_decoder set size:28441 disposed:false
+800 http cache https://registry.npmjs.org/util-deprecate 14ms (cache hit)
+801 silly packumentCache full:https://registry.npmjs.org/util-deprecate set size:6674 disposed:false
+802 silly placeDep ROOT minimist@1.2.8 OK for: mkdirp@0.5.6 want: ^1.2.6
+803 silly placeDep ROOT ee-first@1.1.1 OK for: on-finished@2.4.1 want: 1.1.1
+804 silly placeDep ROOT wrappy@1.0.2 OK for: once@1.4.0 want: 1
+805 silly placeDep node_modules/parse5 entities@6.0.1 OK for: parse5@7.3.0 want: ^6.0.0
+806 silly placeDep ROOT node-ensure@0.0.0 OK for: pdf-parse@1.1.4 want: ^0.0.0
+807 silly placeDep ROOT @napi-rs/canvas@0.1.95 OK for: pdfjs-dist@5.4.624 want: ^0.1.88
+808 silly placeDep ROOT node-readable-to-web-readable-stream@0.4.2 OK for: pdfjs-dist@5.4.624 want: ^0.4.2
+809 silly fetch manifest @napi-rs/canvas-linux-x64-gnu@0.1.95
+810 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-gnu cache-miss
+811 silly fetch manifest @napi-rs/canvas-darwin-x64@0.1.95
+812 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-x64 cache-miss
+813 silly fetch manifest @napi-rs/canvas-win32-x64-msvc@0.1.95
+814 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-win32-x64-msvc cache-miss
+815 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-win32-x64-msvc 74ms (cache miss)
+816 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-win32-x64-msvc set size:undefined disposed:false
+817 silly fetch manifest @napi-rs/canvas-win32-arm64-msvc@0.1.95
+818 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-win32-arm64-msvc cache-miss
+819 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-gnu 90ms (cache miss)
+820 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-gnu set size:undefined disposed:false
+821 silly fetch manifest @napi-rs/canvas-linux-arm-gnueabihf@0.1.95
+822 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm-gnueabihf cache-miss
+823 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-x64 127ms (cache miss)
+824 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-x64 set size:undefined disposed:false
+825 silly fetch manifest @napi-rs/canvas-linux-x64-musl@0.1.95
+826 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-musl cache-miss
+827 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-win32-arm64-msvc 81ms (cache miss)
+828 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-win32-arm64-msvc set size:undefined disposed:false
+829 silly fetch manifest @napi-rs/canvas-linux-arm64-gnu@0.1.95
+830 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-gnu cache-miss
+831 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm-gnueabihf 80ms (cache miss)
+832 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm-gnueabihf set size:undefined disposed:false
+833 silly fetch manifest @napi-rs/canvas-linux-arm64-musl@0.1.95
+834 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-musl cache-miss
+835 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-musl 75ms (cache miss)
+836 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-x64-musl set size:undefined disposed:false
+837 silly fetch manifest @napi-rs/canvas-darwin-arm64@0.1.95
+838 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-arm64 cache-miss
+839 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-musl 72ms (cache miss)
+840 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-musl set size:undefined disposed:false
+841 silly fetch manifest @napi-rs/canvas-android-arm64@0.1.95
+842 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-android-arm64 cache-miss
+843 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-gnu 125ms (cache miss)
+844 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-arm64-gnu set size:undefined disposed:false
+845 silly fetch manifest @napi-rs/canvas-linux-riscv64-gnu@0.1.95
+846 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-riscv64-gnu cache-miss
+847 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-arm64 156ms (cache miss)
+848 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-darwin-arm64 set size:undefined disposed:false
+849 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-linux-riscv64-gnu 73ms (cache miss)
+850 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-linux-riscv64-gnu set size:undefined disposed:false
+851 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fcanvas-android-arm64 121ms (cache miss)
+852 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fcanvas-android-arm64 set size:undefined disposed:false
+853 silly placeDep ROOT @napi-rs/canvas-android-arm64@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+854 silly placeDep ROOT @napi-rs/canvas-darwin-arm64@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+855 silly placeDep ROOT @napi-rs/canvas-darwin-x64@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+856 silly placeDep ROOT @napi-rs/canvas-linux-arm-gnueabihf@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+857 silly placeDep ROOT @napi-rs/canvas-linux-arm64-gnu@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+858 silly placeDep ROOT @napi-rs/canvas-linux-arm64-musl@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+859 silly placeDep ROOT @napi-rs/canvas-linux-riscv64-gnu@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+860 silly placeDep ROOT @napi-rs/canvas-linux-x64-gnu@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+861 silly placeDep ROOT @napi-rs/canvas-linux-x64-musl@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+862 silly placeDep ROOT @napi-rs/canvas-win32-arm64-msvc@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+863 silly placeDep ROOT @napi-rs/canvas-win32-x64-msvc@0.1.95 OK for: @napi-rs/canvas@0.1.95 want: 0.1.95
+864 silly placeDep ROOT forwarded@0.2.0 OK for: proxy-addr@2.0.7 want: 0.2.0
+865 silly placeDep ROOT ipaddr.js@1.9.1 OK for: proxy-addr@2.0.7 want: 1.9.1
+866 silly placeDep ROOT side-channel@1.1.0 OK for: qs@6.15.0 want: ^1.1.0
+867 silly fetch manifest object-inspect@^1.13.3
+868 silly packumentCache full:https://registry.npmjs.org/object-inspect cache-miss
+869 silly fetch manifest side-channel-list@^1.0.0
+870 silly packumentCache full:https://registry.npmjs.org/side-channel-list cache-miss
+871 silly fetch manifest side-channel-map@^1.0.1
+872 silly packumentCache full:https://registry.npmjs.org/side-channel-map cache-miss
+873 http fetch GET 200 https://registry.npmjs.org/side-channel-map 67ms (cache miss)
+874 silly packumentCache full:https://registry.npmjs.org/side-channel-map set size:undefined disposed:false
+875 silly fetch manifest side-channel-weakmap@^1.0.2
+876 silly packumentCache full:https://registry.npmjs.org/side-channel-weakmap cache-miss
+877 http fetch GET 200 https://registry.npmjs.org/side-channel-list 74ms (cache miss)
+878 silly packumentCache full:https://registry.npmjs.org/side-channel-list set size:undefined disposed:false
+879 http fetch GET 200 https://registry.npmjs.org/object-inspect 82ms (cache miss)
+880 silly packumentCache full:https://registry.npmjs.org/object-inspect set size:undefined disposed:false
+881 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap 39ms (cache miss)
+882 silly packumentCache full:https://registry.npmjs.org/side-channel-weakmap set size:undefined disposed:false
+883 silly placeDep node_modules/raw-body iconv-lite@0.7.2 OK for: raw-body@3.0.2 want: ~0.7.0
+884 silly placeDep ROOT unpipe@1.0.0 OK for: raw-body@3.0.2 want: ~1.0.0
+885 silly placeDep ROOT core-util-is@1.0.3 OK for: readable-stream@2.3.8 want: ~1.0.0
+886 silly placeDep ROOT isarray@1.0.0 OK for: readable-stream@2.3.8 want: ~1.0.0
+887 silly placeDep ROOT process-nextick-args@2.0.1 OK for: readable-stream@2.3.8 want: ~2.0.0
+888 silly placeDep ROOT safe-buffer@5.1.2 OK for: readable-stream@2.3.8 want: ~5.1.1
+889 silly placeDep ROOT string_decoder@1.1.1 OK for: readable-stream@2.3.8 want: ~1.1.1
+890 silly placeDep ROOT util-deprecate@1.0.2 OK for: readable-stream@2.3.8 want: ~1.0.1
+891 silly placeDep ROOT is-promise@4.0.0 OK for: router@2.2.0 want: ^4.0.0
+892 silly placeDep ROOT path-to-regexp@8.3.0 OK for: router@2.2.0 want: ^8.0.0
+893 silly placeDep ROOT object-inspect@1.13.4 OK for: side-channel@1.1.0 want: ^1.13.3
+894 silly placeDep ROOT side-channel-list@1.0.0 OK for: side-channel@1.1.0 want: ^1.0.0
+895 silly placeDep ROOT side-channel-map@1.0.1 OK for: side-channel@1.1.0 want: ^1.0.1
+896 silly placeDep ROOT side-channel-weakmap@1.0.2 OK for: side-channel@1.1.0 want: ^1.0.2
+897 silly fetch manifest call-bound@^1.0.2
+898 silly packumentCache full:https://registry.npmjs.org/call-bound cache-miss
+899 silly fetch manifest call-bound@^1.0.2
+900 silly packumentCache full:https://registry.npmjs.org/call-bound cache-miss
+901 http fetch GET 200 https://registry.npmjs.org/call-bound 49ms (cache miss)
+902 silly packumentCache full:https://registry.npmjs.org/call-bound set size:undefined disposed:false
+903 http fetch GET 200 https://registry.npmjs.org/call-bound 52ms (cache miss)
+904 silly packumentCache full:https://registry.npmjs.org/call-bound set size:undefined disposed:false
+905 silly placeDep ROOT call-bound@1.0.4 OK for: side-channel-map@1.0.1 want: ^1.0.2
+906 silly placeDep node_modules/socket.io accepts@1.3.8 OK for: socket.io@4.8.3 want: ~1.3.4
+907 silly placeDep ROOT base64id@2.0.0 OK for: socket.io@4.8.3 want: ~2.0.0
+908 silly placeDep ROOT cors@2.8.6 OK for: socket.io@4.8.3 want: ~2.8.5
+909 silly placeDep ROOT engine.io@6.6.5 OK for: socket.io@4.8.3 want: ~6.6.0
+910 silly placeDep ROOT socket.io-adapter@2.5.6 OK for: socket.io@4.8.3 want: ~2.5.2
+911 silly placeDep ROOT socket.io-parser@4.2.5 OK for: socket.io@4.8.3 want: ~4.2.4
+912 silly fetch manifest mime-types@~2.1.34
+913 silly packumentCache full:https://registry.npmjs.org/mime-types cache-hit
+914 silly fetch manifest negotiator@0.6.3
+915 silly packumentCache full:https://registry.npmjs.org/negotiator cache-miss
+916 silly fetch manifest @types/cors@^2.8.12
+917 silly packumentCache full:https://registry.npmjs.org/@types%2fcors cache-miss
+918 silly fetch manifest @types/node@>=10.0.0
+919 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+920 http cache https://registry.npmjs.org/negotiator 27ms (cache hit)
+921 silly packumentCache full:https://registry.npmjs.org/negotiator set size:48046 disposed:false
+922 silly fetch manifest engine.io-parser@~5.2.1
+923 silly packumentCache full:https://registry.npmjs.org/engine.io-parser cache-miss
+924 http fetch GET 200 https://registry.npmjs.org/@types%2fcors 113ms (cache miss)
+925 silly packumentCache full:https://registry.npmjs.org/@types%2fcors set size:undefined disposed:false
+926 silly fetch manifest ws@~8.18.3
+927 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+928 http fetch GET 200 https://registry.npmjs.org/engine.io-parser 96ms (cache miss)
+929 silly packumentCache full:https://registry.npmjs.org/engine.io-parser set size:undefined disposed:false
+930 silly fetch manifest ws@~8.18.3
+931 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+932 http cache https://registry.npmjs.org/ws 34ms (cache hit)
+933 silly packumentCache full:https://registry.npmjs.org/ws set size:413307 disposed:false
+934 silly fetch manifest @socket.io/component-emitter@~3.1.0
+935 silly packumentCache full:https://registry.npmjs.org/@socket.io%2fcomponent-emitter cache-miss
+936 http cache https://registry.npmjs.org/ws 68ms (cache hit)
+937 silly packumentCache full:https://registry.npmjs.org/ws set size:413307 disposed:false
+938 silly packumentCache full:https://registry.npmjs.org/ws dispose
+939 http fetch GET 200 https://registry.npmjs.org/@socket.io%2fcomponent-emitter 67ms (cache miss)
+940 silly packumentCache full:https://registry.npmjs.org/@socket.io%2fcomponent-emitter set size:undefined disposed:false
+941 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 608ms (cache miss)
+942 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+943 silly placeDep ROOT @types/cors@2.8.19 OK for: engine.io@6.6.5 want: ^2.8.12
+944 silly placeDep ROOT @types/node@25.3.0 OK for: engine.io@6.6.5 want: >=10.0.0
+945 silly placeDep node_modules/engine.io accepts@1.3.8 OK for: engine.io@6.6.5 want: ~1.3.4
+946 silly placeDep ROOT engine.io-parser@5.2.3 OK for: engine.io@6.6.5 want: ~5.2.1
+947 silly placeDep ROOT ws@8.18.3 OK for: engine.io@6.6.5 want: ~8.18.3
+948 silly fetch manifest @types/node@*
+949 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+950 silly fetch manifest undici-types@~7.18.0
+951 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+952 http cache https://registry.npmjs.org/@types%2fnode 125ms (cache hit)
+953 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10864169 disposed:false
+954 http fetch GET 200 https://registry.npmjs.org/undici-types 826ms (cache miss)
+955 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+956 silly placeDep ROOT undici-types@7.18.2 OK for: @types/node@25.3.0 want: ~7.18.0
+957 silly placeDep ROOT @socket.io/component-emitter@3.1.2 OK for: socket.io-parser@4.2.5 want: ~3.1.0
+958 silly placeDep ROOT media-typer@1.1.0 OK for: type-is@2.0.1 want: ^1.1.0
+959 silly placeDep ROOT @deno/shim-deno@0.18.2 OK for: yahoo-finance2@3.13.0 want: ~0.18.0
+960 silly placeDep ROOT fetch-mock-cache@2.3.1 OK for: yahoo-finance2@3.13.0 want: npm:fetch-mock-cache@^2.1.3
+961 silly placeDep ROOT json-schema@0.4.0 OK for: yahoo-finance2@3.13.0 want: ^0.4.0
+962 silly placeDep ROOT tough-cookie@5.1.2 OK for: yahoo-finance2@3.13.0 want: npm:tough-cookie@^5.1.1
+963 silly placeDep ROOT tough-cookie-file-store@2.0.3 OK for: yahoo-finance2@3.13.0 want: npm:tough-cookie-file-store@^2.0.3
+964 silly fetch manifest which@^4.0.0
+965 silly packumentCache full:https://registry.npmjs.org/which cache-miss
+966 silly fetch manifest @deno/shim-deno-test@^0.5.0
+967 silly packumentCache full:https://registry.npmjs.org/@deno%2fshim-deno-test cache-miss
+968 silly fetch manifest filenamify-url@2.1.2
+969 silly packumentCache full:https://registry.npmjs.org/filenamify-url cache-miss
+970 http fetch GET 200 https://registry.npmjs.org/which 42ms (cache miss)
+971 silly packumentCache full:https://registry.npmjs.org/which set size:undefined disposed:false
+972 silly fetch manifest tldts@^6.1.32
+973 silly packumentCache full:https://registry.npmjs.org/tldts cache-miss
+974 http fetch GET 200 https://registry.npmjs.org/tldts 151ms (cache miss)
+975 silly packumentCache full:https://registry.npmjs.org/tldts set size:undefined disposed:false
+976 silly fetch manifest tough-cookie@^4.0.0
+977 silly packumentCache full:https://registry.npmjs.org/tough-cookie cache-miss
+978 http fetch GET 200 https://registry.npmjs.org/filenamify-url 441ms (cache miss)
+979 silly packumentCache full:https://registry.npmjs.org/filenamify-url set size:undefined disposed:false
+980 http cache https://registry.npmjs.org/tough-cookie 40ms (cache hit)
+981 silly packumentCache full:https://registry.npmjs.org/tough-cookie set size:145095 disposed:false
+982 http fetch GET 200 https://registry.npmjs.org/@deno%2fshim-deno-test 646ms (cache miss)
+983 silly packumentCache full:https://registry.npmjs.org/@deno%2fshim-deno-test set size:undefined disposed:false
+984 silly placeDep ROOT @deno/shim-deno-test@0.5.0 OK for: @deno/shim-deno@0.18.2 want: ^0.5.0
+985 silly placeDep ROOT which@4.0.0 OK for: @deno/shim-deno@0.18.2 want: ^4.0.0
+986 silly fetch manifest isexe@^3.1.1
+987 silly packumentCache full:https://registry.npmjs.org/isexe cache-miss
+988 http fetch GET 200 https://registry.npmjs.org/isexe 46ms (cache miss)
+989 silly packumentCache full:https://registry.npmjs.org/isexe set size:undefined disposed:false
+990 silly placeDep ROOT filenamify-url@2.1.2 OK for: fetch-mock-cache@2.3.1 want: 2.1.2
+991 silly fetch manifest filenamify@^4.3.0
+992 silly packumentCache full:https://registry.npmjs.org/filenamify cache-miss
+993 silly fetch manifest humanize-url@^2.1.1
+994 silly packumentCache full:https://registry.npmjs.org/humanize-url cache-miss
+995 http fetch GET 200 https://registry.npmjs.org/filenamify 37ms (cache miss)
+996 silly packumentCache full:https://registry.npmjs.org/filenamify set size:undefined disposed:false
+997 http fetch GET 200 https://registry.npmjs.org/humanize-url 201ms (cache miss)
+998 silly packumentCache full:https://registry.npmjs.org/humanize-url set size:undefined disposed:false
+999 silly placeDep ROOT filenamify@4.3.0 OK for: filenamify-url@2.1.2 want: ^4.3.0
+1000 silly placeDep ROOT humanize-url@2.1.1 OK for: filenamify-url@2.1.2 want: ^2.1.1
+1001 silly fetch manifest strip-outer@^1.0.1
+1002 silly packumentCache full:https://registry.npmjs.org/strip-outer cache-miss
+1003 silly fetch manifest trim-repeated@^1.0.0
+1004 silly packumentCache full:https://registry.npmjs.org/trim-repeated cache-miss
+1005 silly fetch manifest filename-reserved-regex@^2.0.0
+1006 silly packumentCache full:https://registry.npmjs.org/filename-reserved-regex cache-miss
+1007 http fetch GET 200 https://registry.npmjs.org/strip-outer 47ms (cache miss)
+1008 silly packumentCache full:https://registry.npmjs.org/strip-outer set size:undefined disposed:false
+1009 silly fetch manifest normalize-url@^4.5.1
+1010 silly packumentCache full:https://registry.npmjs.org/normalize-url cache-miss
+1011 http fetch GET 200 https://registry.npmjs.org/filename-reserved-regex 52ms (cache miss)
+1012 silly packumentCache full:https://registry.npmjs.org/filename-reserved-regex set size:undefined disposed:false
+1013 http fetch GET 200 https://registry.npmjs.org/normalize-url 46ms (cache miss)
+1014 silly packumentCache full:https://registry.npmjs.org/normalize-url set size:undefined disposed:false
+1015 http fetch GET 200 https://registry.npmjs.org/trim-repeated 281ms (cache miss)
+1016 silly packumentCache full:https://registry.npmjs.org/trim-repeated set size:undefined disposed:false
+1017 silly placeDep ROOT filename-reserved-regex@2.0.0 OK for: filenamify@4.3.0 want: ^2.0.0
+1018 silly placeDep ROOT strip-outer@1.0.1 OK for: filenamify@4.3.0 want: ^1.0.1
+1019 silly placeDep ROOT trim-repeated@1.0.0 OK for: filenamify@4.3.0 want: ^1.0.0
+1020 silly fetch manifest escape-string-regexp@^1.0.2
+1021 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp cache-miss
+1022 silly fetch manifest escape-string-regexp@^1.0.2
+1023 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp cache-miss
+1024 http fetch GET 200 https://registry.npmjs.org/escape-string-regexp 48ms (cache miss)
+1025 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp set size:undefined disposed:false
+1026 http fetch GET 200 https://registry.npmjs.org/escape-string-regexp 52ms (cache miss)
+1027 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp set size:undefined disposed:false
+1028 silly placeDep ROOT normalize-url@4.5.1 OK for: humanize-url@2.1.1 want: ^4.5.1
+1029 silly placeDep ROOT escape-string-regexp@1.0.5 OK for: strip-outer@1.0.1 want: ^1.0.2
+1030 silly placeDep ROOT tldts@6.1.86 OK for: tough-cookie@5.1.2 want: ^6.1.32
+1031 silly fetch manifest tldts-core@^6.1.86
+1032 silly packumentCache full:https://registry.npmjs.org/tldts-core cache-miss
+1033 http fetch GET 200 https://registry.npmjs.org/tldts-core 155ms (cache miss)
+1034 silly packumentCache full:https://registry.npmjs.org/tldts-core set size:undefined disposed:false
+1035 silly placeDep ROOT tldts-core@6.1.86 OK for: tldts@6.1.86 want: ^6.1.86
+1036 silly placeDep node_modules/tough-cookie-file-store tough-cookie@4.1.4 OK for: tough-cookie-file-store@2.0.3 want: ^4.0.0
+1037 silly fetch manifest psl@^1.1.33
+1038 silly packumentCache full:https://registry.npmjs.org/psl cache-miss
+1039 silly fetch manifest punycode@^2.1.1
+1040 silly packumentCache full:https://registry.npmjs.org/punycode cache-miss
+1041 silly fetch manifest url-parse@^1.5.3
+1042 silly packumentCache full:https://registry.npmjs.org/url-parse cache-miss
+1043 http fetch GET 200 https://registry.npmjs.org/punycode 93ms (cache miss)
+1044 silly packumentCache full:https://registry.npmjs.org/punycode set size:undefined disposed:false
+1045 silly fetch manifest universalify@^0.2.0
+1046 silly packumentCache full:https://registry.npmjs.org/universalify cache-miss
+1047 http fetch GET 200 https://registry.npmjs.org/url-parse 101ms (cache miss)
+1048 silly packumentCache full:https://registry.npmjs.org/url-parse set size:undefined disposed:false
+1049 http fetch GET 200 https://registry.npmjs.org/psl 116ms (cache miss)
+1050 silly packumentCache full:https://registry.npmjs.org/psl set size:undefined disposed:false
+1051 http fetch GET 200 https://registry.npmjs.org/universalify 35ms (cache miss)
+1052 silly packumentCache full:https://registry.npmjs.org/universalify set size:undefined disposed:false
+1053 silly placeDep ROOT isexe@3.1.5 OK for: which@4.0.0 want: ^3.1.1
+1054 silly placeDep node_modules/engine.io mime-types@2.1.35 OK for: accepts@1.3.8 want: ~2.1.34
+1055 silly placeDep node_modules/engine.io negotiator@0.6.3 OK for: accepts@1.3.8 want: 0.6.3
+1056 silly placeDep node_modules/engine.io mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+1057 silly placeDep node_modules/form-data mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+1058 silly placeDep node_modules/multer media-typer@0.3.0 OK for: type-is@1.6.18 want: 0.3.0
+1059 silly placeDep node_modules/multer mime-types@2.1.35 OK for: type-is@1.6.18 want: ~2.1.24
+1060 silly placeDep node_modules/multer mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+1061 silly placeDep node_modules/socket.io mime-types@2.1.35 OK for: accepts@1.3.8 want: ~2.1.34
+1062 silly placeDep node_modules/socket.io negotiator@0.6.3 OK for: accepts@1.3.8 want: 0.6.3
+1063 silly placeDep node_modules/socket.io mime-db@1.52.0 OK for: mime-types@2.1.35 want: 1.52.0
+1064 silly placeDep ROOT psl@1.15.0 OK for: tough-cookie@4.1.4 want: ^1.1.33
+1065 silly placeDep ROOT punycode@2.3.1 OK for: tough-cookie@4.1.4 want: ^2.1.1
+1066 silly placeDep ROOT universalify@0.2.0 OK for: tough-cookie@4.1.4 want: ^0.2.0
+1067 silly placeDep ROOT url-parse@1.5.10 OK for: tough-cookie@4.1.4 want: ^1.5.3
+1068 silly fetch manifest punycode@^2.3.1
+1069 silly packumentCache full:https://registry.npmjs.org/punycode cache-miss
+1070 silly fetch manifest querystringify@^2.1.1
+1071 silly packumentCache full:https://registry.npmjs.org/querystringify cache-miss
+1072 silly fetch manifest requires-port@^1.0.0
+1073 silly packumentCache full:https://registry.npmjs.org/requires-port cache-miss
+1074 http cache https://registry.npmjs.org/punycode 22ms (cache hit)
+1075 silly packumentCache full:https://registry.npmjs.org/punycode set size:61302 disposed:false
+1076 http fetch GET 200 https://registry.npmjs.org/querystringify 47ms (cache miss)
+1077 silly packumentCache full:https://registry.npmjs.org/querystringify set size:undefined disposed:false
+1078 http fetch GET 200 https://registry.npmjs.org/requires-port 50ms (cache miss)
+1079 silly packumentCache full:https://registry.npmjs.org/requires-port set size:undefined disposed:false
+1080 silly placeDep ROOT querystringify@2.2.0 OK for: url-parse@1.5.10 want: ^2.1.1
+1081 silly placeDep ROOT requires-port@1.0.0 OK for: url-parse@1.5.10 want: ^1.0.0
+1082 silly reify moves {}
+1083 silly audit bulk request {
+1083 silly audit   axios: [ '1.13.5' ],
+1083 silly audit   cheerio: [ '1.2.0' ],
+1083 silly audit   dotenv: [ '17.3.1' ],
+1083 silly audit   express: [ '5.2.1' ],
+1083 silly audit   mammoth: [ '1.11.0' ],
+1083 silly audit   multer: [ '2.0.2' ],
+1083 silly audit   openai: [ '6.24.0' ],
+1083 silly audit   'pdf-parse': [ '1.1.4' ],
+1083 silly audit   'pdfjs-dist': [ '5.4.624' ],
+1083 silly audit   'socket.io': [ '4.8.3' ],
+1083 silly audit   'yahoo-finance2': [ '3.13.0' ],
+1083 silly audit   'follow-redirects': [ '1.15.11' ],
+1083 silly audit   'form-data': [ '4.0.5' ],
+1083 silly audit   'proxy-from-env': [ '1.1.0' ],
+1083 silly audit   'cheerio-select': [ '2.1.0' ],
+1083 silly audit   'dom-serializer': [ '2.0.0' ],
+1083 silly audit   domhandler: [ '5.0.3' ],
+1083 silly audit   domutils: [ '3.2.2' ],
+1083 silly audit   'encoding-sniffer': [ '0.2.1' ],
+1083 silly audit   htmlparser2: [ '10.1.0' ],
+1083 silly audit   parse5: [ '7.3.0' ],
+1083 silly audit   'parse5-htmlparser2-tree-adapter': [ '7.1.0' ],
+1083 silly audit   'parse5-parser-stream': [ '7.1.2' ],
+1083 silly audit   undici: [ '7.22.0' ],
+1083 silly audit   'whatwg-mimetype': [ '4.0.0' ],
+1083 silly audit   boolbase: [ '1.0.0' ],
+1083 silly audit   'css-select': [ '5.2.2' ],
+1083 silly audit   'css-what': [ '6.2.2' ],
+1083 silly audit   domelementtype: [ '2.3.0' ],
+1083 silly audit   'nth-check': [ '2.1.1' ],
+1083 silly audit   entities: [ '4.5.0', '7.0.1', '6.0.1' ],
+1083 silly audit   'iconv-lite': [ '0.6.3', '0.7.2' ],
+1083 silly audit   'whatwg-encoding': [ '3.1.1' ],
+1083 silly audit   accepts: [ '2.0.0', '1.3.8' ],
+1083 silly audit   'body-parser': [ '2.2.2' ],
+1083 silly audit   'content-disposition': [ '1.0.1' ],
+1083 silly audit   'content-type': [ '1.0.5' ],
+1083 silly audit   cookie: [ '0.7.2' ],
+1083 silly audit   'cookie-signature': [ '1.2.2' ],
+1083 silly audit   debug: [ '4.4.3' ],
+1083 silly audit   depd: [ '2.0.0' ],
+1083 silly audit   encodeurl: [ '2.0.0' ],
+1083 silly audit   'escape-html': [ '1.0.3' ],
+1083 silly audit   etag: [ '1.8.1' ],
+1083 silly audit   finalhandler: [ '2.1.1' ],
+1083 silly audit   fresh: [ '2.0.0' ],
+1083 silly audit   'http-errors': [ '2.0.1' ],
+1083 silly audit   'merge-descriptors': [ '2.0.0' ],
+1083 silly audit   'mime-types': [ '3.0.2', '2.1.35' ],
+1083 silly audit   'on-finished': [ '2.4.1' ],
+1083 silly audit   once: [ '1.4.0' ],
+1083 silly audit   parseurl: [ '1.3.3' ],
+1083 silly audit   'proxy-addr': [ '2.0.7' ],
+1083 silly audit   qs: [ '6.15.0' ],
+1083 silly audit   'range-parser': [ '1.2.1' ],
+1083 silly audit   router: [ '2.2.0' ],
+1083 silly audit   send: [ '1.2.1' ],
+1083 silly audit   'serve-static': [ '2.2.1' ],
+1083 silly audit   statuses: [ '2.0.2' ],
+1083 silly audit   'type-is': [ '2.0.1', '1.6.18' ],
+1083 silly audit   vary: [ '1.1.2' ],
+1083 silly audit   negotiator: [ '1.0.0', '0.6.3' ],
+1083 silly audit   bytes: [ '3.1.2' ],
+1083 silly audit   'raw-body': [ '3.0.2' ],
+1083 silly audit   ms: [ '2.1.3' ],
+1083 silly audit   asynckit: [ '0.4.0' ],
+1083 silly audit   'combined-stream': [ '1.0.8' ],
+1083 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+1083 silly audit   hasown: [ '2.0.2' ],
+1083 silly audit   'delayed-stream': [ '1.0.0' ],
+1083 silly audit   'es-errors': [ '1.3.0' ],
+1083 silly audit   'get-intrinsic': [ '1.3.0' ],
+1083 silly audit   'has-tostringtag': [ '1.0.2' ],
+1083 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+1083 silly audit   'es-define-property': [ '1.0.1' ],
+1083 silly audit   'es-object-atoms': [ '1.1.1' ],
+1083 silly audit   'function-bind': [ '1.1.2' ],
+1083 silly audit   'get-proto': [ '1.0.1' ],
+1083 silly audit   gopd: [ '1.2.0' ],
+1083 silly audit   'has-symbols': [ '1.1.0' ],
+1083 silly audit   'math-intrinsics': [ '1.1.0' ],
+1083 silly audit   'dunder-proto': [ '1.0.1' ],
+1083 silly audit   inherits: [ '2.0.4' ],
+1083 silly audit   setprototypeof: [ '1.2.0' ],
+1083 silly audit   toidentifier: [ '1.0.1' ],
+1083 silly audit   'safer-buffer': [ '2.1.2' ],
+1083 silly audit   '@xmldom/xmldom': [ '0.8.11' ],
+1083 silly audit   argparse: [ '1.0.10' ],
+1083 silly audit   'base64-js': [ '1.5.1' ],
+1083 silly audit   bluebird: [ '3.4.7' ],
+1083 silly audit   'dingbat-to-unicode': [ '1.0.1' ],
+1083 silly audit   jszip: [ '3.10.1' ],
+1083 silly audit   lop: [ '0.4.2' ],
+1083 silly audit   'path-is-absolute': [ '1.0.1' ],
+1083 silly audit   underscore: [ '1.13.8' ],
+1083 silly audit   xmlbuilder: [ '10.1.1' ],
+1083 silly audit   'sprintf-js': [ '1.0.3' ],
+1083 silly audit   lie: [ '3.3.0' ],
+1083 silly audit   pako: [ '1.0.11' ],
+1083 silly audit   'readable-stream': [ '2.3.8', '3.6.2' ],
+1083 silly audit   setimmediate: [ '1.0.5' ],
+1083 silly audit   immediate: [ '3.0.6' ],
+1083 silly audit   duck: [ '0.1.12' ],
+1083 silly audit   option: [ '0.2.4' ],
+1083 silly audit   'mime-db': [ '1.54.0', '1.52.0' ],
+1083 silly audit   'append-field': [ '1.0.0' ],
+1083 silly audit   busboy: [ '1.6.0' ],
+1083 silly audit   'concat-stream': [ '2.0.0' ],
+1083 silly audit   mkdirp: [ '0.5.6' ],
+1083 silly audit   'object-assign': [ '4.1.1' ],
+1083 silly audit   xtend: [ '4.0.2' ],
+1083 silly audit   streamsearch: [ '1.1.0' ],
+1083 silly audit   'buffer-from': [ '1.1.2' ],
+1083 silly audit   typedarray: [ '0.0.6' ],
+1083 silly audit   minimist: [ '1.2.8' ],
+1083 silly audit   'ee-first': [ '1.1.1' ],
+1083 silly audit   wrappy: [ '1.0.2' ],
+1083 silly audit   'node-ensure': [ '0.0.0' ],
+1083 silly audit   '@napi-rs/canvas': [ '0.1.95' ],
+1083 silly audit   'node-readable-to-web-readable-stream': [ '0.4.2' ],
+1083 silly audit   '@napi-rs/canvas-android-arm64': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-darwin-arm64': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-darwin-x64': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-arm-gnueabihf': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-arm64-gnu': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-arm64-musl': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-riscv64-gnu': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-x64-gnu': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-linux-x64-musl': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-win32-arm64-msvc': [ '0.1.95' ],
+1083 silly audit   '@napi-rs/canvas-win32-x64-msvc': [ '0.1.95' ],
+1083 silly audit   forwarded: [ '0.2.0' ],
+1083 silly audit   'ipaddr.js': [ '1.9.1' ],
+1083 silly audit   'side-channel': [ '1.1.0' ],
+1083 silly audit   unpipe: [ '1.0.0' ],
+1083 silly audit   'core-util-is': [ '1.0.3' ],
+1083 silly audit   isarray: [ '1.0.0' ],
+1083 silly audit   'process-nextick-args': [ '2.0.1' ],
+1083 silly audit   'safe-buffer': [ '5.1.2' ],
+1083 silly audit   string_decoder: [ '1.1.1' ],
+1083 silly audit   'util-deprecate': [ '1.0.2' ],
+1083 silly audit   'is-promise': [ '4.0.0' ],
+1083 silly audit   'path-to-regexp': [ '8.3.0' ],
+1083 silly audit   'object-inspect': [ '1.13.4' ],
+1083 silly audit   'side-channel-list': [ '1.0.0' ],
+1083 silly audit   'side-channel-map': [ '1.0.1' ],
+1083 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+1083 silly audit   'call-bound': [ '1.0.4' ],
+1083 silly audit   base64id: [ '2.0.0' ],
+1083 silly audit   cors: [ '2.8.6' ],
+1083 silly audit   'engine.io': [ '6.6.5' ],
+1083 silly audit   'socket.io-adapter': [ '2.5.6' ],
+1083 silly audit   'socket.io-parser': [ '4.2.5' ],
+1083 silly audit   '@types/cors': [ '2.8.19' ],
+1083 silly audit   '@types/node': [ '25.3.0' ],
+1083 silly audit   'engine.io-parser': [ '5.2.3' ],
+1083 silly audit   ws: [ '8.18.3' ],
+1083 silly audit   'undici-types': [ '7.18.2' ],
+1083 silly audit   '@socket.io/component-emitter': [ '3.1.2' ],
+1083 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+1083 silly audit   '@deno/shim-deno': [ '0.18.2' ],
+1083 silly audit   'fetch-mock-cache': [ '2.3.1' ],
+1083 silly audit   'json-schema': [ '0.4.0' ],
+1083 silly audit   'tough-cookie': [ '5.1.2', '4.1.4' ],
+1083 silly audit   'tough-cookie-file-store': [ '2.0.3' ],
+1083 silly audit   '@deno/shim-deno-test': [ '0.5.0' ],
+1083 silly audit   which: [ '4.0.0' ],
+1083 silly audit   'filenamify-url': [ '2.1.2' ],
+1083 silly audit   filenamify: [ '4.3.0' ],
+1083 silly audit   'humanize-url': [ '2.1.1' ],
+1083 silly audit   'filename-reserved-regex': [ '2.0.0' ],
+1083 silly audit   'strip-outer': [ '1.0.1' ],
+1083 silly audit   'trim-repeated': [ '1.0.0' ],
+1083 silly audit   'normalize-url': [ '4.5.1' ],
+1083 silly audit   'escape-string-regexp': [ '1.0.5' ],
+1083 silly audit   tldts: [ '6.1.86' ],
+1083 silly audit   'tldts-core': [ '6.1.86' ],
+1083 silly audit   isexe: [ '3.1.5' ],
+1083 silly audit   psl: [ '1.15.0' ],
+1083 silly audit   punycode: [ '2.3.1' ],
+1083 silly audit   universalify: [ '0.2.0' ],
+1083 silly audit   'url-parse': [ '1.5.10' ],
+1083 silly audit   querystringify: [ '2.2.0' ],
+1083 silly audit   'requires-port': [ '1.0.0' ]
+1083 silly audit }
+1084 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-x64-msvc
+1085 silly reify mark deleted [
+1085 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-x64-msvc'
+1085 silly reify ]
+1086 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-arm64-msvc
+1087 silly reify mark deleted [
+1087 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-arm64-msvc'
+1087 silly reify ]
+1088 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-musl
+1089 silly reify mark deleted [
+1089 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-musl'
+1089 silly reify ]
+1090 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-gnu
+1091 silly reify mark deleted [
+1091 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-gnu'
+1091 silly reify ]
+1092 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-riscv64-gnu
+1093 silly reify mark deleted [
+1093 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-riscv64-gnu'
+1093 silly reify ]
+1094 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm64-musl
+1095 silly reify mark deleted [
+1095 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm64-musl'
+1095 silly reify ]
+1096 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm-gnueabihf
+1097 silly reify mark deleted [
+1097 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm-gnueabihf'
+1097 silly reify ]
+1098 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-x64
+1099 silly reify mark deleted [ '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-x64' ]
+1100 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-arm64
+1101 silly reify mark deleted [
+1101 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-arm64'
+1101 silly reify ]
+1102 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-android-arm64
+1103 silly reify mark deleted [
+1103 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-android-arm64'
+1103 silly reify ]
+1104 http cache requires-port@https://registry.npmjs.org/requires-port/-/requires-port-1.0.0.tgz 0ms (cache hit)
+1105 http cache querystringify@https://registry.npmjs.org/querystringify/-/querystringify-2.2.0.tgz 0ms (cache hit)
+1106 http cache url-parse@https://registry.npmjs.org/url-parse/-/url-parse-1.5.10.tgz 0ms (cache hit)
+1107 http cache universalify@https://registry.npmjs.org/universalify/-/universalify-0.2.0.tgz 0ms (cache hit)
+1108 http cache punycode@https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz 0ms (cache hit)
+1109 http cache psl@https://registry.npmjs.org/psl/-/psl-1.15.0.tgz 0ms (cache hit)
+1110 http cache isexe@https://registry.npmjs.org/isexe/-/isexe-3.1.5.tgz 0ms (cache hit)
+1111 http cache tldts-core@https://registry.npmjs.org/tldts-core/-/tldts-core-6.1.86.tgz 0ms (cache hit)
+1112 http cache tldts@https://registry.npmjs.org/tldts/-/tldts-6.1.86.tgz 0ms (cache hit)
+1113 http cache escape-string-regexp@https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-1.0.5.tgz 0ms (cache hit)
+1114 http cache normalize-url@https://registry.npmjs.org/normalize-url/-/normalize-url-4.5.1.tgz 0ms (cache hit)
+1115 http cache trim-repeated@https://registry.npmjs.org/trim-repeated/-/trim-repeated-1.0.0.tgz 0ms (cache hit)
+1116 http cache strip-outer@https://registry.npmjs.org/strip-outer/-/strip-outer-1.0.1.tgz 0ms (cache hit)
+1117 http cache filename-reserved-regex@https://registry.npmjs.org/filename-reserved-regex/-/filename-reserved-regex-2.0.0.tgz 0ms (cache hit)
+1118 http cache humanize-url@https://registry.npmjs.org/humanize-url/-/humanize-url-2.1.1.tgz 0ms (cache hit)
+1119 http cache filenamify@https://registry.npmjs.org/filenamify/-/filenamify-4.3.0.tgz 0ms (cache hit)
+1120 http cache filenamify-url@https://registry.npmjs.org/filenamify-url/-/filenamify-url-2.1.2.tgz 0ms (cache hit)
+1121 http cache which@https://registry.npmjs.org/which/-/which-4.0.0.tgz 0ms (cache hit)
+1122 http cache @deno/shim-deno-test@https://registry.npmjs.org/@deno/shim-deno-test/-/shim-deno-test-0.5.0.tgz 0ms (cache hit)
+1123 http cache tough-cookie-file-store@https://registry.npmjs.org/tough-cookie-file-store/-/tough-cookie-file-store-2.0.3.tgz 0ms (cache hit)
+1124 http cache tough-cookie@https://registry.npmjs.org/tough-cookie/-/tough-cookie-5.1.2.tgz 0ms (cache hit)
+1125 http cache json-schema@https://registry.npmjs.org/json-schema/-/json-schema-0.4.0.tgz 0ms (cache hit)
+1126 http cache fetch-mock-cache@https://registry.npmjs.org/fetch-mock-cache/-/fetch-mock-cache-2.3.1.tgz 0ms (cache hit)
+1127 http cache @deno/shim-deno@https://registry.npmjs.org/@deno/shim-deno/-/shim-deno-0.18.2.tgz 0ms (cache hit)
+1128 http cache media-typer@https://registry.npmjs.org/media-typer/-/media-typer-1.1.0.tgz 0ms (cache hit)
+1129 http cache @socket.io/component-emitter@https://registry.npmjs.org/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz 0ms (cache hit)
+1130 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz 0ms (cache hit)
+1131 http cache ws@https://registry.npmjs.org/ws/-/ws-8.18.3.tgz 0ms (cache hit)
+1132 http cache engine.io-parser@https://registry.npmjs.org/engine.io-parser/-/engine.io-parser-5.2.3.tgz 0ms (cache hit)
+1133 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-25.3.0.tgz 0ms (cache hit)
+1134 http cache @types/cors@https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz 0ms (cache hit)
+1135 http cache socket.io-parser@https://registry.npmjs.org/socket.io-parser/-/socket.io-parser-4.2.5.tgz 0ms (cache hit)
+1136 http cache socket.io-adapter@https://registry.npmjs.org/socket.io-adapter/-/socket.io-adapter-2.5.6.tgz 0ms (cache hit)
+1137 http cache engine.io@https://registry.npmjs.org/engine.io/-/engine.io-6.6.5.tgz 0ms (cache hit)
+1138 http cache cors@https://registry.npmjs.org/cors/-/cors-2.8.6.tgz 0ms (cache hit)
+1139 http cache base64id@https://registry.npmjs.org/base64id/-/base64id-2.0.0.tgz 0ms (cache hit)
+1140 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+1141 http cache side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 0ms (cache hit)
+1142 http cache side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 0ms (cache hit)
+1143 http cache side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.0.tgz 0ms (cache hit)
+1144 http cache object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz 0ms (cache hit)
+1145 http cache path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.3.0.tgz 0ms (cache hit)
+1146 http cache is-promise@https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz 1ms (cache hit)
+1147 http cache util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 0ms (cache hit)
+1148 http cache string_decoder@https://registry.npmjs.org/string_decoder/-/string_decoder-1.1.1.tgz 0ms (cache hit)
+1149 http cache safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 0ms (cache hit)
+1150 http cache process-nextick-args@https://registry.npmjs.org/process-nextick-args/-/process-nextick-args-2.0.1.tgz 0ms (cache hit)
+1151 http cache isarray@https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz 0ms (cache hit)
+1152 http cache core-util-is@https://registry.npmjs.org/core-util-is/-/core-util-is-1.0.3.tgz 0ms (cache hit)
+1153 http cache unpipe@https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 0ms (cache hit)
+1154 http cache side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.0.tgz 0ms (cache hit)
+1155 http cache ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz 0ms (cache hit)
+1156 http cache forwarded@https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz 0ms (cache hit)
+1157 http cache @napi-rs/canvas-linux-arm64-gnu@https://registry.npmjs.org/@napi-rs/canvas-linux-arm64-gnu/-/canvas-linux-arm64-gnu-0.1.95.tgz 1ms (cache hit)
+1158 http cache node-readable-to-web-readable-stream@https://registry.npmjs.org/node-readable-to-web-readable-stream/-/node-readable-to-web-readable-stream-0.4.2.tgz 0ms (cache hit)
+1159 http cache @napi-rs/canvas@https://registry.npmjs.org/@napi-rs/canvas/-/canvas-0.1.95.tgz 0ms (cache hit)
+1160 http cache wrappy@https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 0ms (cache hit)
+1161 http cache node-ensure@https://registry.npmjs.org/node-ensure/-/node-ensure-0.0.0.tgz 0ms (cache hit)
+1162 http cache ee-first@https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 0ms (cache hit)
+1163 http cache minimist@https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 0ms (cache hit)
+1164 http cache typedarray@https://registry.npmjs.org/typedarray/-/typedarray-0.0.6.tgz 0ms (cache hit)
+1165 http cache buffer-from@https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz 1ms (cache hit)
+1166 http cache streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 0ms (cache hit)
+1167 http cache xtend@https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 0ms (cache hit)
+1168 http cache object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 0ms (cache hit)
+1169 http cache mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.6.tgz 0ms (cache hit)
+1170 http cache concat-stream@https://registry.npmjs.org/concat-stream/-/concat-stream-2.0.0.tgz 0ms (cache hit)
+1171 http cache busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 0ms (cache hit)
+1172 http cache append-field@https://registry.npmjs.org/append-field/-/append-field-1.0.0.tgz 0ms (cache hit)
+1173 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 0ms (cache hit)
+1174 http cache option@https://registry.npmjs.org/option/-/option-0.2.4.tgz 0ms (cache hit)
+1175 http cache duck@https://registry.npmjs.org/duck/-/duck-0.1.12.tgz 0ms (cache hit)
+1176 http cache immediate@https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz 0ms (cache hit)
+1177 http cache setimmediate@https://registry.npmjs.org/setimmediate/-/setimmediate-1.0.5.tgz 0ms (cache hit)
+1178 http cache readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.8.tgz 0ms (cache hit)
+1179 http cache pako@https://registry.npmjs.org/pako/-/pako-1.0.11.tgz 0ms (cache hit)
+1180 http cache lie@https://registry.npmjs.org/lie/-/lie-3.3.0.tgz 0ms (cache hit)
+1181 http cache sprintf-js@https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz 0ms (cache hit)
+1182 http cache xmlbuilder@https://registry.npmjs.org/xmlbuilder/-/xmlbuilder-10.1.1.tgz 0ms (cache hit)
+1183 http cache underscore@https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz 0ms (cache hit)
+1184 http cache jszip@https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz 0ms (cache hit)
+1185 http cache path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 0ms (cache hit)
+1186 http cache lop@https://registry.npmjs.org/lop/-/lop-0.4.2.tgz 0ms (cache hit)
+1187 http cache dingbat-to-unicode@https://registry.npmjs.org/dingbat-to-unicode/-/dingbat-to-unicode-1.0.1.tgz 0ms (cache hit)
+1188 http cache bluebird@https://registry.npmjs.org/bluebird/-/bluebird-3.4.7.tgz 0ms (cache hit)
+1189 http cache base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 0ms (cache hit)
+1190 http cache argparse@https://registry.npmjs.org/argparse/-/argparse-1.0.10.tgz 0ms (cache hit)
+1191 http cache safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 0ms (cache hit)
+1192 http cache @xmldom/xmldom@https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.8.11.tgz 0ms (cache hit)
+1193 http cache toidentifier@https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 0ms (cache hit)
+1194 http cache setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 0ms (cache hit)
+1195 http cache inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 0ms (cache hit)
+1196 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+1197 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+1198 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+1199 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+1200 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+1201 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+1202 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 0ms (cache hit)
+1203 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+1204 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+1205 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+1206 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+1207 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+1208 http cache delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 0ms (cache hit)
+1209 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 0ms (cache hit)
+1210 http cache es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 0ms (cache hit)
+1211 http cache combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 0ms (cache hit)
+1212 http cache asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 0ms (cache hit)
+1213 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+1214 http cache raw-body@https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz 0ms (cache hit)
+1215 http cache bytes@https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 0ms (cache hit)
+1216 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz 0ms (cache hit)
+1217 http cache vary@https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 0ms (cache hit)
+1218 http cache type-is@https://registry.npmjs.org/type-is/-/type-is-2.0.1.tgz 0ms (cache hit)
+1219 http cache serve-static@https://registry.npmjs.org/serve-static/-/serve-static-2.2.1.tgz 0ms (cache hit)
+1220 http cache send@https://registry.npmjs.org/send/-/send-1.2.1.tgz 0ms (cache hit)
+1221 http cache router@https://registry.npmjs.org/router/-/router-2.2.0.tgz 0ms (cache hit)
+1222 http cache range-parser@https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz 0ms (cache hit)
+1223 http cache qs@https://registry.npmjs.org/qs/-/qs-6.15.0.tgz 0ms (cache hit)
+1224 http cache proxy-addr@https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz 0ms (cache hit)
+1225 http cache parseurl@https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 0ms (cache hit)
+1226 http cache once@https://registry.npmjs.org/once/-/once-1.4.0.tgz 0ms (cache hit)
+1227 http cache on-finished@https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 0ms (cache hit)
+1228 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz 0ms (cache hit)
+1229 http cache merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz 0ms (cache hit)
+1230 http cache http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz 0ms (cache hit)
+1231 http cache fresh@https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz 0ms (cache hit)
+1232 http cache finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz 0ms (cache hit)
+1233 http cache etag@https://registry.npmjs.org/etag/-/etag-1.8.1.tgz 0ms (cache hit)
+1234 http cache escape-html@https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 0ms (cache hit)
+1235 http cache encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.0.tgz 0ms (cache hit)
+1236 http cache depd@https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 0ms (cache hit)
+1237 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+1238 http cache cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz 0ms (cache hit)
+1239 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz 0ms (cache hit)
+1240 http cache content-type@https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 0ms (cache hit)
+1241 http cache content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-1.0.1.tgz 0ms (cache hit)
+1242 http cache body-parser@https://registry.npmjs.org/body-parser/-/body-parser-2.2.2.tgz 0ms (cache hit)
+1243 http cache accepts@https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz 0ms (cache hit)
+1244 http cache whatwg-encoding@https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz 0ms (cache hit)
+1245 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 0ms (cache hit)
+1246 http cache entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 0ms (cache hit)
+1247 http cache nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 0ms (cache hit)
+1248 http cache domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 0ms (cache hit)
+1249 http cache css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 0ms (cache hit)
+1250 http cache css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 0ms (cache hit)
+1251 http cache boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 0ms (cache hit)
+1252 http cache whatwg-mimetype@https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz 0ms (cache hit)
+1253 http cache undici@https://registry.npmjs.org/undici/-/undici-7.22.0.tgz 0ms (cache hit)
+1254 http cache parse5-parser-stream@https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz 0ms (cache hit)
+1255 http cache parse5-htmlparser2-tree-adapter@https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz 0ms (cache hit)
+1256 http cache parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 0ms (cache hit)
+1257 http cache htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 0ms (cache hit)
+1258 http cache encoding-sniffer@https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz 0ms (cache hit)
+1259 http cache domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 0ms (cache hit)
+1260 http cache domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 0ms (cache hit)
+1261 http cache dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 0ms (cache hit)
+1262 http cache cheerio-select@https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz 0ms (cache hit)
+1263 http cache proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 0ms (cache hit)
+1264 http cache form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 0ms (cache hit)
+1265 http cache follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 0ms (cache hit)
+1266 http cache yahoo-finance2@https://registry.npmjs.org/yahoo-finance2/-/yahoo-finance2-3.13.0.tgz 0ms (cache hit)
+1267 http cache socket.io@https://registry.npmjs.org/socket.io/-/socket.io-4.8.3.tgz 0ms (cache hit)
+1268 http cache pdfjs-dist@https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-5.4.624.tgz 0ms (cache hit)
+1269 http cache pdf-parse@https://registry.npmjs.org/pdf-parse/-/pdf-parse-1.1.4.tgz 0ms (cache hit)
+1270 http cache openai@https://registry.npmjs.org/openai/-/openai-6.24.0.tgz 0ms (cache hit)
+1271 http cache multer@https://registry.npmjs.org/multer/-/multer-2.0.2.tgz 0ms (cache hit)
+1272 http cache mammoth@https://registry.npmjs.org/mammoth/-/mammoth-1.11.0.tgz 0ms (cache hit)
+1273 http cache express@https://registry.npmjs.org/express/-/express-5.2.1.tgz 0ms (cache hit)
+1274 http cache dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz 0ms (cache hit)
+1275 http cache cheerio@https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz 0ms (cache hit)
+1276 http cache axios@https://registry.npmjs.org/axios/-/axios-1.13.5.tgz 0ms (cache hit)
+1277 http cache tough-cookie@https://registry.npmjs.org/tough-cookie/-/tough-cookie-4.1.4.tgz 0ms (cache hit)
+1278 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+1279 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 0ms (cache hit)
+1280 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+1281 http cache accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 0ms (cache hit)
+1282 http cache readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz 0ms (cache hit)
+1283 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 0ms (cache hit)
+1284 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 0ms (cache hit)
+1285 http cache entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 0ms (cache hit)
+1286 http cache entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 0ms (cache hit)
+1287 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+1288 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+1289 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+1290 http cache negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 0ms (cache hit)
+1291 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+1292 http cache accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 0ms (cache hit)
+1293 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+1294 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+1295 http cache media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 0ms (cache hit)
+1296 http cache type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 0ms (cache hit)
+1297 http cache statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz 0ms (cache hit)
+1298 silly tarball no local data for requires-port@https://registry.npmjs.org/requires-port/-/requires-port-1.0.0.tgz. Extracting by manifest.
+1299 silly tarball no local data for querystringify@https://registry.npmjs.org/querystringify/-/querystringify-2.2.0.tgz. Extracting by manifest.
+1300 silly tarball no local data for url-parse@https://registry.npmjs.org/url-parse/-/url-parse-1.5.10.tgz. Extracting by manifest.
+1301 silly tarball no local data for universalify@https://registry.npmjs.org/universalify/-/universalify-0.2.0.tgz. Extracting by manifest.
+1302 silly tarball no local data for punycode@https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz. Extracting by manifest.
+1303 silly tarball no local data for psl@https://registry.npmjs.org/psl/-/psl-1.15.0.tgz. Extracting by manifest.
+1304 silly tarball no local data for isexe@https://registry.npmjs.org/isexe/-/isexe-3.1.5.tgz. Extracting by manifest.
+1305 silly tarball no local data for tldts-core@https://registry.npmjs.org/tldts-core/-/tldts-core-6.1.86.tgz. Extracting by manifest.
+1306 silly tarball no local data for tldts@https://registry.npmjs.org/tldts/-/tldts-6.1.86.tgz. Extracting by manifest.
+1307 silly tarball no local data for escape-string-regexp@https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-1.0.5.tgz. Extracting by manifest.
+1308 silly tarball no local data for normalize-url@https://registry.npmjs.org/normalize-url/-/normalize-url-4.5.1.tgz. Extracting by manifest.
+1309 silly tarball no local data for trim-repeated@https://registry.npmjs.org/trim-repeated/-/trim-repeated-1.0.0.tgz. Extracting by manifest.
+1310 silly tarball no local data for strip-outer@https://registry.npmjs.org/strip-outer/-/strip-outer-1.0.1.tgz. Extracting by manifest.
+1311 silly tarball no local data for filename-reserved-regex@https://registry.npmjs.org/filename-reserved-regex/-/filename-reserved-regex-2.0.0.tgz. Extracting by manifest.
+1312 silly tarball no local data for humanize-url@https://registry.npmjs.org/humanize-url/-/humanize-url-2.1.1.tgz. Extracting by manifest.
+1313 silly tarball no local data for filenamify@https://registry.npmjs.org/filenamify/-/filenamify-4.3.0.tgz. Extracting by manifest.
+1314 silly tarball no local data for filenamify-url@https://registry.npmjs.org/filenamify-url/-/filenamify-url-2.1.2.tgz. Extracting by manifest.
+1315 silly tarball no local data for which@https://registry.npmjs.org/which/-/which-4.0.0.tgz. Extracting by manifest.
+1316 silly tarball no local data for @deno/shim-deno-test@https://registry.npmjs.org/@deno/shim-deno-test/-/shim-deno-test-0.5.0.tgz. Extracting by manifest.
+1317 silly tarball no local data for tough-cookie-file-store@https://registry.npmjs.org/tough-cookie-file-store/-/tough-cookie-file-store-2.0.3.tgz. Extracting by manifest.
+1318 silly tarball no local data for tough-cookie@https://registry.npmjs.org/tough-cookie/-/tough-cookie-5.1.2.tgz. Extracting by manifest.
+1319 silly tarball no local data for json-schema@https://registry.npmjs.org/json-schema/-/json-schema-0.4.0.tgz. Extracting by manifest.
+1320 silly tarball no local data for fetch-mock-cache@https://registry.npmjs.org/fetch-mock-cache/-/fetch-mock-cache-2.3.1.tgz. Extracting by manifest.
+1321 silly tarball no local data for @deno/shim-deno@https://registry.npmjs.org/@deno/shim-deno/-/shim-deno-0.18.2.tgz. Extracting by manifest.
+1322 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-1.1.0.tgz. Extracting by manifest.
+1323 silly tarball no local data for @socket.io/component-emitter@https://registry.npmjs.org/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz. Extracting by manifest.
+1324 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz. Extracting by manifest.
+1325 silly tarball no local data for ws@https://registry.npmjs.org/ws/-/ws-8.18.3.tgz. Extracting by manifest.
+1326 silly tarball no local data for engine.io-parser@https://registry.npmjs.org/engine.io-parser/-/engine.io-parser-5.2.3.tgz. Extracting by manifest.
+1327 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.3.0.tgz. Extracting by manifest.
+1328 silly tarball no local data for @types/cors@https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz. Extracting by manifest.
+1329 silly tarball no local data for socket.io-parser@https://registry.npmjs.org/socket.io-parser/-/socket.io-parser-4.2.5.tgz. Extracting by manifest.
+1330 silly tarball no local data for socket.io-adapter@https://registry.npmjs.org/socket.io-adapter/-/socket.io-adapter-2.5.6.tgz. Extracting by manifest.
+1331 silly tarball no local data for engine.io@https://registry.npmjs.org/engine.io/-/engine.io-6.6.5.tgz. Extracting by manifest.
+1332 silly tarball no local data for cors@https://registry.npmjs.org/cors/-/cors-2.8.6.tgz. Extracting by manifest.
+1333 silly tarball no local data for base64id@https://registry.npmjs.org/base64id/-/base64id-2.0.0.tgz. Extracting by manifest.
+1334 silly tarball no local data for call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz. Extracting by manifest.
+1335 silly tarball no local data for side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz. Extracting by manifest.
+1336 silly tarball no local data for side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz. Extracting by manifest.
+1337 silly tarball no local data for side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.0.tgz. Extracting by manifest.
+1338 silly tarball no local data for object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz. Extracting by manifest.
+1339 silly tarball no local data for path-to-regexp@https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.3.0.tgz. Extracting by manifest.
+1340 silly tarball no local data for is-promise@https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz. Extracting by manifest.
+1341 silly tarball no local data for util-deprecate@https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz. Extracting by manifest.
+1342 silly tarball no local data for string_decoder@https://registry.npmjs.org/string_decoder/-/string_decoder-1.1.1.tgz. Extracting by manifest.
+1343 silly tarball no local data for safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz. Extracting by manifest.
+1344 silly tarball no local data for process-nextick-args@https://registry.npmjs.org/process-nextick-args/-/process-nextick-args-2.0.1.tgz. Extracting by manifest.
+1345 silly tarball no local data for isarray@https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz. Extracting by manifest.
+1346 silly tarball no local data for core-util-is@https://registry.npmjs.org/core-util-is/-/core-util-is-1.0.3.tgz. Extracting by manifest.
+1347 silly tarball no local data for unpipe@https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz. Extracting by manifest.
+1348 silly tarball no local data for side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.0.tgz. Extracting by manifest.
+1349 silly tarball no local data for ipaddr.js@https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz. Extracting by manifest.
+1350 silly tarball no local data for forwarded@https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz. Extracting by manifest.
+1351 silly tarball no local data for @napi-rs/canvas-linux-arm64-gnu@https://registry.npmjs.org/@napi-rs/canvas-linux-arm64-gnu/-/canvas-linux-arm64-gnu-0.1.95.tgz. Extracting by manifest.
+1352 silly tarball no local data for node-readable-to-web-readable-stream@https://registry.npmjs.org/node-readable-to-web-readable-stream/-/node-readable-to-web-readable-stream-0.4.2.tgz. Extracting by manifest.
+1353 silly tarball no local data for @napi-rs/canvas@https://registry.npmjs.org/@napi-rs/canvas/-/canvas-0.1.95.tgz. Extracting by manifest.
+1354 silly tarball no local data for wrappy@https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz. Extracting by manifest.
+1355 silly tarball no local data for node-ensure@https://registry.npmjs.org/node-ensure/-/node-ensure-0.0.0.tgz. Extracting by manifest.
+1356 silly tarball no local data for ee-first@https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz. Extracting by manifest.
+1357 silly tarball no local data for minimist@https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz. Extracting by manifest.
+1358 silly tarball no local data for typedarray@https://registry.npmjs.org/typedarray/-/typedarray-0.0.6.tgz. Extracting by manifest.
+1359 silly tarball no local data for buffer-from@https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz. Extracting by manifest.
+1360 silly tarball no local data for streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz. Extracting by manifest.
+1361 silly tarball no local data for xtend@https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz. Extracting by manifest.
+1362 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+1363 silly tarball no local data for mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.6.tgz. Extracting by manifest.
+1364 silly tarball no local data for concat-stream@https://registry.npmjs.org/concat-stream/-/concat-stream-2.0.0.tgz. Extracting by manifest.
+1365 silly tarball no local data for busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz. Extracting by manifest.
+1366 silly tarball no local data for append-field@https://registry.npmjs.org/append-field/-/append-field-1.0.0.tgz. Extracting by manifest.
+1367 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz. Extracting by manifest.
+1368 silly tarball no local data for option@https://registry.npmjs.org/option/-/option-0.2.4.tgz. Extracting by manifest.
+1369 silly tarball no local data for duck@https://registry.npmjs.org/duck/-/duck-0.1.12.tgz. Extracting by manifest.
+1370 silly tarball no local data for immediate@https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz. Extracting by manifest.
+1371 silly tarball no local data for setimmediate@https://registry.npmjs.org/setimmediate/-/setimmediate-1.0.5.tgz. Extracting by manifest.
+1372 silly tarball no local data for readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.8.tgz. Extracting by manifest.
+1373 silly tarball no local data for pako@https://registry.npmjs.org/pako/-/pako-1.0.11.tgz. Extracting by manifest.
+1374 silly tarball no local data for lie@https://registry.npmjs.org/lie/-/lie-3.3.0.tgz. Extracting by manifest.
+1375 silly tarball no local data for sprintf-js@https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz. Extracting by manifest.
+1376 silly tarball no local data for xmlbuilder@https://registry.npmjs.org/xmlbuilder/-/xmlbuilder-10.1.1.tgz. Extracting by manifest.
+1377 silly tarball no local data for underscore@https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz. Extracting by manifest.
+1378 silly tarball no local data for jszip@https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz. Extracting by manifest.
+1379 silly tarball no local data for path-is-absolute@https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz. Extracting by manifest.
+1380 silly tarball no local data for lop@https://registry.npmjs.org/lop/-/lop-0.4.2.tgz. Extracting by manifest.
+1381 silly tarball no local data for dingbat-to-unicode@https://registry.npmjs.org/dingbat-to-unicode/-/dingbat-to-unicode-1.0.1.tgz. Extracting by manifest.
+1382 silly tarball no local data for bluebird@https://registry.npmjs.org/bluebird/-/bluebird-3.4.7.tgz. Extracting by manifest.
+1383 silly tarball no local data for base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+1384 silly tarball no local data for argparse@https://registry.npmjs.org/argparse/-/argparse-1.0.10.tgz. Extracting by manifest.
+1385 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+1386 silly tarball no local data for @xmldom/xmldom@https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.8.11.tgz. Extracting by manifest.
+1387 silly tarball no local data for toidentifier@https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz. Extracting by manifest.
+1388 silly tarball no local data for setprototypeof@https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz. Extracting by manifest.
+1389 silly tarball no local data for inherits@https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz. Extracting by manifest.
+1390 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+1391 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+1392 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+1393 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+1394 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+1395 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+1396 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz. Extracting by manifest.
+1397 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+1398 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+1399 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+1400 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+1401 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+1402 silly tarball no local data for delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+1403 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz. Extracting by manifest.
+1404 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+1405 silly tarball no local data for combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+1406 silly tarball no local data for asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+1407 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+1408 silly tarball no local data for raw-body@https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz. Extracting by manifest.
+1409 silly tarball no local data for bytes@https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz. Extracting by manifest.
+1410 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz. Extracting by manifest.
+1411 silly tarball no local data for vary@https://registry.npmjs.org/vary/-/vary-1.1.2.tgz. Extracting by manifest.
+1412 silly tarball no local data for type-is@https://registry.npmjs.org/type-is/-/type-is-2.0.1.tgz. Extracting by manifest.
+1413 silly tarball no local data for serve-static@https://registry.npmjs.org/serve-static/-/serve-static-2.2.1.tgz. Extracting by manifest.
+1414 silly tarball no local data for send@https://registry.npmjs.org/send/-/send-1.2.1.tgz. Extracting by manifest.
+1415 silly tarball no local data for router@https://registry.npmjs.org/router/-/router-2.2.0.tgz. Extracting by manifest.
+1416 silly tarball no local data for range-parser@https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz. Extracting by manifest.
+1417 silly tarball no local data for qs@https://registry.npmjs.org/qs/-/qs-6.15.0.tgz. Extracting by manifest.
+1418 silly tarball no local data for proxy-addr@https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz. Extracting by manifest.
+1419 silly tarball no local data for parseurl@https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz. Extracting by manifest.
+1420 silly tarball no local data for once@https://registry.npmjs.org/once/-/once-1.4.0.tgz. Extracting by manifest.
+1421 silly tarball no local data for on-finished@https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz. Extracting by manifest.
+1422 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz. Extracting by manifest.
+1423 silly tarball no local data for merge-descriptors@https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz. Extracting by manifest.
+1424 silly tarball no local data for http-errors@https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz. Extracting by manifest.
+1425 silly tarball no local data for fresh@https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz. Extracting by manifest.
+1426 silly tarball no local data for finalhandler@https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz. Extracting by manifest.
+1427 silly tarball no local data for etag@https://registry.npmjs.org/etag/-/etag-1.8.1.tgz. Extracting by manifest.
+1428 silly tarball no local data for escape-html@https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz. Extracting by manifest.
+1429 silly tarball no local data for encodeurl@https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.0.tgz. Extracting by manifest.
+1430 silly tarball no local data for depd@https://registry.npmjs.org/depd/-/depd-2.0.0.tgz. Extracting by manifest.
+1431 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+1432 silly tarball no local data for cookie-signature@https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz. Extracting by manifest.
+1433 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz. Extracting by manifest.
+1434 silly tarball no local data for content-type@https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz. Extracting by manifest.
+1435 silly tarball no local data for content-disposition@https://registry.npmjs.org/content-disposition/-/content-disposition-1.0.1.tgz. Extracting by manifest.
+1436 silly tarball no local data for body-parser@https://registry.npmjs.org/body-parser/-/body-parser-2.2.2.tgz. Extracting by manifest.
+1437 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz. Extracting by manifest.
+1438 silly tarball no local data for whatwg-encoding@https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz. Extracting by manifest.
+1439 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz. Extracting by manifest.
+1440 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz. Extracting by manifest.
+1441 silly tarball no local data for nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz. Extracting by manifest.
+1442 silly tarball no local data for domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz. Extracting by manifest.
+1443 silly tarball no local data for css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz. Extracting by manifest.
+1444 silly tarball no local data for css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz. Extracting by manifest.
+1445 silly tarball no local data for boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz. Extracting by manifest.
+1446 silly tarball no local data for whatwg-mimetype@https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz. Extracting by manifest.
+1447 silly tarball no local data for undici@https://registry.npmjs.org/undici/-/undici-7.22.0.tgz. Extracting by manifest.
+1448 silly tarball no local data for parse5-parser-stream@https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz. Extracting by manifest.
+1449 silly tarball no local data for parse5-htmlparser2-tree-adapter@https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz. Extracting by manifest.
+1450 silly tarball no local data for parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz. Extracting by manifest.
+1451 silly tarball no local data for htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz. Extracting by manifest.
+1452 silly tarball no local data for encoding-sniffer@https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz. Extracting by manifest.
+1453 silly tarball no local data for domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz. Extracting by manifest.
+1454 silly tarball no local data for domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz. Extracting by manifest.
+1455 silly tarball no local data for dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz. Extracting by manifest.
+1456 silly tarball no local data for cheerio-select@https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz. Extracting by manifest.
+1457 silly tarball no local data for proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz. Extracting by manifest.
+1458 silly tarball no local data for form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz. Extracting by manifest.
+1459 silly tarball no local data for follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz. Extracting by manifest.
+1460 silly tarball no local data for yahoo-finance2@https://registry.npmjs.org/yahoo-finance2/-/yahoo-finance2-3.13.0.tgz. Extracting by manifest.
+1461 silly tarball no local data for socket.io@https://registry.npmjs.org/socket.io/-/socket.io-4.8.3.tgz. Extracting by manifest.
+1462 silly tarball no local data for pdfjs-dist@https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-5.4.624.tgz. Extracting by manifest.
+1463 silly tarball no local data for pdf-parse@https://registry.npmjs.org/pdf-parse/-/pdf-parse-1.1.4.tgz. Extracting by manifest.
+1464 silly tarball no local data for openai@https://registry.npmjs.org/openai/-/openai-6.24.0.tgz. Extracting by manifest.
+1465 silly tarball no local data for multer@https://registry.npmjs.org/multer/-/multer-2.0.2.tgz. Extracting by manifest.
+1466 silly tarball no local data for mammoth@https://registry.npmjs.org/mammoth/-/mammoth-1.11.0.tgz. Extracting by manifest.
+1467 silly tarball no local data for express@https://registry.npmjs.org/express/-/express-5.2.1.tgz. Extracting by manifest.
+1468 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz. Extracting by manifest.
+1469 silly tarball no local data for cheerio@https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz. Extracting by manifest.
+1470 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.13.5.tgz. Extracting by manifest.
+1471 silly tarball no local data for tough-cookie@https://registry.npmjs.org/tough-cookie/-/tough-cookie-4.1.4.tgz. Extracting by manifest.
+1472 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+1473 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz. Extracting by manifest.
+1474 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+1475 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz. Extracting by manifest.
+1476 silly tarball no local data for readable-stream@https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz. Extracting by manifest.
+1477 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+1478 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+1479 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz. Extracting by manifest.
+1480 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz. Extracting by manifest.
+1481 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+1482 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+1483 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+1484 silly tarball no local data for negotiator@https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz. Extracting by manifest.
+1485 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+1486 silly tarball no local data for accepts@https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz. Extracting by manifest.
+1487 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+1488 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+1489 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz. Extracting by manifest.
+1490 silly tarball no local data for type-is@https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz. Extracting by manifest.
+1491 silly tarball no local data for statuses@https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz. Extracting by manifest.
+1492 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1345ms
+1493 silly audit report {}
+1494 http fetch GET 200 https://registry.npmjs.org/requires-port/-/requires-port-1.0.0.tgz 3196ms (cache miss)
+1495 http fetch GET 200 https://registry.npmjs.org/querystringify/-/querystringify-2.2.0.tgz 3195ms (cache miss)
+1496 http fetch GET 200 https://registry.npmjs.org/filenamify/-/filenamify-4.3.0.tgz 3358ms (cache miss)
+1497 http fetch GET 200 https://registry.npmjs.org/humanize-url/-/humanize-url-2.1.1.tgz 3368ms (cache miss)
+1498 http fetch GET 200 https://registry.npmjs.org/filenamify-url/-/filenamify-url-2.1.2.tgz 3828ms (cache miss)
+1499 http fetch GET 200 https://registry.npmjs.org/which/-/which-4.0.0.tgz 4139ms (cache miss)
+1500 http fetch GET 200 https://registry.npmjs.org/json-schema/-/json-schema-0.4.0.tgz 4146ms (cache miss)
+1501 http fetch GET 200 https://registry.npmjs.org/@deno/shim-deno-test/-/shim-deno-test-0.5.0.tgz 4375ms (cache miss)
+1502 http fetch GET 200 https://registry.npmjs.org/universalify/-/universalify-0.2.0.tgz 4414ms (cache miss)
+1503 http fetch GET 200 https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-1.0.5.tgz 4548ms (cache miss)
+1504 http fetch GET 200 https://registry.npmjs.org/trim-repeated/-/trim-repeated-1.0.0.tgz 4548ms (cache miss)
+1505 http fetch GET 200 https://registry.npmjs.org/tough-cookie-file-store/-/tough-cookie-file-store-2.0.3.tgz 4739ms (cache miss)
+1506 http fetch GET 200 https://registry.npmjs.org/isarray/-/isarray-1.0.0.tgz 4712ms (cache miss)
+1507 http fetch GET 200 https://registry.npmjs.org/string_decoder/-/string_decoder-1.1.1.tgz 4740ms (cache miss)
+1508 http fetch GET 200 https://registry.npmjs.org/strip-outer/-/strip-outer-1.0.1.tgz 4887ms (cache miss)
+1509 http fetch GET 200 https://registry.npmjs.org/filename-reserved-regex/-/filename-reserved-regex-2.0.0.tgz 4886ms (cache miss)
+1510 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 4851ms (cache miss)
+1511 http fetch GET 200 https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz 4827ms (cache miss)
+1512 http fetch GET 200 https://registry.npmjs.org/normalize-url/-/normalize-url-4.5.1.tgz 5052ms (cache miss)
+1513 http fetch GET 200 https://registry.npmjs.org/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz 5022ms (cache miss)
+1514 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-1.1.0.tgz 5025ms (cache miss)
+1515 http fetch GET 200 https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz 5018ms (cache miss)
+1516 http fetch GET 200 https://registry.npmjs.org/cors/-/cors-2.8.6.tgz 5013ms (cache miss)
+1517 http fetch GET 200 https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz 5003ms (cache miss)
+1518 http fetch GET 200 https://registry.npmjs.org/process-nextick-args/-/process-nextick-args-2.0.1.tgz 5005ms (cache miss)
+1519 http fetch GET 200 https://registry.npmjs.org/setimmediate/-/setimmediate-1.0.5.tgz 4954ms (cache miss)
+1520 http fetch GET 200 https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz 5161ms (cache miss)
+1521 http fetch GET 200 https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz 5087ms (cache miss)
+1522 http fetch GET 200 https://registry.npmjs.org/base64id/-/base64id-2.0.0.tgz 5106ms (cache miss)
+1523 http fetch GET 200 https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz 5083ms (cache miss)
+1524 http fetch GET 200 https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz 5063ms (cache miss)
+1525 http fetch GET 200 https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz 5059ms (cache miss)
+1526 http fetch GET 200 https://registry.npmjs.org/mkdirp/-/mkdirp-0.5.6.tgz 5056ms (cache miss)
+1527 http fetch GET 200 https://registry.npmjs.org/node-ensure/-/node-ensure-0.0.0.tgz 5072ms (cache miss)
+1528 http fetch GET 200 https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz 5025ms (cache miss)
+1529 http fetch GET 200 https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.3.0.tgz 5179ms (cache miss)
+1530 http fetch GET 200 https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz 5159ms (cache miss)
+1531 http fetch GET 200 https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz 5162ms (cache miss)
+1532 http fetch GET 200 https://registry.npmjs.org/option/-/option-0.2.4.tgz 5130ms (cache miss)
+1533 http fetch GET 200 https://registry.npmjs.org/concat-stream/-/concat-stream-2.0.0.tgz 5143ms (cache miss)
+1534 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 5102ms (cache miss)
+1535 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.1.tgz 5092ms (cache miss)
+1536 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 5087ms (cache miss)
+1537 http fetch GET 200 https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz 5117ms (cache miss)
+1538 http fetch GET 200 https://registry.npmjs.org/core-util-is/-/core-util-is-1.0.3.tgz 5242ms (cache miss)
+1539 http fetch GET 200 https://registry.npmjs.org/node-readable-to-web-readable-stream/-/node-readable-to-web-readable-stream-0.4.2.tgz 5228ms (cache miss)
+1540 http fetch GET 200 https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz 5220ms (cache miss)
+1541 http fetch GET 200 https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz 5226ms (cache miss)
+1542 http fetch GET 200 https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz 5191ms (cache miss)
+1543 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 5185ms (cache miss)
+1544 http fetch GET 200 https://registry.npmjs.org/@napi-rs/canvas/-/canvas-0.1.95.tgz 5295ms (cache miss)
+1545 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.1.2.tgz 5319ms (cache miss)
+1546 http fetch GET 200 https://registry.npmjs.org/typedarray/-/typedarray-0.0.6.tgz 5288ms (cache miss)
+1547 http fetch GET 200 https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 5286ms (cache miss)
+1548 http fetch GET 200 https://registry.npmjs.org/duck/-/duck-0.1.12.tgz 5271ms (cache miss)
+1549 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 5243ms (cache miss)
+1550 http fetch GET 200 https://registry.npmjs.org/append-field/-/append-field-1.0.0.tgz 5295ms (cache miss)
+1551 http fetch GET 200 https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz 5257ms (cache miss)
+1552 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 5225ms (cache miss)
+1553 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz 5217ms (cache miss)
+1554 http fetch GET 200 https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz 5209ms (cache miss)
+1555 http fetch GET 200 https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz 5205ms (cache miss)
+1556 http fetch GET 200 https://registry.npmjs.org/once/-/once-1.4.0.tgz 5205ms (cache miss)
+1557 http fetch GET 200 https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.7.tgz 5216ms (cache miss)
+1558 http fetch GET 200 https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz 5211ms (cache miss)
+1559 http fetch GET 200 https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 5407ms (cache miss)
+1560 http fetch GET 200 https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.0.tgz 5407ms (cache miss)
+1561 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 5361ms (cache miss)
+1562 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 5302ms (cache miss)
+1563 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 5325ms (cache miss)
+1564 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 5298ms (cache miss)
+1565 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 5292ms (cache miss)
+1566 http fetch GET 200 https://registry.npmjs.org/on-finished/-/on-finished-2.4.1.tgz 5272ms (cache miss)
+1567 http fetch GET 200 https://registry.npmjs.org/serve-static/-/serve-static-2.2.1.tgz 5287ms (cache miss)
+1568 http fetch GET 200 https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz 5264ms (cache miss)
+1569 http fetch GET 200 https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz 5414ms (cache miss)
+1570 http fetch GET 200 https://registry.npmjs.org/lie/-/lie-3.3.0.tgz 5408ms (cache miss)
+1571 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 5397ms (cache miss)
+1572 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 5377ms (cache miss)
+1573 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 5362ms (cache miss)
+1574 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 5372ms (cache miss)
+1575 http fetch GET 200 https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 5300ms (cache miss)
+1576 http fetch GET 200 https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 5298ms (cache miss)
+1577 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 5442ms (cache miss)
+1578 http fetch GET 200 https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz 5421ms (cache miss)
+1579 http fetch GET 200 https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz 5422ms (cache miss)
+1580 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz 5400ms (cache miss)
+1581 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 5441ms (cache miss)
+1582 http fetch GET 200 https://registry.npmjs.org/send/-/send-1.2.1.tgz 5416ms (cache miss)
+1583 http fetch GET 200 https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz 5393ms (cache miss)
+1584 http fetch GET 200 https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.0.tgz 5393ms (cache miss)
+1585 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz 5386ms (cache miss)
+1586 http fetch GET 200 https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz 5410ms (cache miss)
+1587 http fetch GET 200 https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 5361ms (cache miss)
+1588 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz 5640ms (cache miss)
+1589 http fetch GET 200 https://registry.npmjs.org/dingbat-to-unicode/-/dingbat-to-unicode-1.0.1.tgz 5619ms (cache miss)
+1590 http fetch GET 200 https://registry.npmjs.org/router/-/router-2.2.0.tgz 5560ms (cache miss)
+1591 http fetch GET 200 https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz 5544ms (cache miss)
+1592 http fetch GET 200 https://registry.npmjs.org/vary/-/vary-1.1.2.tgz 5569ms (cache miss)
+1593 http fetch GET 200 https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz 5520ms (cache miss)
+1594 warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+1595 http fetch GET 200 https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 5560ms (cache miss)
+1596 http fetch GET 200 https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz 5555ms (cache miss)
+1597 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz 5577ms (cache miss)
+1598 http fetch GET 200 https://registry.npmjs.org/side-channel/-/side-channel-1.1.0.tgz 5771ms (cache miss)
+1599 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.2.tgz 5674ms (cache miss)
+1600 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-2.0.1.tgz 5662ms (cache miss)
+1601 http fetch GET 200 https://registry.npmjs.org/depd/-/depd-2.0.0.tgz 5633ms (cache miss)
+1602 http fetch GET 200 https://registry.npmjs.org/content-disposition/-/content-disposition-1.0.1.tgz 5632ms (cache miss)
+1603 http fetch GET 200 https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz 5592ms (cache miss)
+1604 http fetch GET 200 https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz 5607ms (cache miss)
+1605 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 5570ms (cache miss)
+1606 http fetch GET 200 https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz 5772ms (cache miss)
+1607 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 5722ms (cache miss)
+1608 http fetch GET 200 https://registry.npmjs.org/body-parser/-/body-parser-2.2.2.tgz 5674ms (cache miss)
+1609 http fetch GET 200 https://registry.npmjs.org/content-type/-/content-type-1.0.5.tgz 5680ms (cache miss)
+1610 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.5.tgz 5640ms (cache miss)
+1611 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 5656ms (cache miss)
+1612 http fetch GET 200 https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz 5747ms (cache miss)
+1613 http fetch GET 200 https://registry.npmjs.org/etag/-/etag-1.8.1.tgz 5748ms (cache miss)
+1614 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 5817ms (cache miss)
+1615 http fetch GET 200 https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz 5711ms (cache miss)
+1616 http fetch GET 200 https://registry.npmjs.org/multer/-/multer-2.0.2.tgz 5688ms (cache miss)
+1617 http fetch GET 200 https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.15.11.tgz 5700ms (cache miss)
+1618 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 5677ms (cache miss)
+1619 http fetch GET 200 https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 6009ms (cache miss)
+1620 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 5827ms (cache miss)
+1621 http fetch GET 200 https://registry.npmjs.org/accepts/-/accepts-1.3.8.tgz 5730ms (cache miss)
+1622 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-0.3.0.tgz 5731ms (cache miss)
+1623 http fetch GET 200 https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz 5728ms (cache miss)
+1624 http fetch GET 200 https://registry.npmjs.org/negotiator/-/negotiator-0.6.3.tgz 5769ms (cache miss)
+1625 http fetch GET 200 https://registry.npmjs.org/tough-cookie/-/tough-cookie-4.1.4.tgz 5801ms (cache miss)
+1626 http fetch GET 200 https://registry.npmjs.org/type-is/-/type-is-1.6.18.tgz 5764ms (cache miss)
+1627 http fetch GET 200 https://registry.npmjs.org/socket.io-adapter/-/socket.io-adapter-2.5.6.tgz 6080ms (cache miss)
+1628 http fetch GET 200 https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.8.11.tgz 5985ms (cache miss)
+1629 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 5959ms (cache miss)
+1630 http fetch GET 200 https://registry.npmjs.org/express/-/express-5.2.1.tgz 5845ms (cache miss)
+1631 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 5821ms (cache miss)
+1632 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 5807ms (cache miss)
+1633 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 5813ms (cache miss)
+1634 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 5848ms (cache miss)
+1635 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 5856ms (cache miss)
+1636 http fetch GET 200 https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 5984ms (cache miss)
+1637 http fetch GET 200 https://registry.npmjs.org/url-parse/-/url-parse-1.5.10.tgz 6324ms (cache miss)
+1638 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 6008ms (cache miss)
+1639 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 5992ms (cache miss)
+1640 http fetch GET 200 https://registry.npmjs.org/dotenv/-/dotenv-17.3.1.tgz 6184ms (cache miss)
+1641 http fetch GET 200 https://registry.npmjs.org/socket.io-parser/-/socket.io-parser-4.2.5.tgz 6451ms (cache miss)
+1642 http fetch GET 200 https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 6301ms (cache miss)
+1643 http fetch GET 200 https://registry.npmjs.org/xmlbuilder/-/xmlbuilder-10.1.1.tgz 6442ms (cache miss)
+1644 http fetch GET 200 https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 6515ms (cache miss)
+1645 http fetch GET 200 https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz 6382ms (cache miss)
+1646 http fetch GET 200 https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.8.tgz 6593ms (cache miss)
+1647 http fetch GET 200 https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz 6464ms (cache miss)
+1648 http fetch GET 200 https://registry.npmjs.org/engine.io-parser/-/engine.io-parser-5.2.3.tgz 6752ms (cache miss)
+1649 http fetch GET 200 https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz 6574ms (cache miss)
+1650 http fetch GET 200 https://registry.npmjs.org/isexe/-/isexe-3.1.5.tgz 6910ms (cache miss)
+1651 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.18.3.tgz 6932ms (cache miss)
+1652 http fetch GET 200 https://registry.npmjs.org/argparse/-/argparse-1.0.10.tgz 6848ms (cache miss)
+1653 http fetch GET 200 https://registry.npmjs.org/lop/-/lop-0.4.2.tgz 6857ms (cache miss)
+1654 http fetch GET 200 https://registry.npmjs.org/tough-cookie/-/tough-cookie-5.1.2.tgz 6984ms (cache miss)
+1655 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.15.0.tgz 6950ms (cache miss)
+1656 http fetch GET 200 https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz 7135ms (cache miss)
+1657 http fetch GET 200 https://registry.npmjs.org/fetch-mock-cache/-/fetch-mock-cache-2.3.1.tgz 7201ms (cache miss)
+1658 http fetch GET 200 https://registry.npmjs.org/engine.io/-/engine.io-6.6.5.tgz 7308ms (cache miss)
+1659 http fetch GET 200 https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 7193ms (cache miss)
+1660 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 7153ms (cache miss)
+1661 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz 7441ms (cache miss)
+1662 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 7197ms (cache miss)
+1663 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 7445ms (cache miss)
+1664 http fetch GET 200 https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 7512ms (cache miss)
+1665 http fetch GET 200 https://registry.npmjs.org/bluebird/-/bluebird-3.4.7.tgz 7717ms (cache miss)
+1666 http fetch GET 200 https://registry.npmjs.org/psl/-/psl-1.15.0.tgz 7880ms (cache miss)
+1667 http fetch GET 200 https://registry.npmjs.org/pako/-/pako-1.0.11.tgz 8004ms (cache miss)
+1668 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 7994ms (cache miss)
+1669 http fetch GET 200 https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz 8147ms (cache miss)
+1670 http fetch GET 200 https://registry.npmjs.org/socket.io/-/socket.io-4.8.3.tgz 8317ms (cache miss)
+1671 http fetch GET 200 https://registry.npmjs.org/tldts-core/-/tldts-core-6.1.86.tgz 8673ms (cache miss)
+1672 http fetch GET 200 https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 8401ms (cache miss)
+1673 http fetch GET 200 https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 8442ms (cache miss)
+1674 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 8392ms (cache miss)
+1675 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 8523ms (cache miss)
+1676 http fetch GET 200 https://registry.npmjs.org/@deno/shim-deno/-/shim-deno-0.18.2.tgz 8983ms (cache miss)
+1677 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.3.0.tgz 9436ms (cache miss)
+1678 http fetch GET 200 https://registry.npmjs.org/tldts/-/tldts-6.1.86.tgz 9614ms (cache miss)
+1679 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.13.5.tgz 9336ms (cache miss)
+1680 http fetch GET 200 https://registry.npmjs.org/mammoth/-/mammoth-1.11.0.tgz 9486ms (cache miss)
+1681 http fetch GET 200 https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz 9597ms (cache miss)
+1682 http fetch GET 200 https://registry.npmjs.org/undici/-/undici-7.22.0.tgz 9845ms (cache miss)
+1683 http fetch GET 200 https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz 10560ms (cache miss)
+1684 http fetch GET 200 https://registry.npmjs.org/yahoo-finance2/-/yahoo-finance2-3.13.0.tgz 12490ms (cache miss)
+1685 http fetch GET 200 https://registry.npmjs.org/@napi-rs/canvas-linux-arm64-gnu/-/canvas-linux-arm64-gnu-0.1.95.tgz 13840ms (cache miss)
+1686 http fetch GET 200 https://registry.npmjs.org/openai/-/openai-6.24.0.tgz 14747ms (cache miss)
+1687 http fetch GET 200 https://registry.npmjs.org/pdf-parse/-/pdf-parse-1.1.4.tgz 15101ms (cache miss)
+1688 http fetch GET 200 https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-5.4.624.tgz 15163ms (cache miss)
+1689 silly ADD node_modules/requires-port
+1690 silly ADD node_modules/querystringify
+1691 silly ADD node_modules/url-parse
+1692 silly ADD node_modules/universalify
+1693 silly ADD node_modules/punycode
+1694 silly ADD node_modules/psl
+1695 silly ADD node_modules/isexe
+1696 silly ADD node_modules/tldts-core
+1697 silly ADD node_modules/tldts
+1698 silly ADD node_modules/escape-string-regexp
+1699 silly ADD node_modules/normalize-url
+1700 silly ADD node_modules/trim-repeated
+1701 silly ADD node_modules/strip-outer
+1702 silly ADD node_modules/filename-reserved-regex
+1703 silly ADD node_modules/humanize-url
+1704 silly ADD node_modules/filenamify
+1705 silly ADD node_modules/filenamify-url
+1706 silly ADD node_modules/which
+1707 silly ADD node_modules/@deno/shim-deno-test
+1708 silly ADD node_modules/tough-cookie-file-store
+1709 silly ADD node_modules/tough-cookie-file-store/node_modules/tough-cookie
+1710 silly ADD node_modules/tough-cookie
+1711 silly ADD node_modules/json-schema
+1712 silly ADD node_modules/fetch-mock-cache
+1713 silly ADD node_modules/@deno/shim-deno
+1714 silly ADD node_modules/media-typer
+1715 silly ADD node_modules/@socket.io/component-emitter
+1716 silly ADD node_modules/undici-types
+1717 silly ADD node_modules/ws
+1718 silly ADD node_modules/engine.io-parser
+1719 silly ADD node_modules/@types/node
+1720 silly ADD node_modules/@types/cors
+1721 silly ADD node_modules/socket.io-parser
+1722 silly ADD node_modules/socket.io-adapter
+1723 silly ADD node_modules/engine.io
+1724 silly ADD node_modules/engine.io/node_modules/mime-db
+1725 silly ADD node_modules/engine.io/node_modules/negotiator
+1726 silly ADD node_modules/engine.io/node_modules/mime-types
+1727 silly ADD node_modules/engine.io/node_modules/accepts
+1728 silly ADD node_modules/cors
+1729 silly ADD node_modules/base64id
+1730 silly ADD node_modules/call-bound
+1731 silly ADD node_modules/side-channel-weakmap
+1732 silly ADD node_modules/side-channel-map
+1733 silly ADD node_modules/side-channel-list
+1734 silly ADD node_modules/object-inspect
+1735 silly ADD node_modules/path-to-regexp
+1736 silly ADD node_modules/is-promise
+1737 silly ADD node_modules/util-deprecate
+1738 silly ADD node_modules/string_decoder
+1739 silly ADD node_modules/safe-buffer
+1740 silly ADD node_modules/process-nextick-args
+1741 silly ADD node_modules/isarray
+1742 silly ADD node_modules/core-util-is
+1743 silly ADD node_modules/unpipe
+1744 silly ADD node_modules/side-channel
+1745 silly ADD node_modules/ipaddr.js
+1746 silly ADD node_modules/forwarded
+1747 silly ADD
+1748 silly ADD
+1749 silly ADD
+1750 silly ADD
+1751 silly ADD
+1752 silly ADD
+1753 silly ADD node_modules/@napi-rs/canvas-linux-arm64-gnu
+1754 silly ADD
+1755 silly ADD
+1756 silly ADD
+1757 silly ADD
+1758 silly ADD node_modules/node-readable-to-web-readable-stream
+1759 silly ADD node_modules/@napi-rs/canvas
+1760 silly ADD node_modules/node-ensure
+1761 silly ADD node_modules/wrappy
+1762 silly ADD node_modules/ee-first
+1763 silly ADD node_modules/minimist
+1764 silly ADD node_modules/typedarray
+1765 silly ADD node_modules/buffer-from
+1766 silly ADD node_modules/streamsearch
+1767 silly ADD node_modules/xtend
+1768 silly ADD node_modules/object-assign
+1769 silly ADD node_modules/mkdirp
+1770 silly ADD node_modules/concat-stream
+1771 silly ADD node_modules/concat-stream/node_modules/readable-stream
+1772 silly ADD node_modules/busboy
+1773 silly ADD node_modules/append-field
+1774 silly ADD node_modules/mime-db
+1775 silly ADD node_modules/option
+1776 silly ADD node_modules/duck
+1777 silly ADD node_modules/immediate
+1778 silly ADD node_modules/setimmediate
+1779 silly ADD node_modules/readable-stream
+1780 silly ADD node_modules/pako
+1781 silly ADD node_modules/lie
+1782 silly ADD node_modules/sprintf-js
+1783 silly ADD node_modules/xmlbuilder
+1784 silly ADD node_modules/underscore
+1785 silly ADD node_modules/path-is-absolute
+1786 silly ADD node_modules/lop
+1787 silly ADD node_modules/jszip
+1788 silly ADD node_modules/dingbat-to-unicode
+1789 silly ADD node_modules/bluebird
+1790 silly ADD node_modules/base64-js
+1791 silly ADD node_modules/argparse
+1792 silly ADD node_modules/@xmldom/xmldom
+1793 silly ADD node_modules/safer-buffer
+1794 silly ADD node_modules/toidentifier
+1795 silly ADD node_modules/setprototypeof
+1796 silly ADD node_modules/inherits
+1797 silly ADD node_modules/dunder-proto
+1798 silly ADD node_modules/math-intrinsics
+1799 silly ADD node_modules/has-symbols
+1800 silly ADD node_modules/gopd
+1801 silly ADD node_modules/get-proto
+1802 silly ADD node_modules/function-bind
+1803 silly ADD node_modules/es-object-atoms
+1804 silly ADD node_modules/es-define-property
+1805 silly ADD node_modules/call-bind-apply-helpers
+1806 silly ADD node_modules/has-tostringtag
+1807 silly ADD node_modules/get-intrinsic
+1808 silly ADD node_modules/es-errors
+1809 silly ADD node_modules/delayed-stream
+1810 silly ADD node_modules/hasown
+1811 silly ADD node_modules/es-set-tostringtag
+1812 silly ADD node_modules/combined-stream
+1813 silly ADD node_modules/asynckit
+1814 silly ADD node_modules/ms
+1815 silly ADD node_modules/raw-body
+1816 silly ADD node_modules/raw-body/node_modules/iconv-lite
+1817 silly ADD node_modules/bytes
+1818 silly ADD node_modules/negotiator
+1819 silly ADD node_modules/vary
+1820 silly ADD node_modules/type-is
+1821 silly ADD node_modules/statuses
+1822 silly ADD node_modules/serve-static
+1823 silly ADD node_modules/send
+1824 silly ADD node_modules/router
+1825 silly ADD node_modules/range-parser
+1826 silly ADD node_modules/qs
+1827 silly ADD node_modules/proxy-addr
+1828 silly ADD node_modules/parseurl
+1829 silly ADD node_modules/once
+1830 silly ADD node_modules/on-finished
+1831 silly ADD node_modules/mime-types
+1832 silly ADD node_modules/merge-descriptors
+1833 silly ADD node_modules/http-errors
+1834 silly ADD node_modules/fresh
+1835 silly ADD node_modules/finalhandler
+1836 silly ADD node_modules/etag
+1837 silly ADD node_modules/escape-html
+1838 silly ADD node_modules/encodeurl
+1839 silly ADD node_modules/depd
+1840 silly ADD node_modules/debug
+1841 silly ADD node_modules/cookie-signature
+1842 silly ADD node_modules/cookie
+1843 silly ADD node_modules/content-type
+1844 silly ADD node_modules/content-disposition
+1845 silly ADD node_modules/body-parser
+1846 silly ADD node_modules/body-parser/node_modules/iconv-lite
+1847 silly ADD node_modules/accepts
+1848 silly ADD node_modules/whatwg-encoding
+1849 silly ADD node_modules/iconv-lite
+1850 silly ADD node_modules/entities
+1851 silly ADD node_modules/nth-check
+1852 silly ADD node_modules/domelementtype
+1853 silly ADD node_modules/css-what
+1854 silly ADD node_modules/css-select
+1855 silly ADD node_modules/boolbase
+1856 silly ADD node_modules/whatwg-mimetype
+1857 silly ADD node_modules/undici
+1858 silly ADD node_modules/parse5-parser-stream
+1859 silly ADD node_modules/parse5-htmlparser2-tree-adapter
+1860 silly ADD node_modules/parse5
+1861 silly ADD node_modules/parse5/node_modules/entities
+1862 silly ADD node_modules/htmlparser2
+1863 silly ADD node_modules/htmlparser2/node_modules/entities
+1864 silly ADD node_modules/encoding-sniffer
+1865 silly ADD node_modules/domutils
+1866 silly ADD node_modules/domhandler
+1867 silly ADD node_modules/dom-serializer
+1868 silly ADD node_modules/cheerio-select
+1869 silly ADD node_modules/proxy-from-env
+1870 silly ADD node_modules/form-data
+1871 silly ADD node_modules/form-data/node_modules/mime-db
+1872 silly ADD node_modules/form-data/node_modules/mime-types
+1873 silly ADD node_modules/follow-redirects
+1874 silly ADD node_modules/yahoo-finance2
+1875 silly ADD node_modules/socket.io
+1876 silly ADD node_modules/socket.io/node_modules/mime-db
+1877 silly ADD node_modules/socket.io/node_modules/negotiator
+1878 silly ADD node_modules/socket.io/node_modules/mime-types
+1879 silly ADD node_modules/socket.io/node_modules/accepts
+1880 silly ADD node_modules/pdfjs-dist
+1881 silly ADD node_modules/pdf-parse
+1882 silly ADD node_modules/openai
+1883 silly ADD node_modules/multer
+1884 silly ADD node_modules/multer/node_modules/mime-db
+1885 silly ADD node_modules/multer/node_modules/mime-types
+1886 silly ADD node_modules/multer/node_modules/media-typer
+1887 silly ADD node_modules/multer/node_modules/type-is
+1888 silly ADD node_modules/mammoth
+1889 silly ADD node_modules/express
+1890 silly ADD node_modules/dotenv
+1891 silly ADD node_modules/cheerio
+1892 silly ADD node_modules/axios
+1893 verbose cwd /volume1/Terry_assistant
+1894 verbose os Linux 4.4.302+
+1895 verbose node v22.19.0
+1896 verbose npm  v10.9.3
+1897 notice
+1897 notice New [31mmajor[39m version of npm available! [31m10.9.3[39m -> [34m11.10.1[39m
+1897 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.10.1[39m
+1897 notice To update run: [4mnpm install -g npm@11.10.1[24m
+1897 notice  { force: true, [Symbol(proc-log.meta)]: true }
+1898 verbose exit 0
+1899 info ok

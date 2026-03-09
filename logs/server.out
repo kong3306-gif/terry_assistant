@@ -1,0 +1,6 @@
+nohup: ignoring input
+[dotenv@17.3.1] injecting env (13) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Server running on http://localhost:3000
+클라이언트 연결됨: Awa_4ZGkiAGfL18uAAAB
+클라이언트 연결됨: KpM4VYIi9djy2zH9AAAD
+클라이언트 연결됨: f64dSDjs9ehIM0soAAAF

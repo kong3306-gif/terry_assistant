@@ -1,0 +1,1693 @@
+2026-02-24T23:08:26: PM2 log: ===============================================================================
+2026-02-24T23:08:26: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-24T23:08:26: PM2 log: Time                 : Tue Feb 24 2026 23:08:26 GMT+0900 (Korean Standard Time)
+2026-02-24T23:08:26: PM2 log: PM2 version          : 6.0.14
+2026-02-24T23:08:26: PM2 log: Node.js version      : 22.19.0
+2026-02-24T23:08:26: PM2 log: Current arch         : arm64
+2026-02-24T23:08:26: PM2 log: PM2 home             : /volume1/Terry_assistant/.pm2
+2026-02-24T23:08:26: PM2 log: PM2 PID file         : /volume1/Terry_assistant/.pm2/pm2.pid
+2026-02-24T23:08:26: PM2 log: RPC socket file      : /volume1/Terry_assistant/.pm2/rpc.sock
+2026-02-24T23:08:26: PM2 log: BUS socket file      : /volume1/Terry_assistant/.pm2/pub.sock
+2026-02-24T23:08:26: PM2 log: Application log path : /volume1/Terry_assistant/.pm2/logs
+2026-02-24T23:08:26: PM2 log: Worker Interval      : 30000
+2026-02-24T23:08:26: PM2 log: Process dump file    : /volume1/Terry_assistant/.pm2/dump.pm2
+2026-02-24T23:08:26: PM2 log: Concurrent actions   : 2
+2026-02-24T23:08:26: PM2 log: SIGTERM timeout      : 1600
+2026-02-24T23:08:26: PM2 log: Runtime Binary       : /volume1/@appstore/Node.js_v22/usr/local/bin/node
+2026-02-24T23:08:26: PM2 log: ===============================================================================
+2026-02-24T23:08:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-24T23:08:27: PM2 log: App [terry:0] online
+2026-02-24T23:08:27: PM2 error: Error while calling "getconf PAGESIZE" Error: Command failed: getconf PAGESIZE
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf PAGESIZE'
+}
+2026-02-24T23:08:27: PM2 error: Error while calling "getconf CLK_TCK" Error: Command failed: getconf CLK_TCK
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf CLK_TCK'
+}
+2026-02-24T23:24:06: PM2 log: pm2 has been killed by signal, dumping process list before exit...
+2026-02-24T23:24:06: PM2 log: Deleting process 0
+2026-02-24T23:24:06: PM2 log: Stopping app:terry id:0
+2026-02-24T23:24:07: PM2 log: App [terry:0] exited with code [0] via signal [SIGTERM]
+2026-02-24T23:24:07: PM2 log: pid=11794 msg=process killed
+2026-02-24T23:24:07: PM2 log: Exited peacefully
+2026-02-24T23:57:00: PM2 log: ===============================================================================
+2026-02-24T23:57:00: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-24T23:57:00: PM2 log: Time                 : Tue Feb 24 2026 23:57:00 GMT+0900 (Korean Standard Time)
+2026-02-24T23:57:00: PM2 log: PM2 version          : 6.0.14
+2026-02-24T23:57:00: PM2 log: Node.js version      : 22.19.0
+2026-02-24T23:57:00: PM2 log: Current arch         : arm64
+2026-02-24T23:57:00: PM2 log: PM2 home             : /volume1/Terry_assistant/.pm2
+2026-02-24T23:57:00: PM2 log: PM2 PID file         : /volume1/Terry_assistant/.pm2/pm2.pid
+2026-02-24T23:57:00: PM2 log: RPC socket file      : /volume1/Terry_assistant/.pm2/rpc.sock
+2026-02-24T23:57:00: PM2 log: BUS socket file      : /volume1/Terry_assistant/.pm2/pub.sock
+2026-02-24T23:57:00: PM2 log: Application log path : /volume1/Terry_assistant/.pm2/logs
+2026-02-24T23:57:00: PM2 log: Worker Interval      : 30000
+2026-02-24T23:57:00: PM2 log: Process dump file    : /volume1/Terry_assistant/.pm2/dump.pm2
+2026-02-24T23:57:00: PM2 log: Concurrent actions   : 2
+2026-02-24T23:57:00: PM2 log: SIGTERM timeout      : 1600
+2026-02-24T23:57:00: PM2 log: Runtime Binary       : /volume1/@appstore/Node.js_v22/usr/local/bin/node
+2026-02-24T23:57:00: PM2 log: ===============================================================================
+2026-02-24T23:57:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-24T23:57:00: PM2 log: App [terry:0] online
+2026-02-24T23:57:01: PM2 error: Error while calling "getconf PAGESIZE" Error: Command failed: getconf PAGESIZE
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+    at Process.callbackTrampoline (node:internal/async_hooks:130:17) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf PAGESIZE'
+}
+2026-02-24T23:57:01: PM2 error: Error while calling "getconf CLK_TCK" Error: Command failed: getconf CLK_TCK
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf CLK_TCK'
+}
+2026-02-25T00:27:51: PM2 log: Stopping app:terry id:0
+2026-02-25T00:27:51: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T00:27:51: PM2 log: pid=22378 msg=process killed
+2026-02-25T00:27:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T00:27:51: PM2 log: App [terry:0] online
+2026-02-25T00:52:29: PM2 log: Stopping app:terry id:0
+2026-02-25T00:52:29: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T00:52:29: PM2 log: pid=27541 msg=process killed
+2026-02-25T00:52:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T00:52:29: PM2 log: App [terry:0] online
+2026-02-25T08:01:48: PM2 log: Stopping app:terry id:0
+2026-02-25T08:01:48: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T08:01:48: PM2 log: pid=28981 msg=process killed
+2026-02-25T08:01:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:01:48: PM2 log: App [terry:0] online
+2026-02-25T08:16:14: PM2 log: Stopping app:terry id:0
+2026-02-25T08:16:14: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T08:16:14: PM2 log: pid=19395 msg=process killed
+2026-02-25T08:16:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:16:14: PM2 log: App [terry:0] online
+2026-02-25T08:33:24: PM2 log: App [terry:0] exited with code [0] via signal [SIGTERM]
+2026-02-25T08:33:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:33:25: PM2 log: App [terry:0] online
+2026-02-25T08:38:48: PM2 log: App [terry:0] exited with code [0] via signal [SIGTERM]
+2026-02-25T08:38:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:38:48: PM2 log: App [terry:0] online
+2026-02-25T08:52:50: PM2 log: App [terry:0] exited with code [0] via signal [SIGTERM]
+2026-02-25T08:52:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:52:50: PM2 log: App [terry:0] online
+2026-02-25T08:54:43: PM2 log: App [terry:0] exited with code [0] via signal [SIGKILL]
+2026-02-25T08:54:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:54:43: PM2 log: App [terry:0] online
+2026-02-25T08:57:19: PM2 log: App [terry:0] exited with code [0] via signal [SIGKILL]
+2026-02-25T08:57:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T08:57:19: PM2 log: App [terry:0] online
+2026-02-25T09:05:01: PM2 log: Stopping app:terry id:0
+2026-02-25T09:05:01: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T09:05:01: PM2 log: pid=22522 msg=process killed
+2026-02-25T09:05:20: PM2 log: PM2 successfully stopped
+2026-02-25T09:32:28: PM2 log: ===============================================================================
+2026-02-25T09:32:28: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-25T09:32:28: PM2 log: Time                 : Wed Feb 25 2026 09:32:28 GMT+0900 (Korean Standard Time)
+2026-02-25T09:32:28: PM2 log: PM2 version          : 6.0.14
+2026-02-25T09:32:28: PM2 log: Node.js version      : 22.19.0
+2026-02-25T09:32:28: PM2 log: Current arch         : arm64
+2026-02-25T09:32:28: PM2 log: PM2 home             : /volume1/Terry_assistant/.pm2
+2026-02-25T09:32:28: PM2 log: PM2 PID file         : /volume1/Terry_assistant/.pm2/pm2.pid
+2026-02-25T09:32:28: PM2 log: RPC socket file      : /volume1/Terry_assistant/.pm2/rpc.sock
+2026-02-25T09:32:28: PM2 log: BUS socket file      : /volume1/Terry_assistant/.pm2/pub.sock
+2026-02-25T09:32:28: PM2 log: Application log path : /volume1/Terry_assistant/.pm2/logs
+2026-02-25T09:32:28: PM2 log: Worker Interval      : 30000
+2026-02-25T09:32:28: PM2 log: Process dump file    : /volume1/Terry_assistant/.pm2/dump.pm2
+2026-02-25T09:32:28: PM2 log: Concurrent actions   : 2
+2026-02-25T09:32:28: PM2 log: SIGTERM timeout      : 1600
+2026-02-25T09:32:28: PM2 log: Runtime Binary       : /volume1/@appstore/Node.js_v22/usr/local/bin/node
+2026-02-25T09:32:28: PM2 log: ===============================================================================
+2026-02-25T09:32:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T09:32:28: PM2 log: App [terry:0] online
+2026-02-25T09:32:28: PM2 error: Error while calling "getconf CLK_TCK" Error: Command failed: getconf CLK_TCK
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf CLK_TCK'
+}
+2026-02-25T09:32:28: PM2 error: Error while calling "getconf PAGESIZE" Error: Command failed: getconf PAGESIZE
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf PAGESIZE'
+}
+2026-02-25T09:56:00: PM2 log: Stopping app:terry id:0
+2026-02-25T09:56:01: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T09:56:01: PM2 log: pid=24570 msg=process killed
+2026-02-25T09:56:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T09:56:01: PM2 log: App [terry:0] online
+2026-02-25T10:16:08: PM2 log: Stopping app:terry id:0
+2026-02-25T10:16:08: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T10:16:08: PM2 log: pid=28644 msg=process killed
+2026-02-25T10:16:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T10:16:08: PM2 log: App [terry:0] online
+2026-02-25T10:32:19: PM2 log: Stopping app:terry id:0
+2026-02-25T10:32:19: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T10:32:19: PM2 log: pid=30366 msg=process killed
+2026-02-25T10:32:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T10:32:19: PM2 log: App [terry:0] online
+2026-02-25T10:37:46: PM2 log: Stopping app:terry id:0
+2026-02-25T10:37:46: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T10:37:46: PM2 log: pid=31267 msg=process killed
+2026-02-25T10:37:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T10:37:46: PM2 log: App [terry:0] online
+2026-02-25T11:06:14: PM2 log: Stopping app:terry id:0
+2026-02-25T11:06:14: PM2 log: App [terry:0] exited with code [0] via signal [SIGINT]
+2026-02-25T11:06:14: PM2 log: pid=31560 msg=process killed
+2026-02-25T11:06:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-25T11:06:14: PM2 log: App [terry:0] online
+2026-02-26T10:02:42: PM2 log: ===============================================================================
+2026-02-26T10:02:42: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-02-26T10:02:42: PM2 log: Time                 : Thu Feb 26 2026 10:02:42 GMT+0900 (Korean Standard Time)
+2026-02-26T10:02:42: PM2 log: PM2 version          : 6.0.14
+2026-02-26T10:02:42: PM2 log: Node.js version      : 22.19.0
+2026-02-26T10:02:42: PM2 log: Current arch         : arm64
+2026-02-26T10:02:42: PM2 log: PM2 home             : /volume1/Terry_assistant/.pm2
+2026-02-26T10:02:42: PM2 log: PM2 PID file         : /volume1/Terry_assistant/.pm2/pm2.pid
+2026-02-26T10:02:42: PM2 log: RPC socket file      : /volume1/Terry_assistant/.pm2/rpc.sock
+2026-02-26T10:02:42: PM2 log: BUS socket file      : /volume1/Terry_assistant/.pm2/pub.sock
+2026-02-26T10:02:42: PM2 log: Application log path : /volume1/Terry_assistant/.pm2/logs
+2026-02-26T10:02:42: PM2 log: Worker Interval      : 30000
+2026-02-26T10:02:42: PM2 log: Process dump file    : /volume1/Terry_assistant/.pm2/dump.pm2
+2026-02-26T10:02:42: PM2 log: Concurrent actions   : 2
+2026-02-26T10:02:42: PM2 log: SIGTERM timeout      : 1600
+2026-02-26T10:02:42: PM2 log: Runtime Binary       : /volume1/@appstore/Node.js_v22/usr/local/bin/node
+2026-02-26T10:02:42: PM2 log: ===============================================================================
+2026-02-26T10:02:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:02:43: PM2 log: App [terry:0] online
+2026-02-26T10:02:43: PM2 error: Error while calling "getconf PAGESIZE" Error: Command failed: getconf PAGESIZE
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf PAGESIZE'
+}
+2026-02-26T10:02:43: PM2 error: Error while calling "getconf CLK_TCK" Error: Command failed: getconf CLK_TCK
+/bin/sh: getconf: command not found
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at ChildProcess.emit (node:domain:552:15)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Socket.emit (node:domain:552:15)
+    at Pipe.<anonymous> (node:net:346:12) {
+  code: 127,
+  killed: false,
+  signal: null,
+  cmd: 'getconf CLK_TCK'
+}
+2026-02-26T10:02:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:02:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:02:50: PM2 log: App [terry:0] online
+2026-02-26T10:02:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:02:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:00: PM2 log: App [terry:0] online
+2026-02-26T10:03:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:04: PM2 log: App [terry:0] online
+2026-02-26T10:03:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:09: PM2 log: App [terry:0] online
+2026-02-26T10:03:13: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:13: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:13: PM2 log: App [terry:0] online
+2026-02-26T10:03:17: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:17: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:17: PM2 log: App [terry:0] online
+2026-02-26T10:03:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:21: PM2 log: App [terry:0] online
+2026-02-26T10:03:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:24: PM2 log: App [terry:0] online
+2026-02-26T10:03:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:29: PM2 log: App [terry:0] online
+2026-02-26T10:03:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:32: PM2 log: App [terry:0] online
+2026-02-26T10:03:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:36: PM2 log: App [terry:0] online
+2026-02-26T10:03:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:40: PM2 log: App [terry:0] online
+2026-02-26T10:03:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:44: PM2 log: App [terry:0] online
+2026-02-26T10:03:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:48: PM2 log: App [terry:0] online
+2026-02-26T10:03:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:52: PM2 log: App [terry:0] online
+2026-02-26T10:03:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:03:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:03:56: PM2 log: App [terry:0] online
+2026-02-26T10:04:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:00: PM2 log: App [terry:0] online
+2026-02-26T10:04:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:04: PM2 log: App [terry:0] online
+2026-02-26T10:04:08: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:08: PM2 log: App [terry:0] online
+2026-02-26T10:04:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:12: PM2 log: App [terry:0] online
+2026-02-26T10:04:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:16: PM2 log: App [terry:0] online
+2026-02-26T10:04:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:20: PM2 log: App [terry:0] online
+2026-02-26T10:04:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:24: PM2 log: App [terry:0] online
+2026-02-26T10:04:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:28: PM2 log: App [terry:0] online
+2026-02-26T10:04:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:32: PM2 log: App [terry:0] online
+2026-02-26T10:04:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:36: PM2 log: App [terry:0] online
+2026-02-26T10:04:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:40: PM2 log: App [terry:0] online
+2026-02-26T10:04:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:44: PM2 log: App [terry:0] online
+2026-02-26T10:04:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:48: PM2 log: App [terry:0] online
+2026-02-26T10:04:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:52: PM2 log: App [terry:0] online
+2026-02-26T10:04:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:04:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:04:56: PM2 log: App [terry:0] online
+2026-02-26T10:05:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:00: PM2 log: App [terry:0] online
+2026-02-26T10:05:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:04: PM2 log: App [terry:0] online
+2026-02-26T10:05:08: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:08: PM2 log: App [terry:0] online
+2026-02-26T10:05:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:12: PM2 log: App [terry:0] online
+2026-02-26T10:05:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:16: PM2 log: App [terry:0] online
+2026-02-26T10:05:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:20: PM2 log: App [terry:0] online
+2026-02-26T10:05:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:24: PM2 log: App [terry:0] online
+2026-02-26T10:05:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:28: PM2 log: App [terry:0] online
+2026-02-26T10:05:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:32: PM2 log: App [terry:0] online
+2026-02-26T10:05:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:36: PM2 log: App [terry:0] online
+2026-02-26T10:05:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:40: PM2 log: App [terry:0] online
+2026-02-26T10:05:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:44: PM2 log: App [terry:0] online
+2026-02-26T10:05:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:48: PM2 log: App [terry:0] online
+2026-02-26T10:05:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:52: PM2 log: App [terry:0] online
+2026-02-26T10:05:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:05:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:05:56: PM2 log: App [terry:0] online
+2026-02-26T10:06:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:00: PM2 log: App [terry:0] online
+2026-02-26T10:06:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:03: PM2 log: App [terry:0] online
+2026-02-26T10:06:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:07: PM2 log: App [terry:0] online
+2026-02-26T10:06:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:11: PM2 log: App [terry:0] online
+2026-02-26T10:06:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:15: PM2 log: App [terry:0] online
+2026-02-26T10:06:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:19: PM2 log: App [terry:0] online
+2026-02-26T10:06:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:23: PM2 log: App [terry:0] online
+2026-02-26T10:06:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:27: PM2 log: App [terry:0] online
+2026-02-26T10:06:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:31: PM2 log: App [terry:0] online
+2026-02-26T10:06:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:35: PM2 log: App [terry:0] online
+2026-02-26T10:06:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:39: PM2 log: App [terry:0] online
+2026-02-26T10:06:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:43: PM2 log: App [terry:0] online
+2026-02-26T10:06:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:47: PM2 log: App [terry:0] online
+2026-02-26T10:06:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:51: PM2 log: App [terry:0] online
+2026-02-26T10:06:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:55: PM2 log: App [terry:0] online
+2026-02-26T10:06:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:06:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:06:59: PM2 log: App [terry:0] online
+2026-02-26T10:07:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:03: PM2 log: App [terry:0] online
+2026-02-26T10:07:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:07: PM2 log: App [terry:0] online
+2026-02-26T10:07:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:11: PM2 log: App [terry:0] online
+2026-02-26T10:07:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:15: PM2 log: App [terry:0] online
+2026-02-26T10:07:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:19: PM2 log: App [terry:0] online
+2026-02-26T10:07:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:23: PM2 log: App [terry:0] online
+2026-02-26T10:07:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:27: PM2 log: App [terry:0] online
+2026-02-26T10:07:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:31: PM2 log: App [terry:0] online
+2026-02-26T10:07:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:35: PM2 log: App [terry:0] online
+2026-02-26T10:07:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:39: PM2 log: App [terry:0] online
+2026-02-26T10:07:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:43: PM2 log: App [terry:0] online
+2026-02-26T10:07:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:47: PM2 log: App [terry:0] online
+2026-02-26T10:07:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:51: PM2 log: App [terry:0] online
+2026-02-26T10:07:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:55: PM2 log: App [terry:0] online
+2026-02-26T10:07:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:07:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:07:59: PM2 log: App [terry:0] online
+2026-02-26T10:08:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:03: PM2 log: App [terry:0] online
+2026-02-26T10:08:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:07: PM2 log: App [terry:0] online
+2026-02-26T10:08:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:11: PM2 log: App [terry:0] online
+2026-02-26T10:08:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:15: PM2 log: App [terry:0] online
+2026-02-26T10:08:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:19: PM2 log: App [terry:0] online
+2026-02-26T10:08:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:23: PM2 log: App [terry:0] online
+2026-02-26T10:08:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:26: PM2 log: App [terry:0] online
+2026-02-26T10:08:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:30: PM2 log: App [terry:0] online
+2026-02-26T10:08:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:34: PM2 log: App [terry:0] online
+2026-02-26T10:08:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:38: PM2 log: App [terry:0] online
+2026-02-26T10:08:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:42: PM2 log: App [terry:0] online
+2026-02-26T10:08:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:46: PM2 log: App [terry:0] online
+2026-02-26T10:08:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:50: PM2 log: App [terry:0] online
+2026-02-26T10:08:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:54: PM2 log: App [terry:0] online
+2026-02-26T10:08:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:08:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:08:58: PM2 log: App [terry:0] online
+2026-02-26T10:09:02: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:02: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:02: PM2 log: App [terry:0] online
+2026-02-26T10:09:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:06: PM2 log: App [terry:0] online
+2026-02-26T10:09:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:10: PM2 log: App [terry:0] online
+2026-02-26T10:09:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:14: PM2 log: App [terry:0] online
+2026-02-26T10:09:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:18: PM2 log: App [terry:0] online
+2026-02-26T10:09:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:22: PM2 log: App [terry:0] online
+2026-02-26T10:09:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:26: PM2 log: App [terry:0] online
+2026-02-26T10:09:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:30: PM2 log: App [terry:0] online
+2026-02-26T10:09:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:34: PM2 log: App [terry:0] online
+2026-02-26T10:09:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:38: PM2 log: App [terry:0] online
+2026-02-26T10:09:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:42: PM2 log: App [terry:0] online
+2026-02-26T10:09:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:46: PM2 log: App [terry:0] online
+2026-02-26T10:09:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:50: PM2 log: App [terry:0] online
+2026-02-26T10:09:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:54: PM2 log: App [terry:0] online
+2026-02-26T10:09:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:09:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:09:58: PM2 log: App [terry:0] online
+2026-02-26T10:10:02: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:02: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:02: PM2 log: App [terry:0] online
+2026-02-26T10:10:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:06: PM2 log: App [terry:0] online
+2026-02-26T10:10:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:10: PM2 log: App [terry:0] online
+2026-02-26T10:10:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:14: PM2 log: App [terry:0] online
+2026-02-26T10:10:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:18: PM2 log: App [terry:0] online
+2026-02-26T10:10:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:22: PM2 log: App [terry:0] online
+2026-02-26T10:10:25: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:25: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:25: PM2 log: App [terry:0] online
+2026-02-26T10:10:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:29: PM2 log: App [terry:0] online
+2026-02-26T10:10:33: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:33: PM2 log: App [terry:0] online
+2026-02-26T10:10:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:37: PM2 log: App [terry:0] online
+2026-02-26T10:10:41: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:41: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:41: PM2 log: App [terry:0] online
+2026-02-26T10:10:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:45: PM2 log: App [terry:0] online
+2026-02-26T10:10:49: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:49: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:49: PM2 log: App [terry:0] online
+2026-02-26T10:10:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:53: PM2 log: App [terry:0] online
+2026-02-26T10:10:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:10:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:10:57: PM2 log: App [terry:0] online
+2026-02-26T10:11:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:01: PM2 log: App [terry:0] online
+2026-02-26T10:11:05: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:05: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:05: PM2 log: App [terry:0] online
+2026-02-26T10:11:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:09: PM2 log: App [terry:0] online
+2026-02-26T10:11:13: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:13: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:13: PM2 log: App [terry:0] online
+2026-02-26T10:11:17: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:17: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:17: PM2 log: App [terry:0] online
+2026-02-26T10:11:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:21: PM2 log: App [terry:0] online
+2026-02-26T10:11:25: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:25: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:25: PM2 log: App [terry:0] online
+2026-02-26T10:11:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:29: PM2 log: App [terry:0] online
+2026-02-26T10:11:33: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:33: PM2 log: App [terry:0] online
+2026-02-26T10:11:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:38: PM2 log: App [terry:0] online
+2026-02-26T10:11:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:43: PM2 log: App [terry:0] online
+2026-02-26T10:11:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:48: PM2 log: App [terry:0] online
+2026-02-26T10:11:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:52: PM2 log: App [terry:0] online
+2026-02-26T10:11:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:11:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:11:57: PM2 log: App [terry:0] online
+2026-02-26T10:12:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:01: PM2 log: App [terry:0] online
+2026-02-26T10:12:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:06: PM2 log: App [terry:0] online
+2026-02-26T10:12:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:10: PM2 log: App [terry:0] online
+2026-02-26T10:12:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:14: PM2 log: App [terry:0] online
+2026-02-26T10:12:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:18: PM2 log: App [terry:0] online
+2026-02-26T10:12:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:23: PM2 log: App [terry:0] online
+2026-02-26T10:12:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:27: PM2 log: App [terry:0] online
+2026-02-26T10:12:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:31: PM2 log: App [terry:0] online
+2026-02-26T10:12:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:35: PM2 log: App [terry:0] online
+2026-02-26T10:12:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:40: PM2 log: App [terry:0] online
+2026-02-26T10:12:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:44: PM2 log: App [terry:0] online
+2026-02-26T10:12:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:48: PM2 log: App [terry:0] online
+2026-02-26T10:12:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:52: PM2 log: App [terry:0] online
+2026-02-26T10:12:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:12:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:12:57: PM2 log: App [terry:0] online
+2026-02-26T10:13:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:01: PM2 log: App [terry:0] online
+2026-02-26T10:13:05: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:05: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:05: PM2 log: App [terry:0] online
+2026-02-26T10:13:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:09: PM2 log: App [terry:0] online
+2026-02-26T10:13:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:14: PM2 log: App [terry:0] online
+2026-02-26T10:13:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:18: PM2 log: App [terry:0] online
+2026-02-26T10:13:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:22: PM2 log: App [terry:0] online
+2026-02-26T10:13:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:26: PM2 log: App [terry:0] online
+2026-02-26T10:13:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:31: PM2 log: App [terry:0] online
+2026-02-26T10:13:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:35: PM2 log: App [terry:0] online
+2026-02-26T10:13:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:39: PM2 log: App [terry:0] online
+2026-02-26T10:13:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:43: PM2 log: App [terry:0] online
+2026-02-26T10:13:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:47: PM2 log: App [terry:0] online
+2026-02-26T10:13:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:51: PM2 log: App [terry:0] online
+2026-02-26T10:13:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:55: PM2 log: App [terry:0] online
+2026-02-26T10:13:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:13:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:13:59: PM2 log: App [terry:0] online
+2026-02-26T10:14:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:03: PM2 log: App [terry:0] online
+2026-02-26T10:14:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:07: PM2 log: App [terry:0] online
+2026-02-26T10:14:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:12: PM2 log: App [terry:0] online
+2026-02-26T10:14:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:15: PM2 log: App [terry:0] online
+2026-02-26T10:14:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:19: PM2 log: App [terry:0] online
+2026-02-26T10:14:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:23: PM2 log: App [terry:0] online
+2026-02-26T10:14:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:27: PM2 log: App [terry:0] online
+2026-02-26T10:14:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:31: PM2 log: App [terry:0] online
+2026-02-26T10:14:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:35: PM2 log: App [terry:0] online
+2026-02-26T10:14:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:39: PM2 log: App [terry:0] online
+2026-02-26T10:14:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:43: PM2 log: App [terry:0] online
+2026-02-26T10:14:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:47: PM2 log: App [terry:0] online
+2026-02-26T10:14:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:51: PM2 log: App [terry:0] online
+2026-02-26T10:14:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:55: PM2 log: App [terry:0] online
+2026-02-26T10:14:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:14:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:14:59: PM2 log: App [terry:0] online
+2026-02-26T10:15:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:03: PM2 log: App [terry:0] online
+2026-02-26T10:15:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:07: PM2 log: App [terry:0] online
+2026-02-26T10:15:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:11: PM2 log: App [terry:0] online
+2026-02-26T10:15:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:15: PM2 log: App [terry:0] online
+2026-02-26T10:15:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:19: PM2 log: App [terry:0] online
+2026-02-26T10:15:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:23: PM2 log: App [terry:0] online
+2026-02-26T10:15:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:27: PM2 log: App [terry:0] online
+2026-02-26T10:15:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:31: PM2 log: App [terry:0] online
+2026-02-26T10:15:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:35: PM2 log: App [terry:0] online
+2026-02-26T10:15:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:39: PM2 log: App [terry:0] online
+2026-02-26T10:15:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:43: PM2 log: App [terry:0] online
+2026-02-26T10:15:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:47: PM2 log: App [terry:0] online
+2026-02-26T10:15:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:51: PM2 log: App [terry:0] online
+2026-02-26T10:15:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:55: PM2 log: App [terry:0] online
+2026-02-26T10:15:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:15:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:15:59: PM2 log: App [terry:0] online
+2026-02-26T10:16:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:03: PM2 log: App [terry:0] online
+2026-02-26T10:16:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:07: PM2 log: App [terry:0] online
+2026-02-26T10:16:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:11: PM2 log: App [terry:0] online
+2026-02-26T10:16:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:16: PM2 log: App [terry:0] online
+2026-02-26T10:16:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:18: PM2 log: App [terry:0] online
+2026-02-26T10:16:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:21: PM2 log: App [terry:0] online
+2026-02-26T10:16:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:24: PM2 log: App [terry:0] online
+2026-02-26T10:16:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:26: PM2 log: App [terry:0] online
+2026-02-26T10:16:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:29: PM2 log: App [terry:0] online
+2026-02-26T10:16:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:32: PM2 log: App [terry:0] online
+2026-02-26T10:16:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:34: PM2 log: App [terry:0] online
+2026-02-26T10:16:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:37: PM2 log: App [terry:0] online
+2026-02-26T10:16:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:40: PM2 log: App [terry:0] online
+2026-02-26T10:16:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:42: PM2 log: App [terry:0] online
+2026-02-26T10:16:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:45: PM2 log: App [terry:0] online
+2026-02-26T10:16:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:48: PM2 log: App [terry:0] online
+2026-02-26T10:16:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:50: PM2 log: App [terry:0] online
+2026-02-26T10:16:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:53: PM2 log: App [terry:0] online
+2026-02-26T10:16:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:56: PM2 log: App [terry:0] online
+2026-02-26T10:16:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:16:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:16:58: PM2 log: App [terry:0] online
+2026-02-26T10:17:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:01: PM2 log: App [terry:0] online
+2026-02-26T10:17:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:04: PM2 log: App [terry:0] online
+2026-02-26T10:17:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:06: PM2 log: App [terry:0] online
+2026-02-26T10:17:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:09: PM2 log: App [terry:0] online
+2026-02-26T10:17:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:12: PM2 log: App [terry:0] online
+2026-02-26T10:17:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:15: PM2 log: App [terry:0] online
+2026-02-26T10:17:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:18: PM2 log: App [terry:0] online
+2026-02-26T10:17:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:20: PM2 log: App [terry:0] online
+2026-02-26T10:17:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:23: PM2 log: App [terry:0] online
+2026-02-26T10:17:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:26: PM2 log: App [terry:0] online
+2026-02-26T10:17:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:29: PM2 log: App [terry:0] online
+2026-02-26T10:17:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:31: PM2 log: App [terry:0] online
+2026-02-26T10:17:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:34: PM2 log: App [terry:0] online
+2026-02-26T10:17:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:37: PM2 log: App [terry:0] online
+2026-02-26T10:17:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:39: PM2 log: App [terry:0] online
+2026-02-26T10:17:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:42: PM2 log: App [terry:0] online
+2026-02-26T10:17:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:45: PM2 log: App [terry:0] online
+2026-02-26T10:17:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:48: PM2 log: App [terry:0] online
+2026-02-26T10:17:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:50: PM2 log: App [terry:0] online
+2026-02-26T10:17:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:53: PM2 log: App [terry:0] online
+2026-02-26T10:17:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:56: PM2 log: App [terry:0] online
+2026-02-26T10:17:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:17:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:17:58: PM2 log: App [terry:0] online
+2026-02-26T10:18:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:01: PM2 log: App [terry:0] online
+2026-02-26T10:18:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:04: PM2 log: App [terry:0] online
+2026-02-26T10:18:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:06: PM2 log: App [terry:0] online
+2026-02-26T10:18:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:09: PM2 log: App [terry:0] online
+2026-02-26T10:18:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:12: PM2 log: App [terry:0] online
+2026-02-26T10:18:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:14: PM2 log: App [terry:0] online
+2026-02-26T10:18:17: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:17: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:17: PM2 log: App [terry:0] online
+2026-02-26T10:18:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:20: PM2 log: App [terry:0] online
+2026-02-26T10:18:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:22: PM2 log: App [terry:0] online
+2026-02-26T10:18:25: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:25: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:25: PM2 log: App [terry:0] online
+2026-02-26T10:18:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:28: PM2 log: App [terry:0] online
+2026-02-26T10:18:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:30: PM2 log: App [terry:0] online
+2026-02-26T10:18:33: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:33: PM2 log: App [terry:0] online
+2026-02-26T10:18:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:36: PM2 log: App [terry:0] online
+2026-02-26T10:18:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:38: PM2 log: App [terry:0] online
+2026-02-26T10:18:41: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:41: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:41: PM2 log: App [terry:0] online
+2026-02-26T10:18:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:44: PM2 log: App [terry:0] online
+2026-02-26T10:18:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:47: PM2 log: App [terry:0] online
+2026-02-26T10:18:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:50: PM2 log: App [terry:0] online
+2026-02-26T10:18:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:53: PM2 log: App [terry:0] online
+2026-02-26T10:18:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:55: PM2 log: App [terry:0] online
+2026-02-26T10:18:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:18:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:18:58: PM2 log: App [terry:0] online
+2026-02-26T10:19:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:01: PM2 log: App [terry:0] online
+2026-02-26T10:19:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:04: PM2 log: App [terry:0] online
+2026-02-26T10:19:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:07: PM2 log: App [terry:0] online
+2026-02-26T10:19:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:20: PM2 log: App [terry:0] online
+2026-02-26T10:19:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:27: PM2 log: App [terry:0] online
+2026-02-26T10:19:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:29: PM2 log: App [terry:0] online
+2026-02-26T10:19:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:32: PM2 log: App [terry:0] online
+2026-02-26T10:19:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:35: PM2 log: App [terry:0] online
+2026-02-26T10:19:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:37: PM2 log: App [terry:0] online
+2026-02-26T10:19:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:40: PM2 log: App [terry:0] online
+2026-02-26T10:19:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:43: PM2 error: Error [ERR_STREAM_DESTROYED]: Cannot call write after a stream was destroyed
+2026-02-26T10:19:43: PM2 log: App [terry:0] online
+2026-02-26T10:19:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:46: PM2 log: App [terry:0] online
+2026-02-26T10:19:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:48: PM2 log: App [terry:0] online
+2026-02-26T10:19:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:51: PM2 log: App [terry:0] online
+2026-02-26T10:19:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:54: PM2 log: App [terry:0] online
+2026-02-26T10:19:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:56: PM2 log: App [terry:0] online
+2026-02-26T10:19:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:19:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:19:59: PM2 log: App [terry:0] online
+2026-02-26T10:20:02: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:02: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:02: PM2 log: App [terry:0] online
+2026-02-26T10:20:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:04: PM2 log: App [terry:0] online
+2026-02-26T10:20:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:07: PM2 log: App [terry:0] online
+2026-02-26T10:20:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:10: PM2 log: App [terry:0] online
+2026-02-26T10:20:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:12: PM2 log: App [terry:0] online
+2026-02-26T10:20:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:15: PM2 log: App [terry:0] online
+2026-02-26T10:20:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:18: PM2 log: App [terry:0] online
+2026-02-26T10:20:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:20: PM2 log: App [terry:0] online
+2026-02-26T10:20:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:23: PM2 log: App [terry:0] online
+2026-02-26T10:20:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:26: PM2 log: App [terry:0] online
+2026-02-26T10:20:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:29: PM2 log: App [terry:0] online
+2026-02-26T10:20:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:31: PM2 log: App [terry:0] online
+2026-02-26T10:20:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:34: PM2 log: App [terry:0] online
+2026-02-26T10:20:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:37: PM2 log: App [terry:0] online
+2026-02-26T10:20:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:40: PM2 log: App [terry:0] online
+2026-02-26T10:20:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:42: PM2 log: App [terry:0] online
+2026-02-26T10:20:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:45: PM2 log: App [terry:0] online
+2026-02-26T10:20:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:48: PM2 log: App [terry:0] online
+2026-02-26T10:20:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:50: PM2 log: App [terry:0] online
+2026-02-26T10:20:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:53: PM2 log: App [terry:0] online
+2026-02-26T10:20:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:56: PM2 log: App [terry:0] online
+2026-02-26T10:20:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:20:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:20:58: PM2 log: App [terry:0] online
+2026-02-26T10:21:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:01: PM2 log: App [terry:0] online
+2026-02-26T10:21:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:04: PM2 log: App [terry:0] online
+2026-02-26T10:21:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:06: PM2 log: App [terry:0] online
+2026-02-26T10:21:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:09: PM2 log: App [terry:0] online
+2026-02-26T10:21:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:12: PM2 log: App [terry:0] online
+2026-02-26T10:21:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:14: PM2 log: App [terry:0] online
+2026-02-26T10:21:17: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:17: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:17: PM2 log: App [terry:0] online
+2026-02-26T10:21:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:20: PM2 log: App [terry:0] online
+2026-02-26T10:21:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:22: PM2 log: App [terry:0] online
+2026-02-26T10:21:25: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:25: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:25: PM2 log: App [terry:0] online
+2026-02-26T10:21:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:28: PM2 log: App [terry:0] online
+2026-02-26T10:21:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:30: PM2 log: App [terry:0] online
+2026-02-26T10:21:33: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:33: PM2 log: App [terry:0] online
+2026-02-26T10:21:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:36: PM2 log: App [terry:0] online
+2026-02-26T10:21:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:38: PM2 log: App [terry:0] online
+2026-02-26T10:21:41: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:41: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:41: PM2 log: App [terry:0] online
+2026-02-26T10:21:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:44: PM2 log: App [terry:0] online
+2026-02-26T10:21:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:46: PM2 log: App [terry:0] online
+2026-02-26T10:21:49: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:49: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:49: PM2 log: App [terry:0] online
+2026-02-26T10:21:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:52: PM2 log: App [terry:0] online
+2026-02-26T10:21:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:55: PM2 log: App [terry:0] online
+2026-02-26T10:21:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:21:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:21:57: PM2 log: App [terry:0] online
+2026-02-26T10:22:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:00: PM2 log: App [terry:0] online
+2026-02-26T10:22:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:03: PM2 log: App [terry:0] online
+2026-02-26T10:22:05: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:05: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:05: PM2 log: App [terry:0] online
+2026-02-26T10:22:08: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:08: PM2 log: App [terry:0] online
+2026-02-26T10:22:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:11: PM2 log: App [terry:0] online
+2026-02-26T10:22:13: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:13: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:13: PM2 log: App [terry:0] online
+2026-02-26T10:22:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:16: PM2 log: App [terry:0] online
+2026-02-26T10:22:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:19: PM2 log: App [terry:0] online
+2026-02-26T10:22:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:21: PM2 log: App [terry:0] online
+2026-02-26T10:22:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:24: PM2 log: App [terry:0] online
+2026-02-26T10:22:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:27: PM2 log: App [terry:0] online
+2026-02-26T10:22:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:29: PM2 log: App [terry:0] online
+2026-02-26T10:22:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:32: PM2 log: App [terry:0] online
+2026-02-26T10:22:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:35: PM2 log: App [terry:0] online
+2026-02-26T10:22:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:37: PM2 log: App [terry:0] online
+2026-02-26T10:22:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:40: PM2 log: App [terry:0] online
+2026-02-26T10:22:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:43: PM2 log: App [terry:0] online
+2026-02-26T10:22:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:45: PM2 log: App [terry:0] online
+2026-02-26T10:22:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:48: PM2 log: App [terry:0] online
+2026-02-26T10:22:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:51: PM2 log: App [terry:0] online
+2026-02-26T10:22:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:53: PM2 log: App [terry:0] online
+2026-02-26T10:22:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:56: PM2 log: App [terry:0] online
+2026-02-26T10:22:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:22:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:22:59: PM2 log: App [terry:0] online
+2026-02-26T10:23:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:01: PM2 log: App [terry:0] online
+2026-02-26T10:23:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:04: PM2 log: App [terry:0] online
+2026-02-26T10:23:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:07: PM2 log: App [terry:0] online
+2026-02-26T10:23:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:10: PM2 log: App [terry:0] online
+2026-02-26T10:23:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:12: PM2 log: App [terry:0] online
+2026-02-26T10:23:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:15: PM2 log: App [terry:0] online
+2026-02-26T10:23:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:18: PM2 log: App [terry:0] online
+2026-02-26T10:23:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:20: PM2 log: App [terry:0] online
+2026-02-26T10:23:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:23: PM2 log: App [terry:0] online
+2026-02-26T10:23:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:26: PM2 log: App [terry:0] online
+2026-02-26T10:23:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:28: PM2 log: App [terry:0] online
+2026-02-26T10:23:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:31: PM2 log: App [terry:0] online
+2026-02-26T10:23:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:34: PM2 log: App [terry:0] online
+2026-02-26T10:23:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:36: PM2 log: App [terry:0] online
+2026-02-26T10:23:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:39: PM2 log: App [terry:0] online
+2026-02-26T10:23:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:42: PM2 log: App [terry:0] online
+2026-02-26T10:23:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:44: PM2 log: App [terry:0] online
+2026-02-26T10:23:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:47: PM2 log: App [terry:0] online
+2026-02-26T10:23:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:50: PM2 log: App [terry:0] online
+2026-02-26T10:23:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:52: PM2 log: App [terry:0] online
+2026-02-26T10:23:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:55: PM2 log: App [terry:0] online
+2026-02-26T10:23:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:23:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:23:58: PM2 log: App [terry:0] online
+2026-02-26T10:24:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:00: PM2 log: App [terry:0] online
+2026-02-26T10:24:03: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:03: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:03: PM2 log: App [terry:0] online
+2026-02-26T10:24:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:06: PM2 log: App [terry:0] online
+2026-02-26T10:24:08: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:08: PM2 log: App [terry:0] online
+2026-02-26T10:24:11: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:11: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:11: PM2 log: App [terry:0] online
+2026-02-26T10:24:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:14: PM2 log: App [terry:0] online
+2026-02-26T10:24:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:16: PM2 log: App [terry:0] online
+2026-02-26T10:24:19: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:19: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:19: PM2 log: App [terry:0] online
+2026-02-26T10:24:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:22: PM2 log: App [terry:0] online
+2026-02-26T10:24:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:24: PM2 log: App [terry:0] online
+2026-02-26T10:24:27: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:27: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:27: PM2 log: App [terry:0] online
+2026-02-26T10:24:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:30: PM2 log: App [terry:0] online
+2026-02-26T10:24:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:33: PM2 log: App [terry:0] online
+2026-02-26T10:24:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:35: PM2 log: App [terry:0] online
+2026-02-26T10:24:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:38: PM2 log: App [terry:0] online
+2026-02-26T10:24:41: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:41: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:41: PM2 log: App [terry:0] online
+2026-02-26T10:24:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:43: PM2 log: App [terry:0] online
+2026-02-26T10:24:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:46: PM2 log: App [terry:0] online
+2026-02-26T10:24:49: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:49: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:49: PM2 log: App [terry:0] online
+2026-02-26T10:24:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:51: PM2 log: App [terry:0] online
+2026-02-26T10:24:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:54: PM2 log: App [terry:0] online
+2026-02-26T10:24:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:57: PM2 log: App [terry:0] online
+2026-02-26T10:24:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:24:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:24:59: PM2 log: App [terry:0] online
+2026-02-26T10:25:02: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:02: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:02: PM2 log: App [terry:0] online
+2026-02-26T10:25:05: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:05: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:05: PM2 log: App [terry:0] online
+2026-02-26T10:25:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:07: PM2 log: App [terry:0] online
+2026-02-26T10:25:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:10: PM2 log: App [terry:0] online
+2026-02-26T10:25:13: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:13: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:13: PM2 log: App [terry:0] online
+2026-02-26T10:25:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:15: PM2 log: App [terry:0] online
+2026-02-26T10:25:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:18: PM2 log: App [terry:0] online
+2026-02-26T10:25:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:21: PM2 log: App [terry:0] online
+2026-02-26T10:25:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:23: PM2 log: App [terry:0] online
+2026-02-26T10:25:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:26: PM2 log: App [terry:0] online
+2026-02-26T10:25:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:29: PM2 log: App [terry:0] online
+2026-02-26T10:25:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:31: PM2 log: App [terry:0] online
+2026-02-26T10:25:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:34: PM2 log: App [terry:0] online
+2026-02-26T10:25:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:37: PM2 log: App [terry:0] online
+2026-02-26T10:25:39: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:39: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:39: PM2 log: App [terry:0] online
+2026-02-26T10:25:42: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:42: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:42: PM2 log: App [terry:0] online
+2026-02-26T10:25:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:45: PM2 log: App [terry:0] online
+2026-02-26T10:25:47: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:47: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:47: PM2 log: App [terry:0] online
+2026-02-26T10:25:50: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:50: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:50: PM2 log: App [terry:0] online
+2026-02-26T10:25:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:53: PM2 log: App [terry:0] online
+2026-02-26T10:25:55: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:55: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:56: PM2 log: App [terry:0] online
+2026-02-26T10:25:58: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:25:58: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:25:58: PM2 log: App [terry:0] online
+2026-02-26T10:26:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:01: PM2 log: App [terry:0] online
+2026-02-26T10:26:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:04: PM2 log: App [terry:0] online
+2026-02-26T10:26:06: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:06: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:06: PM2 log: App [terry:0] online
+2026-02-26T10:26:09: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:09: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:09: PM2 log: App [terry:0] online
+2026-02-26T10:26:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:12: PM2 log: App [terry:0] online
+2026-02-26T10:26:14: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:14: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:14: PM2 log: App [terry:0] online
+2026-02-26T10:26:17: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:17: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:17: PM2 log: App [terry:0] online
+2026-02-26T10:26:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:20: PM2 log: App [terry:0] online
+2026-02-26T10:26:22: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:22: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:22: PM2 log: App [terry:0] online
+2026-02-26T10:26:25: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:25: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:25: PM2 log: App [terry:0] online
+2026-02-26T10:26:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:28: PM2 log: App [terry:0] online
+2026-02-26T10:26:30: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:30: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:30: PM2 log: App [terry:0] online
+2026-02-26T10:26:33: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:33: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:33: PM2 log: App [terry:0] online
+2026-02-26T10:26:36: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:36: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:36: PM2 log: App [terry:0] online
+2026-02-26T10:26:38: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:38: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:38: PM2 log: App [terry:0] online
+2026-02-26T10:26:41: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:41: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:41: PM2 log: App [terry:0] online
+2026-02-26T10:26:44: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:44: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:44: PM2 log: App [terry:0] online
+2026-02-26T10:26:46: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:46: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:46: PM2 log: App [terry:0] online
+2026-02-26T10:26:49: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:49: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:49: PM2 log: App [terry:0] online
+2026-02-26T10:26:52: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:52: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:52: PM2 log: App [terry:0] online
+2026-02-26T10:26:54: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:54: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:54: PM2 log: App [terry:0] online
+2026-02-26T10:26:57: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:26:57: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:26:57: PM2 log: App [terry:0] online
+2026-02-26T10:27:00: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:00: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:00: PM2 log: App [terry:0] online
+2026-02-26T10:27:02: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:02: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:02: PM2 log: App [terry:0] online
+2026-02-26T10:27:05: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:05: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:05: PM2 log: App [terry:0] online
+2026-02-26T10:27:08: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:08: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:08: PM2 log: App [terry:0] online
+2026-02-26T10:27:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:10: PM2 log: App [terry:0] online
+2026-02-26T10:27:13: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:13: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:13: PM2 log: App [terry:0] online
+2026-02-26T10:27:16: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:16: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:16: PM2 log: App [terry:0] online
+2026-02-26T10:27:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:18: PM2 log: App [terry:0] online
+2026-02-26T10:27:21: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:21: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:21: PM2 log: App [terry:0] online
+2026-02-26T10:27:24: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:24: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:24: PM2 log: App [terry:0] online
+2026-02-26T10:27:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:27: PM2 log: App [terry:0] online
+2026-02-26T10:27:29: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:29: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:29: PM2 log: App [terry:0] online
+2026-02-26T10:27:32: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:32: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:32: PM2 log: App [terry:0] online
+2026-02-26T10:27:35: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:35: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:35: PM2 log: App [terry:0] online
+2026-02-26T10:27:37: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:37: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:37: PM2 log: App [terry:0] online
+2026-02-26T10:27:40: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:40: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:40: PM2 log: App [terry:0] online
+2026-02-26T10:27:43: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:43: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:43: PM2 log: App [terry:0] online
+2026-02-26T10:27:45: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:45: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:45: PM2 log: App [terry:0] online
+2026-02-26T10:27:48: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:48: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:48: PM2 log: App [terry:0] online
+2026-02-26T10:27:51: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:51: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:51: PM2 log: App [terry:0] online
+2026-02-26T10:27:53: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:53: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:53: PM2 log: App [terry:0] online
+2026-02-26T10:27:56: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:56: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:56: PM2 log: App [terry:0] online
+2026-02-26T10:27:59: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:27:59: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:27:59: PM2 log: App [terry:0] online
+2026-02-26T10:28:01: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:01: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:01: PM2 log: App [terry:0] online
+2026-02-26T10:28:04: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:04: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:04: PM2 log: App [terry:0] online
+2026-02-26T10:28:07: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:07: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:07: PM2 log: App [terry:0] online
+2026-02-26T10:28:10: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:10: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:10: PM2 log: App [terry:0] online
+2026-02-26T10:28:12: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:12: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:12: PM2 log: App [terry:0] online
+2026-02-26T10:28:15: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:15: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:15: PM2 log: App [terry:0] online
+2026-02-26T10:28:18: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:18: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:18: PM2 log: App [terry:0] online
+2026-02-26T10:28:20: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:20: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:20: PM2 log: App [terry:0] online
+2026-02-26T10:28:23: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:23: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:23: PM2 log: App [terry:0] online
+2026-02-26T10:28:26: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:26: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:26: PM2 log: App [terry:0] online
+2026-02-26T10:28:28: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:28: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:28: PM2 log: App [terry:0] online
+2026-02-26T10:28:31: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:31: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:31: PM2 log: App [terry:0] online
+2026-02-26T10:28:34: PM2 log: App [terry:0] exited with code [1] via signal [SIGINT]
+2026-02-26T10:28:34: PM2 log: App [terry:0] starting in -fork mode-
+2026-02-26T10:28:34: PM2 log: App [terry:0] online

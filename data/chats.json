@@ -1,0 +1,46 @@
+[
+  {
+    "sender": "user",
+    "text": "내일 답십리 날씨 알려줘",
+    "date": "2026-03-08",
+    "time": "23시 37분 22초"
+  },
+  {
+    "sender": "assistant",
+    "text": "내일 답십리 날씨는 맑음이며 최저기온은 1도, 최고기온은 9도이고 공기질은 보통입니다.",
+    "time": "23시 37분 23초",
+    "date": "2026-03-08"
+  },
+  {
+    "sender": "assistant",
+    "type": "weather",
+    "card": {
+      "ok": true,
+      "type": "weather",
+      "mode": "tomorrow",
+      "location": "답십리",
+      "condition": "맑음",
+      "min": 1,
+      "max": 9,
+      "rain": 0,
+      "snow": 0,
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/113.png",
+      "air": "보통",
+      "stamp": "2026.03.08 23:15 기준"
+    },
+    "date": "2026-03-08",
+    "time": "23시 37분 23초"
+  },
+  {
+    "sender": "user",
+    "text": "내일 서울 성수동 날씨 좀 알려줘",
+    "date": "2026-03-09",
+    "time": "0시 5분 7초"
+  },
+  {
+    "sender": "assistant",
+    "text": "날씨 정보를 가져오지 못했어요.",
+    "time": "0시 5분 8초",
+    "date": "2026-03-09"
+  }
+]

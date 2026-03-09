@@ -1,0 +1,70 @@
+.weather-card {
+  border: 1px solid #e6e8ec;
+  border-radius: 14px;
+  padding: 14px 14px 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  max-width: 420px;
+  font-family: Arial, sans-serif;
+}
+
+.weather-card .wc-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.weather-card .wc-place {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.weather-card .wc-mode {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.weather-card .wc-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.weather-card .wc-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.weather-card .wc-k {
+  color: #6b7280;
+}
+
+.weather-card .wc-v {
+  font-weight: 600;
+}
+
+.weather-card .wc-week {
+  margin-top: 10px;
+  border-top: 1px dashed #e6e8ec;
+  padding-top: 10px;
+  display: grid;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.weather-card .wc-week .wline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.weather-card .wc-foot {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #9ca3af;
+}

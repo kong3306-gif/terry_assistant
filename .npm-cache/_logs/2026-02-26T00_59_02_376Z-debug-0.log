@@ -1,0 +1,390 @@
+0 verbose cli /volume1/@appstore/Node.js_v22/usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/volume1/Terry_assistant/.npmrc
+5 silly config load:file:/var/services/homes/공태영/.npmrc
+6 verbose config error loading user config Error: EACCES: permission denied, open '/var/services/homes/공태영/.npmrc'
+6 verbose config     at async open (node:internal/fs/promises:641:25)
+6 verbose config     at async readFile (node:internal/fs/promises:1245:14)
+6 verbose config     at async #loadFile (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:589:5)
+6 verbose config     at async Config.load (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:250:5)
+6 verbose config     at async #load (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/npm.js:98:5)
+6 verbose config     at async Npm.load (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/npm.js:80:14)
+6 verbose config     at async module.exports (/volume1/@appstore/Node.js_v22/usr/local/lib/node_modules/npm/lib/cli/entry.js:42:37) {
+6 verbose config   errno: -13,
+6 verbose config   code: 'EACCES',
+6 verbose config   syscall: 'open',
+6 verbose config   path: '/var/services/homes/공태영/.npmrc'
+6 verbose config }
+7 silly config load:file:/volume1/@appstore/Node.js_v22/usr/local/etc/npmrc
+8 verbose title npm install pm2
+9 verbose argv "install" "pm2" "--cache" "/volume1/Terry_assistant/.npm-cache"
+10 verbose logfile logs-max:10 dir:/volume1/Terry_assistant/.npm-cache/_logs/2026-02-26T00_59_02_376Z-
+11 verbose logfile /volume1/Terry_assistant/.npm-cache/_logs/2026-02-26T00_59_02_376Z-debug-0.log
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:350224384 maxSize:87556096 maxEntrySize:43778048
+14 silly idealTree buildDeps
+15 silly fetch manifest pm2@^6.0.14
+16 silly packumentCache full:https://registry.npmjs.org/pm2 cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/pm2 831ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/pm2 set size:1051878 disposed:false
+19 silly placeDep ROOT pm2@6.0.14 REPLACE for: terry_assistant@1.0.0 want: ^6.0.14
+20 silly reify moves {}
+21 silly audit bulk request {
+21 silly audit   '@deno/shim-deno': [ '0.18.2' ],
+21 silly audit   '@deno/shim-deno-test': [ '0.5.0' ],
+21 silly audit   '@napi-rs/canvas': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-android-arm64': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-darwin-arm64': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-darwin-x64': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-arm-gnueabihf': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-arm64-gnu': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-arm64-musl': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-riscv64-gnu': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-x64-gnu': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-linux-x64-musl': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-win32-arm64-msvc': [ '0.1.95' ],
+21 silly audit   '@napi-rs/canvas-win32-x64-msvc': [ '0.1.95' ],
+21 silly audit   '@pm2/agent': [ '2.1.1' ],
+21 silly audit   dayjs: [ '1.8.36', '1.11.15' ],
+21 silly audit   debug: [ '4.3.7', '4.4.3', '3.2.7' ],
+21 silly audit   'lru-cache': [ '6.0.0', '7.18.3' ],
+21 silly audit   semver: [ '7.5.4', '7.7.2' ],
+21 silly audit   ws: [ '7.5.10', '8.18.3' ],
+21 silly audit   '@pm2/blessed': [ '0.1.81' ],
+21 silly audit   '@pm2/io': [ '6.1.0' ],
+21 silly audit   async: [ '2.6.4', '3.2.6' ],
+21 silly audit   eventemitter2: [ '6.4.9', '5.0.1' ],
+21 silly audit   '@pm2/js-api': [ '0.8.0' ],
+21 silly audit   '@pm2/pm2-version-check': [ '1.0.4' ],
+21 silly audit   '@socket.io/component-emitter': [ '3.1.2' ],
+21 silly audit   '@tootallnate/quickjs-emscripten': [ '0.23.0' ],
+21 silly audit   '@types/cors': [ '2.8.19' ],
+21 silly audit   '@types/node': [ '25.3.0' ],
+21 silly audit   '@xmldom/xmldom': [ '0.8.11' ],
+21 silly audit   accepts: [ '2.0.0', '1.3.8' ],
+21 silly audit   'agent-base': [ '7.1.4' ],
+21 silly audit   amp: [ '0.3.1' ],
+21 silly audit   'amp-message': [ '0.1.2' ],
+21 silly audit   'ansi-colors': [ '4.1.3' ],
+21 silly audit   'ansi-styles': [ '4.3.0' ],
+21 silly audit   ansis: [ '4.0.0-node10' ],
+21 silly audit   anymatch: [ '3.1.3' ],
+21 silly audit   'append-field': [ '1.0.0' ],
+21 silly audit   argparse: [ '1.0.10', '2.0.1' ],
+21 silly audit   'ast-types': [ '0.13.4' ],
+21 silly audit   tslib: [ '2.8.1', '1.9.3' ],
+21 silly audit   asynckit: [ '0.4.0' ],
+21 silly audit   axios: [ '1.13.5' ],
+21 silly audit   'base64-js': [ '1.5.1' ],
+21 silly audit   base64id: [ '2.0.0' ],
+21 silly audit   'basic-ftp': [ '5.2.0' ],
+21 silly audit   'binary-extensions': [ '2.3.0' ],
+21 silly audit   bluebird: [ '3.4.7' ],
+21 silly audit   bodec: [ '0.1.0' ],
+21 silly audit   'body-parser': [ '2.2.2' ],
+21 silly audit   'iconv-lite': [ '0.7.2', '0.6.3', '0.4.24' ],
+21 silly audit   boolbase: [ '1.0.0' ],
+21 silly audit   braces: [ '3.0.3' ],
+21 silly audit   'buffer-from': [ '1.1.2' ],
+21 silly audit   busboy: [ '1.6.0' ],
+21 silly audit   bytes: [ '3.1.2' ],
+21 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+21 silly audit   'call-bound': [ '1.0.4' ],
+21 silly audit   chalk: [ '3.0.0' ],
+21 silly audit   charm: [ '0.1.2' ],
+21 silly audit   cheerio: [ '1.2.0' ],
+21 silly audit   'cheerio-select': [ '2.1.0' ],
+21 silly audit   chokidar: [ '3.6.0' ],
+21 silly audit   'cli-tableau': [ '2.0.1' ],
+21 silly audit   'color-convert': [ '2.0.1' ],
+21 silly audit   'color-name': [ '1.1.4' ],
+21 silly audit   'combined-stream': [ '1.0.8' ],
+21 silly audit   commander: [ '2.15.1' ],
+21 silly audit   'concat-stream': [ '2.0.0' ],
+21 silly audit   'readable-stream': [ '3.6.2', '2.3.8' ],
+21 silly audit   'content-disposition': [ '1.0.1' ],
+21 silly audit   'content-type': [ '1.0.5' ],
+21 silly audit   cookie: [ '0.7.2' ],
+21 silly audit   'cookie-signature': [ '1.2.2' ],
+21 silly audit   'core-util-is': [ '1.0.3' ],
+21 silly audit   cors: [ '2.8.6' ],
+21 silly audit   croner: [ '4.1.97' ],
+21 silly audit   'css-select': [ '5.2.2' ],
+21 silly audit   'css-what': [ '6.2.2' ],
+21 silly audit   culvert: [ '0.1.2' ],
+21 silly audit   'data-uri-to-buffer': [ '6.0.2' ],
+21 silly audit   degenerator: [ '5.0.1' ],
+21 silly audit   'delayed-stream': [ '1.0.0' ],
+21 silly audit   depd: [ '2.0.0' ],
+21 silly audit   'dingbat-to-unicode': [ '1.0.1' ],
+21 silly audit   'dom-serializer': [ '2.0.0' ],
+21 silly audit   domelementtype: [ '2.3.0' ],
+21 silly audit   domhandler: [ '5.0.3' ],
+21 silly audit   domutils: [ '3.2.2' ],
+21 silly audit   dotenv: [ '17.3.1' ],
+21 silly audit   duck: [ '0.1.12' ],
+21 silly audit   'dunder-proto': [ '1.0.1' ],
+21 silly audit   'ee-first': [ '1.1.1' ],
+21 silly audit   encodeurl: [ '2.0.0' ],
+21 silly audit   'encoding-sniffer': [ '0.2.1' ],
+21 silly audit   'engine.io': [ '6.6.5' ],
+21 silly audit   'engine.io-parser': [ '5.2.3' ],
+21 silly audit   'mime-db': [ '1.52.0', '1.54.0' ],
+21 silly audit   'mime-types': [ '2.1.35', '3.0.2' ],
+21 silly audit   negotiator: [ '0.6.3', '1.0.0' ],
+21 silly audit   enquirer: [ '2.3.6' ],
+21 silly audit   entities: [ '4.5.0', '7.0.1', '6.0.1' ],
+21 silly audit   'es-define-property': [ '1.0.1' ],
+21 silly audit   'es-errors': [ '1.3.0' ],
+21 silly audit   'es-object-atoms': [ '1.1.1' ],
+21 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+21 silly audit   'escape-html': [ '1.0.3' ],
+21 silly audit   'escape-string-regexp': [ '1.0.5', '4.0.0' ],
+21 silly audit   escodegen: [ '2.1.0' ],
+21 silly audit   esprima: [ '4.0.1' ],
+21 silly audit   estraverse: [ '5.3.0' ],
+21 silly audit   esutils: [ '2.0.3' ],
+21 silly audit   etag: [ '1.8.1' ],
+21 silly audit   express: [ '5.2.1' ],
+21 silly audit   extrareqp2: [ '1.0.0' ],
+21 silly audit   'fast-json-patch': [ '3.1.1' ],
+21 silly audit   fclone: [ '1.0.11' ],
+21 silly audit   'fetch-mock-cache': [ '2.3.1' ],
+21 silly audit   'filename-reserved-regex': [ '2.0.0' ],
+21 silly audit   filenamify: [ '4.3.0' ],
+21 silly audit   'filenamify-url': [ '2.1.2' ],
+21 silly audit   'fill-range': [ '7.1.1' ],
+21 silly audit   finalhandler: [ '2.1.1' ],
+21 silly audit   'follow-redirects': [ '1.15.11' ],
+21 silly audit   'form-data': [ '4.0.5' ],
+21 silly audit   forwarded: [ '0.2.0' ],
+21 silly audit   fresh: [ '2.0.0' ],
+21 silly audit   fsevents: [ '2.3.3' ],
+21 silly audit   'function-bind': [ '1.1.2' ],
+21 silly audit   'get-intrinsic': [ '1.3.0' ],
+21 silly audit   'get-proto': [ '1.0.1' ],
+21 silly audit   'get-uri': [ '6.0.5' ],
+21 silly audit   'git-node-fs': [ '1.0.0' ],
+21 silly audit   'git-sha1': [ '0.1.2' ],
+21 silly audit   'glob-parent': [ '5.1.2' ],
+21 silly audit   gopd: [ '1.2.0' ],
+21 silly audit   'has-flag': [ '4.0.0' ],
+21 silly audit   'has-symbols': [ '1.1.0' ],
+21 silly audit   'has-tostringtag': [ '1.0.2' ],
+21 silly audit   hasown: [ '2.0.2' ],
+21 silly audit   htmlparser2: [ '10.1.0' ],
+21 silly audit   'http-errors': [ '2.0.1' ],
+21 silly audit   'http-proxy-agent': [ '7.0.2' ],
+21 silly audit   'https-proxy-agent': [ '7.0.6' ],
+21 silly audit   'humanize-url': [ '2.1.1' ],
+21 silly audit   immediate: [ '3.0.6' ],
+21 silly audit   inherits: [ '2.0.4' ],
+21 silly audit   ini: [ '1.3.8' ],
+21 silly audit   'ip-address': [ '10.1.0' ],
+21 silly audit   'ipaddr.js': [ '1.9.1' ],
+21 silly audit   'is-binary-path': [ '2.1.0' ],
+21 silly audit   'is-core-module': [ '2.16.1' ],
+21 silly audit   'is-extglob': [ '2.1.1' ],
+21 silly audit   'is-glob': [ '4.0.3' ],
+21 silly audit   'is-number': [ '7.0.0' ],
+21 silly audit   'is-promise': [ '4.0.0' ],
+21 silly audit   isarray: [ '1.0.0' ],
+21 silly audit   isexe: [ '3.1.5' ],
+21 silly audit   'js-git': [ '0.7.8' ],
+21 silly audit   pako: [ '0.2.9', '1.0.11' ],
+21 silly audit   'js-yaml': [ '4.1.1' ],
+21 silly audit   'json-schema': [ '0.4.0' ],
+21 silly audit   'json-stringify-safe': [ '5.0.1' ],
+21 silly audit   jszip: [ '3.10.1' ],
+21 silly audit   lie: [ '3.3.0' ],
+21 silly audit   lodash: [ '4.17.23' ],
+21 silly audit   lop: [ '0.4.2' ],
+21 silly audit   mammoth: [ '1.11.0' ],
+21 silly audit   'math-intrinsics': [ '1.1.0' ],
+21 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+21 silly audit   'merge-descriptors': [ '2.0.0' ],
+21 silly audit   minimist: [ '1.2.8' ],
+21 silly audit   mkdirp: [ '0.5.6', '1.0.4' ],
+21 silly audit   'module-details-from-path': [ '1.0.4' ],
+21 silly audit   ms: [ '2.1.3' ],
+21 silly audit   multer: [ '2.0.2' ],
+21 silly audit   'type-is': [ '1.6.18', '2.0.1' ],
+21 silly audit   'mute-stream': [ '0.0.8' ],
+21 silly audit   needle: [ '2.4.0' ],
+21 silly audit   netmask: [ '2.0.2' ],
+21 silly audit   'node-ensure': [ '0.0.0' ],
+21 silly audit   'node-readable-to-web-readable-stream': [ '0.4.2' ],
+21 silly audit   'normalize-path': [ '3.0.0' ],
+21 silly audit   'normalize-url': [ '4.5.1' ],
+21 silly audit   'nth-check': [ '2.1.1' ],
+21 silly audit   'object-assign': [ '4.1.1' ],
+21 silly audit   'object-inspect': [ '1.13.4' ],
+21 silly audit   'on-finished': [ '2.4.1' ],
+21 silly audit   once: [ '1.4.0' ],
+21 silly audit   openai: [ '6.24.0' ],
+21 silly audit   option: [ '0.2.4' ],
+21 silly audit   'pac-proxy-agent': [ '7.2.0' ],
+21 silly audit   'pac-resolver': [ '7.0.1' ],
+21 silly audit   parse5: [ '7.3.0' ],
+21 silly audit   'parse5-htmlparser2-tree-adapter': [ '7.1.0' ],
+21 silly audit   'parse5-parser-stream': [ '7.1.2' ],
+21 silly audit   parseurl: [ '1.3.3' ],
+21 silly audit   'path-is-absolute': [ '1.0.1' ],
+21 silly audit   'path-parse': [ '1.0.7' ],
+21 silly audit   'path-to-regexp': [ '8.3.0' ],
+21 silly audit   'pdf-parse': [ '1.1.4' ],
+21 silly audit   'pdfjs-dist': [ '5.4.624' ],
+21 silly audit   picomatch: [ '2.3.1' ],
+21 silly audit   pidusage: [ '3.0.2', '2.0.21' ],
+21 silly audit   'safe-buffer': [ '5.2.1', '5.1.2' ],
+21 silly audit   'pm2-axon': [ '4.0.1' ],
+21 silly audit   'pm2-axon-rpc': [ '0.7.1' ],
+21 silly audit   'pm2-deploy': [ '1.0.2' ],
+21 silly audit   'pm2-multimeter': [ '0.1.2' ],
+21 silly audit   'pm2-sysmonit': [ '1.2.8' ],
+21 silly audit   'sprintf-js': [ '1.0.3', '1.1.2' ],
+21 silly audit   'process-nextick-args': [ '2.0.1' ],
+21 silly audit   promptly: [ '2.2.0' ],
+21 silly audit   'proxy-addr': [ '2.0.7' ],
+21 silly audit   'proxy-agent': [ '6.4.0' ],
+21 silly audit   'proxy-from-env': [ '1.1.0' ],
+21 silly audit   psl: [ '1.15.0' ],
+21 silly audit   punycode: [ '2.3.1' ],
+21 silly audit   qs: [ '6.15.0' ],
+21 silly audit   querystringify: [ '2.2.0' ],
+21 silly audit   'range-parser': [ '1.2.1' ],
+21 silly audit   'raw-body': [ '3.0.2' ],
+21 silly audit   read: [ '1.0.7' ],
+21 silly audit   readdirp: [ '3.6.0' ],
+21 silly audit   'require-in-the-middle': [ '5.2.0' ],
+21 silly audit   'requires-port': [ '1.0.0' ],
+21 silly audit   resolve: [ '1.22.11' ],
+21 silly audit   router: [ '2.2.0' ],
+21 silly audit   'run-series': [ '1.1.9' ],
+21 silly audit   'safer-buffer': [ '2.1.2' ],
+21 silly audit   sax: [ '1.4.4' ],
+21 silly audit   send: [ '1.2.1' ],
+21 silly audit   'serve-static': [ '2.2.1' ],
+21 silly audit   setimmediate: [ '1.0.5' ],
+21 silly audit   setprototypeof: [ '1.2.0' ],
+21 silly audit   shimmer: [ '1.2.1' ],
+21 silly audit   'side-channel': [ '1.1.0' ],
+21 silly audit   'side-channel-list': [ '1.0.0' ],
+21 silly audit   'side-channel-map': [ '1.0.1' ],
+21 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+21 silly audit   'signal-exit': [ '3.0.7' ],
+21 silly audit   'smart-buffer': [ '4.2.0' ],
+21 silly audit   'socket.io': [ '4.8.3' ],
+21 silly audit   'socket.io-adapter': [ '2.5.6' ],
+21 silly audit   'socket.io-parser': [ '4.2.5' ],
+21 silly audit   socks: [ '2.8.7' ],
+21 silly audit   'socks-proxy-agent': [ '8.0.5' ],
+21 silly audit   'source-map': [ '0.6.1' ],
+21 silly audit   'source-map-support': [ '0.5.21' ],
+21 silly audit   statuses: [ '2.0.2' ],
+21 silly audit   streamsearch: [ '1.1.0' ],
+21 silly audit   string_decoder: [ '1.1.1' ],
+21 silly audit   'strip-outer': [ '1.0.1' ],
+21 silly audit   'supports-color': [ '7.2.0' ],
+21 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+21 silly audit   systeminformation: [ '5.31.1' ],
+21 silly audit   tldts: [ '6.1.86' ],
+21 silly audit   'tldts-core': [ '6.1.86' ],
+21 silly audit   'to-regex-range': [ '5.0.1' ],
+21 silly audit   toidentifier: [ '1.0.1' ],
+21 silly audit   'tough-cookie': [ '5.1.2', '4.1.4' ],
+21 silly audit   'tough-cookie-file-store': [ '2.0.3' ],
+21 silly audit   'trim-repeated': [ '1.0.0' ],
+21 silly audit   tv4: [ '1.3.0' ],
+21 silly audit   tx2: [ '1.0.5' ],
+21 silly audit   typedarray: [ '0.0.6' ],
+21 silly audit   underscore: [ '1.13.8' ],
+21 silly audit   undici: [ '7.22.0' ],
+21 silly audit   'undici-types': [ '7.18.2' ],
+21 silly audit   universalify: [ '0.2.0' ],
+21 silly audit   unpipe: [ '1.0.0' ],
+21 silly audit   'url-parse': [ '1.5.10' ],
+21 silly audit   'util-deprecate': [ '1.0.2' ],
+21 silly audit   vary: [ '1.1.2' ],
+21 silly audit   vizion: [ '2.2.1' ],
+21 silly audit   'whatwg-encoding': [ '3.1.1' ],
+21 silly audit   'whatwg-mimetype': [ '4.0.0' ],
+21 silly audit   which: [ '4.0.0' ],
+21 silly audit   wrappy: [ '1.0.2' ],
+21 silly audit   xmlbuilder: [ '10.1.1' ],
+21 silly audit   xtend: [ '4.0.2' ],
+21 silly audit   'yahoo-finance2': [ '3.13.0' ],
+21 silly audit   yallist: [ '4.0.0' ],
+21 silly audit   pm2: [ '6.0.14' ]
+21 silly audit }
+22 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/fsevents
+23 silly reify mark deleted [ '/volume1/Terry_assistant/node_modules/fsevents' ]
+24 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-x64-msvc
+25 silly reify mark deleted [
+25 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-x64-msvc'
+25 silly reify ]
+26 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-arm64-msvc
+27 silly reify mark deleted [
+27 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-win32-arm64-msvc'
+27 silly reify ]
+28 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-musl
+29 silly reify mark deleted [
+29 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-musl'
+29 silly reify ]
+30 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-gnu
+31 silly reify mark deleted [
+31 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-x64-gnu'
+31 silly reify ]
+32 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-riscv64-gnu
+33 silly reify mark deleted [
+33 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-riscv64-gnu'
+33 silly reify ]
+34 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm-gnueabihf
+35 silly reify mark deleted [
+35 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-linux-arm-gnueabihf'
+35 silly reify ]
+36 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-x64
+37 silly reify mark deleted [ '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-x64' ]
+38 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-arm64
+39 silly reify mark deleted [
+39 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-darwin-arm64'
+39 silly reify ]
+40 verbose reify failed optional dependency /volume1/Terry_assistant/node_modules/@napi-rs/canvas-android-arm64
+41 silly reify mark deleted [
+41 silly reify   '/volume1/Terry_assistant/node_modules/@napi-rs/canvas-android-arm64'
+41 silly reify ]
+42 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 533ms
+43 silly audit report {
+43 silly audit report   pm2: [
+43 silly audit report     {
+43 silly audit report       id: 1112031,
+43 silly audit report       url: 'https://github.com/advisories/GHSA-x5gf-qvw8-r2rm',
+43 silly audit report       title: 'pm2 Regular Expression Denial of Service vulnerability',
+43 silly audit report       severity: 'low',
+43 silly audit report       vulnerable_versions: '<=6.0.14',
+43 silly audit report       cwe: [Array],
+43 silly audit report       cvss: [Object]
+43 silly audit report     }
+43 silly audit report   ]
+43 silly audit report }
+44 silly packumentCache corgi:https://registry.npmjs.org/pm2 cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/pm2 313ms (cache revalidated)
+46 silly packumentCache corgi:https://registry.npmjs.org/pm2 set size:421979 disposed:false
+47 silly ADD
+48 silly ADD
+49 silly ADD
+50 silly ADD
+51 silly ADD
+52 silly ADD
+53 silly ADD
+54 silly ADD
+55 silly ADD
+56 silly ADD
+57 verbose cwd /volume1/Terry_assistant
+58 verbose os Linux 4.4.302+
+59 verbose node v22.19.0
+60 verbose npm  v10.9.3
+61 verbose exit 0
+62 info ok

@@ -1,0 +1,187 @@
+/* =========================
+   📊 STOCK CARD - 3줄 구조 최종 정리본
+========================= */
+
+/* 📦 카드 전체 박스 */
+.stock-card {
+  width: 100%;                 /* 말풍선 폭에 맞춤 */
+  max-width: 100%;
+  background: #f3f4f6;         /* 카드 배경색 */
+  border-radius: 16px;         /* 모서리 둥글게 */
+  padding: 18px 20px;          /* 내부 여백 */
+  box-sizing: border-box;      /* 패딩 포함 너비 계산 */
+  line-height: 1.4;
+}
+
+
+/* =========================
+   1️⃣ 1줄 : 종목명 + 코드
+========================= */
+
+/* 1줄 전체 컨테이너 */
+.stock-row-1 {
+  display: flex;
+  align-items: center;         /* 세로 중앙 정렬 */
+  gap: 8px;                    /* 종목명과 코드 사이 간격 */
+  margin-bottom: 2px;          /* 아래 줄과 간격 */
+}
+
+/* 종목명 */
+.stock-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2f5bd3;              /* 종목명 강조 색상 */
+}
+
+/* 종목 코드 + 시장 */
+.stock-code {
+  font-size: 16px;
+  color: #555;
+}
+
+
+/* =========================
+   2️⃣ 2줄 : 현재가 + 등락
+========================= */
+
+/* 2줄 전체 컨테이너 */
+.stock-row-2 {
+  display: flex;
+  align-items: baseline;       /* 숫자 기준 정렬 */
+  gap: 12px;                   /* 가격과 등락 간격 */
+  margin-bottom: 1px;          /* 기준시간과 간격 */
+}
+
+/* 현재 가격 */
+.stock-price {
+  font-size: 30px;
+  font-weight: 400;
+  color: #111;
+  letter-spacing: -1px;        /* 숫자 자간 미세 조정 */
+}
+
+/* 등락 영역 */
+.stock-change {
+  font-size: 18px;
+  font-weight: 300;
+}
+
+/* 상승 */
+.stock-change.up {
+  color: #d93025;              /* 빨강 */
+}
+
+/* 하락 */
+.stock-change.down {
+  color: #2f5bd3;              /* 파랑 */
+}
+
+/* 보합 */
+.stock-change.flat {
+  color: #555;
+}
+
+
+/* =========================
+   3️⃣ 3줄 : 기준 시간 (왼쪽 정렬)
+========================= */
+
+.stock-row-3 {
+  font-size: 0.85rem;
+  color: #777;
+  text-align: left;            /* 왼쪽 정렬 */
+}
+
+
+.stock-market{
+  font-size:12px;
+  color:#777;
+}
+
+.stock-prev{
+  font-size:13px;
+  color:#666;
+  margin-top:4px;
+}
+
+
+
+
+
+/* 모바일에서 줄바꿈 방지 */
+@media (max-width: 480px) {
+
+  .stock-row-2 {
+    display: flex;
+    flex-wrap: nowrap;       /* 🔥 줄바꿈 금지 */
+    align-items: baseline;
+  }
+
+  .stock-price,
+  .stock-change {
+    white-space: nowrap;     /* 🔥 텍스트 줄바꿈 금지 */
+  }
+
+  .card-wrapper {
+    display: flex;
+    justify-content: flex-start; /* 왼쪽 정렬 */
+    overflow: visible;           /* 축소된 카드가 잘리지 않게 */
+    height: auto;                /* 높이 자동 조절 */
+  }
+
+
+}
+
+
+
+/* =========================
+   📱 MOBILE FONT SIZE
+   모바일 카드 내부 텍스트 축소
+========================= */
+
+@media (max-width:480px){
+
+  /* 카드 전체 padding 축소 */
+  .stock-card{
+    padding:14px 16px;
+  }
+
+  /* 종목명 */
+  /*.stock-name{
+    font-size:14px;   /* PC 20px → 모바일 축소 */
+    font-weight: 800;
+  }
+
+  /* 종목코드 */
+  /*.stock-code{
+    font-size:12px;   /* PC 16px → 모바일 축소 */
+  }
+
+  /* 현재가 */
+  /*.stock-price{
+    font-size:18px;   /* PC 30px → 모바일 축소 */
+    font-weight: 800;
+  }
+
+  /* 등락 */
+  .stock-change{
+    font-size:14px;   /* PC 18px → 모바일 축소 */
+  }
+
+  /* 기준시간 */
+  .stock-row-3{
+    font-size:12px;
+  }
+
+  /* 시장 표시 */
+  .stock-market{
+    font-size:11px;
+  }
+
+  /* 전일가 */
+  .stock-prev{
+    font-size:11px;
+  } 
+
+}
+

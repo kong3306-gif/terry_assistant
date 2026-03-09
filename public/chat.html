@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Terry AI Assistant - 채팅</title>
+
+<link rel="stylesheet" href="/style.css?v=clean2">
+
+</head>
+
+<body>
+
+<div id="chat-container">
+
+  <div class="chat-header">
+    <img src="character.png" alt="Terry" class="assistant-img">
+    <h3>Terry AI Assistant</h3>
+    <button id="upload-btn" type="button">파일</button>
+  </div>
+
+  <div id="chat-box" class="chat-box"></div>
+
+  <div class="chat-input-container">
+
+    <!-- 음성 입력 -->
+    <img 
+      src="https://www.google.com/images/branding/googlemic/2x/googlemic_color_24dp.png" 
+      id="mic-btn"
+    >
+
+    <!-- 메시지 입력 -->
+    <input 
+      type="text" 
+      id="chat-input" 
+      placeholder="메시지를 입력하세요..."
+    >
+
+    <!-- 전송 -->
+    <button id="send-btn" type="button">전송</button>
+
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="/script.js"></script>
+
+</body>
+</html>

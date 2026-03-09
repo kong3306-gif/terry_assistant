@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=450, user-scalable=yes">
+  <title>Terry AI Assistant - 로그인</title>
+  <link rel="stylesheet" href="/style.css?v=login1">
+</head>
+<body class="login-page">
+
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="character.png" alt="Terry" class="login-logo">
+        <div class="login-title">Terry Assistant</div>
+        <div class="login-subtitle">주인님, 접속을 진행해 주세요.</div>
+      </div>
+
+      <div class="login-form">
+        <input type="password" id="password" class="login-input" placeholder="비밀번호를 입력하세요" autocomplete="current-password">
+        <button id="login-btn" class="login-btn">로그인</button>
+        <div id="login-hint" class="login-hint">Enter 키로도 로그인할 수 있어요.</div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  /* ==============================
+     로그인 기능 (클라이언트 간단 버전)
+     - 성공 시 chat.html 이동
+     ============================== */
+  const LOGIN_PASSWORD = "9405"; // 필요하면 변경
+  const pw = document.getElementById("password");
+  const btn = document.getElementById("login-btn");
+
+  function doLogin(){
+    const v = (pw.value || "").trim();
+    if (!v) {
+      alert("비밀번호를 입력해 주세요.");
+      pw.focus();
+      return;
+    }
+    if (v === LOGIN_PASSWORD) {
+      localStorage.setItem("TERRY_LOGGED_IN", "1");
+      // 간단 세션 표시(원하면 script.js/chat.html에서 체크 가능)
+      sessionStorage.setItem("login", "ok");
+      location.href = "/chat.html?v=final1";
+    } else {
+      alert("비밀번호가 틀렸습니다.");
+      pw.value = "";
+      pw.focus();
+    }
+  }
+
+  btn.addEventListener("click", doLogin);
+  pw.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") doLogin();
+  });
+
+  // 첫 진입 포커스
+  pw.focus();
+</script>
+
+</body>
+</html>

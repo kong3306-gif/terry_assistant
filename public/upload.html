@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terry Assistant - Upload</title>
+  <link rel="stylesheet" href="style.css?v=120" />
+</head>
+
+<body class="login-page upload-page">
+
+  <div class="login-wrap">
+    <div class="login-card">
+
+      <div class="login-brand">
+        <img class="login-logo" src="character.png" alt="Terry" />
+        <div class="login-title">Terry Assistant</div>
+        <div class="login-subtitle">문서를 업로드 후 대화에 활용할 수 있어요</div>
+      </div>
+
+      <form class="login-form" id="upload-form" enctype="multipart/form-data">
+
+        <div class="login-input file-box">
+          <label for="document" class="file-btn-inline">파일 선택</label>
+          <span id="file-name" class="file-name-inline">선택된 파일 없음</span>
+          <input type="file" id="document" name="document"
+                 accept=".pdf,.doc,.docx,.txt" hidden />
+        </div>
+
+        <button class="login-btn" type="submit">업로드</button>
+
+        <p class="login-hint hint-row" id="hint-row">
+          <span id="upload-status" class="hint-status">Enter 키로도 업로드할 수 있어요.</span>
+          <button type="button" id="back-btn" class="hint-link">채팅방가기</button>
+        </p>
+
+      </form>
+
+    </div>
+  </div>
+
+<script>
+
+const form = document.getElementById("upload-form");
+const statusEl = document.getElementById("upload-status");
+const backBtn = document.getElementById("back-btn");
+const fileInput = document.getElementById("document");
+const fileNameSpan = document.getElementById("file-name");
+
+backBtn.addEventListener("click", () => {
+  location.href = "/chat.html?v=final1";
+});
+
+fileInput.addEventListener("change", () => {
+  if (fileInput.files && fileInput.files.length > 0) {
+    fileNameSpan.textContent = fileInput.files[0].name;
+  } else {
+    fileNameSpan.textContent = "선택된 파일 없음";
+  }
+});
+
+form.addEventListener("submit", async (e) => {
+
+  e.preventDefault();
+
+  const file = fileInput.files?.[0];
+
+  if (!file) {
+    statusEl.textContent = "업로드할 파일을 선택해주세요.";
+    statusEl.style.color = "#d32f2f";
+    return;
+  }
+
+  statusEl.textContent = "업로드 중...";
+  statusEl.style.color = "#666";
+
+  try {
+
+    const fd = new FormData();
+    fd.append("document", file);
+
+    const res = await fetch("/upload", {
+      method: "POST",
+      body: fd
+    });
+
+    if (!res.ok) {
+      const t = await res.text().catch(() => "");
+      throw new Error(t || "업로드 실패");
+    }
+
+    const data = await res.json();
+
+    statusEl.textContent = "업로드 완료!";
+    statusEl.style.color = "#2e7d32";
+
+    fileInput.value = "";
+    fileNameSpan.textContent = "선택된 파일 없음";
+
+  } catch (err) {
+
+    statusEl.textContent = "업로드 실패";
+    statusEl.style.color = "#d32f2f";
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>

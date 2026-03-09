@@ -1,0 +1,15 @@
+[
+  {
+    "id": "r_1772783282883_f278ebaf83e8",
+    "title": "에 서울역 마중",
+    "dateKey": "2026-03-06",
+    "hour": 23,
+    "minute": 0,
+    "notifyBeforeMin": 0,
+    "repeat": {
+      "type": "none"
+    },
+    "createdAt": "2026-03-06T07:48:02.883Z",
+    "firedAt": null
+  }
+]
